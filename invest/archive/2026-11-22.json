@@ -1,0 +1,185 @@
+{
+  "date": "2026-11-22",
+  "generatedBy": "Claude · análise diária",
+  "marketSummary": "Fim de semana sem bolsas abertas, por isso os números são os do fecho de sexta-feira, que fechou uma semana muito má. O S&P 500 caiu 3,70% na sexta e cerca de 8,6% na semana, entrando em 'correção' (mais de 10% abaixo do máximo); o Stoxx 600 perdeu 5,8% na semana, a pior desde março. A causa principal foi o medo de que as ações ligadas à inteligência artificial estivessem caras demais, agravado pela notícia de que o regulador americano (SEC) investiga a contabilidade da Nvidia, que perdeu 23% na semana, o pior registo desde 2008. As obrigações do Estado subiram de preço (juros mais baixos) e serviram de refúgio. A nova semana nos EUA é mais curta por causa do feriado de Ação de Graças, o que costuma trazer menos volume e movimentos mais bruscos.",
+  "mood": "risk-off",
+  "indices": [
+    {
+      "name": "S&P 500",
+      "change": "-3,70%"
+    },
+    {
+      "name": "Nasdaq Composite",
+      "change": "-5,28%"
+    },
+    {
+      "name": "Stoxx 600",
+      "change": "-2,00%"
+    },
+    {
+      "name": "PSI",
+      "change": "-1,39%"
+    },
+    {
+      "name": "Treasury 10 anos (EUA)",
+      "change": "-12 pb (4,92%)"
+    },
+    {
+      "name": "Bund 10 anos (Alemanha)",
+      "change": "-11 pb (3,30%)"
+    },
+    {
+      "name": "Petróleo Brent",
+      "change": "+0,64%"
+    },
+    {
+      "name": "Ouro",
+      "change": "-3,0%"
+    }
+  ],
+  "tips": [
+    {
+      "title": "Continuar a compra mensal do ETF de ações do mundo",
+      "instrument": "VWCE · Vanguard FTSE All-World UCITS ETF (Acc)",
+      "body": "Quando o mercado cai, o mesmo valor mensal compra mais unidades do ETF, o que baixa o teu preço médio ao longo do tempo. O VWCE tem milhares de empresas de dezenas de países, por isso um problema numa empresa (mesmo grande como a Nvidia) pesa pouco no total. Quedas de 10-20% acontecem quase todos os anos e fazem parte do caminho.",
+      "horizon": "longo",
+      "risk": "médio",
+      "suggestedAmount": "a parte de ações do teu plano (ex.: 70-80% do investimento mensal), sem alterar",
+      "potential": "6-8%/ano cenário base a 15+ anos, com anos negativos pelo meio"
+    },
+    {
+      "title": "As obrigações mostraram para que servem",
+      "instrument": "VAGF · Vanguard Global Aggregate Bond UCITS ETF EUR Hedged (Acc)",
+      "body": "Esta semana, enquanto as ações caíam, os juros das obrigações do Estado desceram, o que faz subir o preço das obrigações que já existem. É esse o papel do VAGF na carteira: amortecer as quedas. A cobertura em EUR (hedged) significa que a variação do dólar quase não te afeta.",
+      "horizon": "médio",
+      "risk": "baixo",
+      "suggestedAmount": "a parte de obrigações do plano (ex.: 15-25% do investimento mensal)",
+      "potential": "3-4%/ano cenário base"
+    },
+    {
+      "title": "Fundo de emergência primeiro, sempre",
+      "instrument": "XEON · Xtrackers II EUR Overnight Rate Swap UCITS ETF (Acc)",
+      "body": "O XEON acompanha a taxa de juro diária do euro e quase não oscila. É o sítio certo para o dinheiro que podes precisar em breve, para nunca teres de vender ações num dia como sexta-feira. Se ainda não tens 3-6 meses de despesas guardados, essa é a prioridade.",
+      "horizon": "curto",
+      "risk": "baixo",
+      "suggestedAmount": "até ter 3-6 meses de despesas; depois 0-10% do mensal",
+      "potential": "perto da taxa do BCE, sem garantia"
+    },
+    {
+      "title": "Ideia complementar: menos dependência das gigantes",
+      "instrument": "XDEW · Xtrackers S&P 500 Equal Weight UCITS ETF (Acc)",
+      "body": "Num índice normal, as maiores empresas pesam mais, por isso a queda de uma só (como a Nvidia) mexe com o índice todo. Um ETF de 'peso igual' (equal weight) dá a mesma fatia a cada uma das 500 empresas, o que reduz essa concentração. Em contrapartida, ganha menos quando as gigantes tecnológicas sobem muito, e continua a ser só ações americanas.",
+      "horizon": "longo",
+      "risk": "médio",
+      "suggestedAmount": "no máximo 5% do investimento mensal, opcional",
+      "potential": "6-8%/ano cenário base a longo prazo, sem garantia"
+    }
+  ],
+  "news": [
+    {
+      "title": "After Its Worst Week in 18 Years, Nvidia Now Faces an SEC Investigation. What It Means for Investors",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/11/21/after-its-worst-week-in-18-years-nvidia-now-faces-an-sec-investigation-what-it-means-for-investors/",
+      "summary": "A Nvidia caiu 14% na sexta e 23% na semana, a pior desde outubro de 2008, perdendo cerca de 1 bilião de dólares de valor; a investigação da SEC pode demorar meses.",
+      "relevance": "Mostra o risco de apostar numa só ação; no VWCE a Nvidia é uma entre milhares de empresas, por isso o impacto é diluído."
+    },
+    {
+      "title": "Semana horribilis nas bolsas mundiais, com a IA a tirar o sono aos investidores",
+      "source": "Jornal de Negócios",
+      "url": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/semana-horribilis-nas-bolsas-mundiais-com-a-ia-a-tirar-o-sono-aos-investidores",
+      "summary": "O Stoxx 600 caiu 5,8% numa semana depois de ter tocado em máximos, e o S&P 500 entrou em correção, com receios sobre a inteligência artificial de Wall Street a Tóquio.",
+      "relevance": "Quedas assim aparecem de tempos a tempos; para quem compra todos os meses, cada compra passa a ser feita a preços mais baixos."
+    },
+    {
+      "title": "US SEC launches probe into potential accounting issues at Nvidia, scrutiny over China ties widen",
+      "source": "Business Today",
+      "url": "https://www.businesstoday.in/latest/corporate/story/us-sec-launches-probe-into-potential-accounting-issues-at-nvidia-scrutiny-over-china-ties-widen-568860-2026-11-21",
+      "summary": "A investigação da SEC a possíveis problemas contabilísticos da Nvidia junta-se a um escrutínio crescente das suas ligações à China.",
+      "relevance": "Enquanto não houver clareza, a volatilidade nas ações de chips deve continuar; um ETF global absorve melhor estes choques."
+    },
+    {
+      "title": "The snowballing selloff in global markets",
+      "source": "Reuters (via AOL)",
+      "url": "https://www.aol.com/articles/snowballing-selloff-global-markets-150352000.html",
+      "summary": "Receios de bolha na inteligência artificial e de mais subidas de juros nos EUA já apagaram quase 9 biliões de dólares às bolsas mundiais desde agosto; as obrigações do Estado serviram de refúgio.",
+      "relevance": "Mostra porque uma carteira com ações e obrigações (VWCE + VAGF) cai menos do que uma só com ações."
+    },
+    {
+      "title": "European shares head for steepest weekly drop since March",
+      "source": "Reuters (via Yahoo Finance)",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/european-shares-head-steepest-weekly-082527441.html",
+      "summary": "As bolsas europeias caminharam para a pior semana desde março, com os investidores a desfazer apostas ligadas à IA após a estreia da Anthropic em bolsa.",
+      "relevance": "A Europa também caiu, mas menos que os EUA, porque tem menos empresas de tecnologia; é uma vantagem de ter um ETF com vários países."
+    },
+    {
+      "title": "Bolsa de Lisboa fecha a cair 1,39% em linha com restante Europa",
+      "source": "Notícias ao Minuto / Lusa",
+      "url": "https://www.noticiasaominuto.com/economia/3087703/bolsa-de-lisboa-fecha-a-cair-1-39-em-linha-com-restante-europa-atualizada",
+      "summary": "O PSI fechou nos 9.279,88 pontos, com o BCP a cair 4,05% e 13 das 16 cotadas no vermelho.",
+      "relevance": "Portugal pesa muito pouco num ETF global, por isso a bolsa de Lisboa afeta pouco o teu plano."
+    },
+    {
+      "title": "U.S. Stock Market Thanksgiving Holiday Trading Schedule - November 23 to 27, 2026",
+      "source": "Markets Today (X)",
+      "url": "https://x.com/marketsday/status/2124179531732828453",
+      "summary": "As bolsas americanas (NYSE e Nasdaq) têm esta semana um horário reduzido por causa do feriado de Ação de Graças.",
+      "relevance": "Semanas com menos negociação podem ter oscilações maiores; não é motivo para mudar o plano mensal."
+    }
+  ],
+  "signals": [
+    {
+      "symbol": "VWCE.DE",
+      "action": "MANTER",
+      "reason": "É o núcleo do plano. Continua as compras mensais; depois de uma semana de quedas, cada compra fica mais barata."
+    },
+    {
+      "symbol": "VAGF.DE",
+      "action": "MANTER",
+      "reason": "As obrigações subiram de preço com a descida dos juros, cumprindo o papel de amortecedor."
+    },
+    {
+      "symbol": "XEON.DE",
+      "action": "MANTER",
+      "reason": "Reserva estável para o fundo de emergência; não é afetada pela queda das bolsas."
+    },
+    {
+      "symbol": "VUAA.L",
+      "action": "MANTER",
+      "reason": "ETF do S&P 500 em correção; não vender em pânico. Se já tens VWCE, não precisas dele (há muita sobreposição)."
+    },
+    {
+      "symbol": "IWDA.AS",
+      "action": "MANTER",
+      "reason": "Semelhante ao VWCE (países desenvolvidos). Quem já o tem pode mantê-lo; não é preciso ter os dois."
+    },
+    {
+      "symbol": "SXR8.DE",
+      "action": "MANTER",
+      "reason": "Mesma lógica do S&P 500: muito peso em tecnologia, por isso oscila mais nesta fase; manter se já tiveres."
+    },
+    {
+      "symbol": "CSPX.L",
+      "action": "MANTER",
+      "reason": "ETF do S&P 500 em dólares; mesma exposição que SXR8/VUAA, com o risco de câmbio adicional."
+    },
+    {
+      "symbol": "AAPL",
+      "action": "MANTER",
+      "reason": "Caiu com o mercado, sem notícia própria negativa; ação individual deve ser só uma parte pequena da carteira."
+    },
+    {
+      "symbol": "MSFT",
+      "action": "MANTER",
+      "reason": "Arrastada pela venda de tecnologia, mas sem notícia específica; manter posição pequena se já tiveres."
+    },
+    {
+      "symbol": "NVDA",
+      "action": "REVER",
+      "reason": "Perdeu 23% na semana e enfrenta uma investigação da SEC que pode demorar meses. Não reforçar até haver clareza e garantir que pesa pouco na carteira."
+    }
+  ],
+  "disclaimer": "Informação e análise educativa, não aconselhamento financeiro personalizado.",
+  "lessonTitle": "Concentração: quando poucas empresas mexem com o índice",
+  "lessonBody": "A maioria dos índices, como o S&P 500 ou o índice do VWCE, dá mais peso às empresas maiores (chama-se 'ponderação por capitalização', ou seja, pelo valor em bolsa). Por isso, quando gigantes como a Nvidia caem muito, puxam o índice inteiro para baixo, como aconteceu esta semana. Um ETF global reduz este risco porque junta milhares de empresas de vários países e setores, mas não o elimina, porque as grandes tecnológicas americanas continuam a pesar bastante. Juntar obrigações (VAGF) à carteira é outra forma de não depender só do que acontece a meia dúzia de empresas.",
+  "beginnerNote": "Hoje é domingo e as bolsas estão fechadas: não há nada a fazer. Mantém a compra mensal tal como está, porque a semana foi má mas o plano foi pensado para décadas, e vender depois de quedas é a forma mais comum de transformar perdas temporárias em definitivas."
+}

@@ -1,7 +1,7 @@
 {
-  "date": "2026-11-22",
+  "date": "2026-11-23",
   "generatedBy": "Claude · análise diária",
-  "marketSummary": "Fim de semana sem bolsas abertas, por isso os números são os do fecho de sexta-feira, que fechou uma semana muito má. O S&P 500 caiu 3,70% na sexta e cerca de 8,6% na semana, entrando em 'correção' (mais de 10% abaixo do máximo); o Stoxx 600 perdeu 5,8% na semana, a pior desde março. A causa principal foi o medo de que as ações ligadas à inteligência artificial estivessem caras demais, agravado pela notícia de que o regulador americano (SEC) investiga a contabilidade da Nvidia, que perdeu 23% na semana, o pior registo desde 2008. As obrigações do Estado subiram de preço (juros mais baixos) e serviram de refúgio. A nova semana nos EUA é mais curta por causa do feriado de Ação de Graças, o que costuma trazer menos volume e movimentos mais bruscos.",
+  "marketSummary": "Os números da tabela são do fecho de sexta-feira, que terminou uma semana muito dura: o S&P 500 caiu 3,70% no dia e cerca de 8,6% na semana, e o Nasdaq perdeu 10% na semana, a pior desde março de 2020. A causa foi o medo de que o enorme investimento em inteligência artificial, muito dele feito com dívida, não dê lucro suficiente, agravado pela saída de Jensen Huang da liderança da Nvidia e pela estreia fraca da Anthropic em bolsa. Esta segunda-feira de manhã, os futuros americanos (apostas sobre a abertura) recuperavam cerca de 2% a 3%, mas a Ásia continuava nervosa, com a bolsa da Coreia do Sul a cair cerca de 5%. Em Portugal, a Moody's subiu a nota da dívida portuguesa de A3 para A2, mas há tensão política em torno do Orçamento do Estado para 2027, com votação final na terça-feira. A semana é mais curta nos EUA por causa do feriado de Ação de Graças na quinta.",
   "mood": "risk-off",
   "indices": [
     {
@@ -14,7 +14,7 @@
     },
     {
       "name": "Stoxx 600",
-      "change": "-2,00%"
+      "change": "-1,89%"
     },
     {
       "name": "PSI",
@@ -22,164 +22,173 @@
     },
     {
       "name": "Treasury 10 anos (EUA)",
-      "change": "-12 pb (4,92%)"
+      "change": "-10 pb (4,95%)"
     },
     {
       "name": "Bund 10 anos (Alemanha)",
-      "change": "-11 pb (3,30%)"
+      "change": "-10 pb (3,30%)"
     },
     {
       "name": "Petróleo Brent",
-      "change": "+0,64%"
+      "change": "-0,74%"
     },
     {
       "name": "Ouro",
-      "change": "-3,0%"
+      "change": "-3,95%"
     }
   ],
   "tips": [
     {
-      "title": "Continuar a compra mensal do ETF de ações do mundo",
+      "title": "A compra mensal do VWCE continua igual",
       "instrument": "VWCE · Vanguard FTSE All-World UCITS ETF (Acc)",
-      "body": "Quando o mercado cai, o mesmo valor mensal compra mais unidades do ETF, o que baixa o teu preço médio ao longo do tempo. O VWCE tem milhares de empresas de dezenas de países, por isso um problema numa empresa (mesmo grande como a Nvidia) pesa pouco no total. Quedas de 10-20% acontecem quase todos os anos e fazem parte do caminho.",
+      "body": "Quando as bolsas caem, a mesma prestação mensal compra mais unidades do ETF, a preços mais baixos. É assim que o investimento automático trabalha a seu favor nas quedas, sem ter de adivinhar o melhor momento. O VWCE tem cerca de 4.000 empresas de dezenas de países, por isso a queda de algumas tecnológicas não decide sozinha o seu futuro.",
       "horizon": "longo",
       "risk": "médio",
-      "suggestedAmount": "a parte de ações do teu plano (ex.: 70-80% do investimento mensal), sem alterar",
-      "potential": "6-8%/ano cenário base a 15+ anos, com anos negativos pelo meio"
+      "suggestedAmount": "a parte de ações do seu plano base (sem mudar a percentagem)",
+      "potential": "historicamente 6-8%/ano em média em ações globais a muito longo prazo, com anos negativos pelo meio; não é garantido"
     },
     {
-      "title": "As obrigações mostraram para que servem",
+      "title": "As obrigações estão a fazer o seu trabalho",
       "instrument": "VAGF · Vanguard Global Aggregate Bond UCITS ETF EUR Hedged (Acc)",
-      "body": "Esta semana, enquanto as ações caíam, os juros das obrigações do Estado desceram, o que faz subir o preço das obrigações que já existem. É esse o papel do VAGF na carteira: amortecer as quedas. A cobertura em EUR (hedged) significa que a variação do dólar quase não te afeta.",
+      "body": "Na sexta-feira, enquanto as ações caíam, os juros das obrigações do Estado desceram cerca de 0,1 pontos, o que faz subir o preço das obrigações que já existem. É por isso que o plano tem uma parte em obrigações: amortece as quedas. Mantenha a percentagem que definiu e, se as ações caírem muito, a regra de reequilíbrio anual (voltar às percentagens iniciais) trata do resto.",
       "horizon": "médio",
       "risk": "baixo",
-      "suggestedAmount": "a parte de obrigações do plano (ex.: 15-25% do investimento mensal)",
-      "potential": "3-4%/ano cenário base"
+      "suggestedAmount": "a parte de obrigações do seu plano base",
+      "potential": "cerca de 2-4%/ano cenário base, com menos oscilação que as ações"
     },
     {
-      "title": "Fundo de emergência primeiro, sempre",
+      "title": "Dinheiro de curto prazo fora da bolsa",
       "instrument": "XEON · Xtrackers II EUR Overnight Rate Swap UCITS ETF (Acc)",
-      "body": "O XEON acompanha a taxa de juro diária do euro e quase não oscila. É o sítio certo para o dinheiro que podes precisar em breve, para nunca teres de vender ações num dia como sexta-feira. Se ainda não tens 3-6 meses de despesas guardados, essa é a prioridade.",
+      "body": "O XEON acompanha a taxa de juro de um dia na zona euro e quase não oscila. Serve para o fundo de emergência (3 a 6 meses de despesas) ou para dinheiro de que vai precisar nos próximos 2-3 anos. Semanas como a passada mostram porque esse dinheiro não deve estar em ações: assim nunca é obrigado a vender em baixa.",
       "horizon": "curto",
       "risk": "baixo",
-      "suggestedAmount": "até ter 3-6 meses de despesas; depois 0-10% do mensal",
-      "potential": "perto da taxa do BCE, sem garantia"
+      "suggestedAmount": "o valor do fundo de emergência, antes de investir em ações",
+      "potential": "próximo da taxa de juro do BCE, menos custos"
     },
     {
-      "title": "Ideia complementar: menos dependência das gigantes",
-      "instrument": "XDEW · Xtrackers S&P 500 Equal Weight UCITS ETF (Acc)",
-      "body": "Num índice normal, as maiores empresas pesam mais, por isso a queda de uma só (como a Nvidia) mexe com o índice todo. Um ETF de 'peso igual' (equal weight) dá a mesma fatia a cada uma das 500 empresas, o que reduz essa concentração. Em contrapartida, ganha menos quando as gigantes tecnológicas sobem muito, e continua a ser só ações americanas.",
+      "title": "Ideia complementar: obrigações portuguesas depois da subida de rating",
+      "instrument": "Certificados do Tesouro / obrigações do Tesouro português",
+      "body": "A Moody's subiu a nota de Portugal para A2, o que indica menor risco de o Estado não pagar. O juro a 10 anos fechou sexta perto de 3,8%. Pode ser um complemento para quem quer algo mais simples e próximo, mas tem risco de concentração num só país, e a incerteza política em torno do Orçamento de 2027 pode fazer oscilar os preços.",
+      "horizon": "médio",
+      "risk": "baixo",
+      "suggestedAmount": "no máximo 5-10% do investimento mensal, dentro da parte de obrigações",
+      "potential": "cerca de 3-4%/ano se mantidas até ao vencimento"
+    },
+    {
+      "title": "Não tente apanhar a faca a cair nas tecnológicas",
+      "instrument": "NVDA · Nvidia (ação individual)",
+      "body": "A Nvidia caiu cerca de 23% na semana e 14% só na sexta. Pode parecer uma pechincha, mas há muita incerteza (mudança de liderança, investigação e dúvidas sobre a rentabilidade da IA). Se mesmo assim quiser apostar, limite-se a um valor que aceite perder em grande parte; o VWCE já lhe dá exposição à Nvidia de forma diversificada.",
       "horizon": "longo",
-      "risk": "médio",
-      "suggestedAmount": "no máximo 5% do investimento mensal, opcional",
-      "potential": "6-8%/ano cenário base a longo prazo, sem garantia"
+      "risk": "alto",
+      "suggestedAmount": "0% recomendado para principiantes; se insistir, menos de 5% do investimento mensal",
+      "potential": "muito incerto: pode recuperar fortemente ou continuar a cair"
     }
   ],
   "news": [
     {
-      "title": "After Its Worst Week in 18 Years, Nvidia Now Faces an SEC Investigation. What It Means for Investors",
-      "source": "Motley Fool",
-      "url": "https://www.fool.com/investing/2026/11/21/after-its-worst-week-in-18-years-nvidia-now-faces-an-sec-investigation-what-it-means-for-investors/",
-      "summary": "A Nvidia caiu 14% na sexta e 23% na semana, a pior desde outubro de 2008, perdendo cerca de 1 bilião de dólares de valor; a investigação da SEC pode demorar meses.",
-      "relevance": "Mostra o risco de apostar numa só ação; no VWCE a Nvidia é uma entre milhares de empresas, por isso o impacto é diluído."
-    },
-    {
-      "title": "Semana horribilis nas bolsas mundiais, com a IA a tirar o sono aos investidores",
-      "source": "Jornal de Negócios",
-      "url": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/semana-horribilis-nas-bolsas-mundiais-com-a-ia-a-tirar-o-sono-aos-investidores",
-      "summary": "O Stoxx 600 caiu 5,8% numa semana depois de ter tocado em máximos, e o S&P 500 entrou em correção, com receios sobre a inteligência artificial de Wall Street a Tóquio.",
-      "relevance": "Quedas assim aparecem de tempos a tempos; para quem compra todos os meses, cada compra passa a ser feita a preços mais baixos."
-    },
-    {
-      "title": "US SEC launches probe into potential accounting issues at Nvidia, scrutiny over China ties widen",
-      "source": "Business Today",
-      "url": "https://www.businesstoday.in/latest/corporate/story/us-sec-launches-probe-into-potential-accounting-issues-at-nvidia-scrutiny-over-china-ties-widen-568860-2026-11-21",
-      "summary": "A investigação da SEC a possíveis problemas contabilísticos da Nvidia junta-se a um escrutínio crescente das suas ligações à China.",
-      "relevance": "Enquanto não houver clareza, a volatilidade nas ações de chips deve continuar; um ETF global absorve melhor estes choques."
-    },
-    {
-      "title": "The snowballing selloff in global markets",
-      "source": "Reuters (via AOL)",
-      "url": "https://www.aol.com/articles/snowballing-selloff-global-markets-150352000.html",
-      "summary": "Receios de bolha na inteligência artificial e de mais subidas de juros nos EUA já apagaram quase 9 biliões de dólares às bolsas mundiais desde agosto; as obrigações do Estado serviram de refúgio.",
-      "relevance": "Mostra porque uma carteira com ações e obrigações (VWCE + VAGF) cai menos do que uma só com ações."
-    },
-    {
-      "title": "European shares head for steepest weekly drop since March",
+      "title": "US futures bounce as Asia scrambles to shore up stocks after AI-driven rout",
       "source": "Reuters (via Yahoo Finance)",
-      "url": "https://finance.yahoo.com/markets/world-indices/articles/european-shares-head-steepest-weekly-082527441.html",
-      "summary": "As bolsas europeias caminharam para a pior semana desde março, com os investidores a desfazer apostas ligadas à IA após a estreia da Anthropic em bolsa.",
-      "relevance": "A Europa também caiu, mas menos que os EUA, porque tem menos empresas de tecnologia; é uma vantagem de ter um ETF com vários países."
+      "url": "https://finance.yahoo.com/markets/stocks/articles/us-futures-bounce-while-asia-234419517.html",
+      "summary": "Os futuros do S&P 500 subiam 2% e os do Nasdaq 100 quase 3% na madrugada de segunda, enquanto a Coreia do Sul caía cerca de 5% e as autoridades asiáticas preparavam medidas de apoio.",
+      "relevance": "Depois de quedas fortes, é comum haver ressaltos; nem a queda nem o ressalto devem mudar um plano mensal de longo prazo."
     },
     {
-      "title": "Bolsa de Lisboa fecha a cair 1,39% em linha com restante Europa",
-      "source": "Notícias ao Minuto / Lusa",
-      "url": "https://www.noticiasaominuto.com/economia/3087703/bolsa-de-lisboa-fecha-a-cair-1-39-em-linha-com-restante-europa-atualizada",
-      "summary": "O PSI fechou nos 9.279,88 pontos, com o BCP a cair 4,05% e 13 das 16 cotadas no vermelho.",
-      "relevance": "Portugal pesa muito pouco num ETF global, por isso a bolsa de Lisboa afeta pouco o teu plano."
+      "title": "Asia stocks slide as AI rout deepens despite rebound in U.S. futures",
+      "source": "Investing.com",
+      "url": "https://za.investing.com/news/stock-market-news/asia-stocks-slide-as-ai-rout-deepens-despite-rebound-in-us-futures-4591008",
+      "summary": "A Ásia continuou a cair por causa do medo em torno da IA; o índice MSCI Ásia-Pacífico sem Japão está cerca de 18% abaixo do máximo de junho.",
+      "relevance": "O VWCE inclui a Ásia, por isso também sente estas quedas, mas a diversificação por regiões evita depender de um só mercado."
     },
     {
-      "title": "U.S. Stock Market Thanksgiving Holiday Trading Schedule - November 23 to 27, 2026",
-      "source": "Markets Today (X)",
-      "url": "https://x.com/marketsday/status/2124179531732828453",
-      "summary": "As bolsas americanas (NYSE e Nasdaq) têm esta semana um horário reduzido por causa do feriado de Ação de Graças.",
-      "relevance": "Semanas com menos negociação podem ter oscilações maiores; não é motivo para mudar o plano mensal."
+      "title": "BCP cai 4% e tomba PSI. Bolsas europeias fecham em forte queda com 'risk-off' a dominar",
+      "source": "Jornal Económico",
+      "url": "https://jornaleconomico.sapo.pt/noticias/bcp-cai-4-e-tomba-psi-bolsas-europeias-fecham-em-forte-queda-com-risk-off-a-dominar/",
+      "summary": "O PSI caiu 1,39% para 9.279,88 pontos na sexta, com o BCP a perder 4%; o Stoxx 600 recuou 1,89% e os juros alemães e portugueses desceram.",
+      "relevance": "Mostra que ações e obrigações se moveram em sentidos opostos, exatamente o equilíbrio que um plano com VWCE e VAGF procura."
+    },
+    {
+      "title": "ECO da Semana: OE2027, proposta de Costa para UE e a Black Friday",
+      "source": "ECO",
+      "url": "https://eco.sapo.pt/2026/11/22/eco-da-semana-oe2027-proposta-de-costa-para-ue-e-a-black-friday",
+      "summary": "A Moody's subiu o rating de Portugal para A2; a semana traz a votação final do Orçamento de 2027 na terça e a inflação PCE nos EUA na quarta.",
+      "relevance": "Um rating melhor tende a baixar o custo da dívida do país, positivo para obrigações portuguesas; para ETF globais o impacto é pequeno."
+    },
+    {
+      "title": "A sua semana dia a dia: Rating de França, Ação de Graças e contas da Ibersol",
+      "source": "Jornal de Negócios",
+      "url": "https://www.jornaldenegocios.pt/mercados/detalhe/a-sua-semana-dia-a-dia-rating-de-franca-acao-de-gracas-e-contas-da-ibersol",
+      "summary": "Agenda da semana: indicadores de atividade (PMI) na segunda, cimeira europeia em Bruxelas, Wall Street fechada na quinta e revisão do rating de França pela S&P.",
+      "relevance": "Semanas com feriado nos EUA têm menos negócio e podem ter movimentos mais bruscos; mais uma razão para não reagir a cada dia."
+    },
+    {
+      "title": "Governo vê nova crise no horizonte e culpa oposição",
+      "source": "Correio da Manhã",
+      "url": "https://cmjornal.pt/economia/amp/governo-ve-nova-crise-no-horizonte-e-culpa-oposicao",
+      "summary": "O Governo diz que alterações ao Orçamento de 2027 aprovadas por Chega e PS colocam o país em risco de défice; a oposição rejeita responsabilidades.",
+      "relevance": "A política nacional pode mexer com o PSI e os juros portugueses, mas tem pouco peso num ETF global, onde Portugal é uma fração mínima."
+    },
+    {
+      "title": "Is the stock market down for the year? Only the Nasdaq; the S&P 500 and Dow are barely up for 2026",
+      "source": "Nacionale (AP)",
+      "url": "https://www.nacionale.com/en/articles/is-the-stock-market-down-for-the-year-2026-sp-500-dow-nasdaq-year-to-date-november-20",
+      "summary": "Depois da semana de quedas, o S&P 500 está apenas cerca de 0,9% acima do início do ano e o Nasdaq cerca de 2,7% abaixo.",
+      "relevance": "Um ano pode passar de bom a quase nulo em poucas semanas; o que conta para si são décadas, não meses."
     }
   ],
   "signals": [
     {
       "symbol": "VWCE.DE",
       "action": "MANTER",
-      "reason": "É o núcleo do plano. Continua as compras mensais; depois de uma semana de quedas, cada compra fica mais barata."
+      "reason": "Núcleo do plano. Continuar a compra mensal; as quedas compram mais unidades ao mesmo preço mensal."
     },
     {
       "symbol": "VAGF.DE",
       "action": "MANTER",
-      "reason": "As obrigações subiram de preço com a descida dos juros, cumprindo o papel de amortecedor."
+      "reason": "As obrigações subiram de preço com a descida dos juros e amorteceram a queda. Manter a percentagem definida."
     },
     {
       "symbol": "XEON.DE",
       "action": "MANTER",
-      "reason": "Reserva estável para o fundo de emergência; não é afetada pela queda das bolsas."
+      "reason": "Reserva estável para emergências e curto prazo; não serve para tentar acertar no momento de entrada."
     },
     {
       "symbol": "VUAA.L",
       "action": "MANTER",
-      "reason": "ETF do S&P 500 em correção; não vender em pânico. Se já tens VWCE, não precisas dele (há muita sobreposição)."
+      "reason": "S&P 500 em correção (mais de 10% abaixo do máximo). Para quem já tem, manter; não é altura de vender em pânico."
     },
     {
       "symbol": "IWDA.AS",
       "action": "MANTER",
-      "reason": "Semelhante ao VWCE (países desenvolvidos). Quem já o tem pode mantê-lo; não é preciso ter os dois."
+      "reason": "Alternativa ao VWCE (só países desenvolvidos). Não há razão para trocar; não ter os dois em duplicado."
     },
     {
       "symbol": "SXR8.DE",
       "action": "MANTER",
-      "reason": "Mesma lógica do S&P 500: muito peso em tecnologia, por isso oscila mais nesta fase; manter se já tiveres."
+      "reason": "Mesmo índice que o VUAA/CSPX. Muito concentrado em grandes tecnológicas, por isso mais sensível às quedas da IA."
     },
     {
       "symbol": "CSPX.L",
       "action": "MANTER",
-      "reason": "ETF do S&P 500 em dólares; mesma exposição que SXR8/VUAA, com o risco de câmbio adicional."
+      "reason": "S&P 500 em correção; manter quem já tem e evitar decisões por impulso."
     },
     {
       "symbol": "AAPL",
       "action": "MANTER",
-      "reason": "Caiu com o mercado, sem notícia própria negativa; ação individual deve ser só uma parte pequena da carteira."
+      "reason": "Ação individual; a queda foi sobretudo nas empresas de chips. Peso pequeno na carteira, se tiver."
     },
     {
       "symbol": "MSFT",
-      "action": "MANTER",
-      "reason": "Arrastada pela venda de tecnologia, mas sem notícia específica; manter posição pequena se já tiveres."
+      "action": "REVER",
+      "reason": "É dos maiores investidores em centros de dados de IA, o tema que preocupa o mercado. Verifique se o peso na carteira não é excessivo."
     },
     {
       "symbol": "NVDA",
       "action": "REVER",
-      "reason": "Perdeu 23% na semana e enfrenta uma investigação da SEC que pode demorar meses. Não reforçar até haver clareza e garantir que pesa pouco na carteira."
+      "reason": "Caiu cerca de 23% na semana, com mudança na liderança e muita incerteza. Rever se o peso é aceitável; não reforçar por impulso."
     }
   ],
   "disclaimer": "Informação e análise educativa, não aconselhamento financeiro personalizado.",
-  "lessonTitle": "Concentração: quando poucas empresas mexem com o índice",
-  "lessonBody": "A maioria dos índices, como o S&P 500 ou o índice do VWCE, dá mais peso às empresas maiores (chama-se 'ponderação por capitalização', ou seja, pelo valor em bolsa). Por isso, quando gigantes como a Nvidia caem muito, puxam o índice inteiro para baixo, como aconteceu esta semana. Um ETF global reduz este risco porque junta milhares de empresas de vários países e setores, mas não o elimina, porque as grandes tecnológicas americanas continuam a pesar bastante. Juntar obrigações (VAGF) à carteira é outra forma de não depender só do que acontece a meia dúzia de empresas.",
-  "beginnerNote": "Hoje é domingo e as bolsas estão fechadas: não há nada a fazer. Mantém a compra mensal tal como está, porque a semana foi má mas o plano foi pensado para décadas, e vender depois de quedas é a forma mais comum de transformar perdas temporárias em definitivas."
+  "lessonTitle": "O que é o rating de um país",
+  "lessonBody": "O rating é uma nota dada por agências como a Moody's, a S&P ou a Fitch sobre a probabilidade de um país pagar as suas dívidas. Quanto melhor a nota (A2 é melhor que A3), mais confiança têm os investidores e menor tende a ser o juro que o país paga para pedir dinheiro emprestado. Juros mais baixos poupam dinheiro ao Estado e fazem subir o preço das obrigações que já existem. Para si, que investe em ETF globais, o rating de Portugal pesa pouco, mas ajuda a perceber porque os juros mudam e porque as obrigações sobem quando os juros descem.",
+  "beginnerNote": "Hoje não há nada a fazer: mantenha a compra mensal automática e não olhe para a carteira todos os dias. Depois de uma semana de quedas, vender seria transformar uma perda temporária numa perda real, e o ressalto desta manhã mostra como é impossível acertar no timing."
 }

@@ -1,194 +1,185 @@
 {
-  "date": "2026-11-23",
+  "date": "2026-11-28",
   "generatedBy": "Claude · análise diária",
-  "marketSummary": "Os números da tabela são do fecho de sexta-feira, que terminou uma semana muito dura: o S&P 500 caiu 3,70% no dia e cerca de 8,6% na semana, e o Nasdaq perdeu 10% na semana, a pior desde março de 2020. A causa foi o medo de que o enorme investimento em inteligência artificial, muito dele feito com dívida, não dê lucro suficiente, agravado pela saída de Jensen Huang da liderança da Nvidia e pela estreia fraca da Anthropic em bolsa. Esta segunda-feira de manhã, os futuros americanos (apostas sobre a abertura) recuperavam cerca de 2% a 3%, mas a Ásia continuava nervosa, com a bolsa da Coreia do Sul a cair cerca de 5%. Em Portugal, a Moody's subiu a nota da dívida portuguesa de A3 para A2, mas há tensão política em torno do Orçamento do Estado para 2027, com votação final na terça-feira. A semana é mais curta nos EUA por causa do feriado de Ação de Graças na quinta.",
-  "mood": "risk-off",
+  "marketSummary": "Os números são do fecho de sexta-feira, 27 de novembro (hoje é sábado e as bolsas estão fechadas). Depois de uma semana anterior muito dura, as bolsas recuperaram com força: o S&P 500 subiu 1,60% no dia e cerca de 5,6% na semana, a melhor semana em 19 meses, porque os investidores voltaram a comprar ações de tecnologia e inteligência artificial que tinham caído muito. Na Europa, o Stoxx 600 ganhou 1,2% e o PSI subiu 1,20%, com o BCP a liderar. O ouro disparou mais de 3%, o petróleo recuou antes da reunião da OPEP+ deste domingo e o Bitcoin ficou perto dos 60 mil dólares. O pano de fundo continua exigente: os mercados dão como quase certa uma subida de juros pela Reserva Federal (o banco central dos EUA) a 9 de dezembro, e o BCE também poderá subir juros em 2027.",
+  "mood": "risk-on",
   "indices": [
     {
       "name": "S&P 500",
-      "change": "-3,70%"
+      "change": "+1,60%"
     },
     {
       "name": "Nasdaq Composite",
-      "change": "-5,28%"
+      "change": "+2,31%"
     },
     {
       "name": "Stoxx 600",
-      "change": "-1,89%"
+      "change": "+1,2%"
     },
     {
       "name": "PSI",
-      "change": "-1,39%"
+      "change": "+1,20%"
     },
     {
       "name": "Treasury 10 anos (EUA)",
-      "change": "-10 pb (4,95%)"
+      "change": "+8 pb (4,93%)"
     },
     {
       "name": "Bund 10 anos (Alemanha)",
-      "change": "-10 pb (3,30%)"
+      "change": "+2 pb (3,28%, a meio do dia)"
     },
     {
-      "name": "Petróleo Brent",
-      "change": "-0,74%"
+      "name": "EUR/USD",
+      "change": "-0,31% (1,093)"
     },
     {
       "name": "Ouro",
-      "change": "-3,95%"
+      "change": "+3,2% a +3,8% (≈3.650-3.670 USD/onça)"
     }
   ],
   "tips": [
     {
-      "title": "A compra mensal do VWCE continua igual",
+      "title": "Continua a comprar o mundo todos os meses",
       "instrument": "VWCE · Vanguard FTSE All-World UCITS ETF (Acc)",
-      "body": "Quando as bolsas caem, a mesma prestação mensal compra mais unidades do ETF, a preços mais baixos. É assim que o investimento automático trabalha a seu favor nas quedas, sem ter de adivinhar o melhor momento. O VWCE tem cerca de 4.000 empresas de dezenas de países, por isso a queda de algumas tecnológicas não decide sozinha o seu futuro.",
+      "body": "Numa semana as bolsas caíram quase 9%, na seguinte recuperaram mais de 5%. Quem tentou fugir e voltar provavelmente vendeu barato e comprou caro. O VWCE junta milhares de empresas de todo o mundo num só ETF, e o investimento mensal automático compra mais unidades quando está barato e menos quando está caro, sem teres de adivinhar nada.",
       "horizon": "longo",
       "risk": "médio",
-      "suggestedAmount": "a parte de ações do seu plano base (sem mudar a percentagem)",
-      "potential": "historicamente 6-8%/ano em média em ações globais a muito longo prazo, com anos negativos pelo meio; não é garantido"
+      "suggestedAmount": "a fatia principal do plano (ex.: 70-80% do investimento mensal)",
+      "potential": "6-8%/ano cenário base a 15+ anos, com anos negativos pelo meio; nada garantido"
     },
     {
-      "title": "As obrigações estão a fazer o seu trabalho",
-      "instrument": "VAGF · Vanguard Global Aggregate Bond UCITS ETF EUR Hedged (Acc)",
-      "body": "Na sexta-feira, enquanto as ações caíam, os juros das obrigações do Estado desceram cerca de 0,1 pontos, o que faz subir o preço das obrigações que já existem. É por isso que o plano tem uma parte em obrigações: amortece as quedas. Mantenha a percentagem que definiu e, se as ações caírem muito, a regra de reequilíbrio anual (voltar às percentagens iniciais) trata do resto.",
-      "horizon": "médio",
-      "risk": "baixo",
-      "suggestedAmount": "a parte de obrigações do seu plano base",
-      "potential": "cerca de 2-4%/ano cenário base, com menos oscilação que as ações"
-    },
-    {
-      "title": "Dinheiro de curto prazo fora da bolsa",
+      "title": "Juros a subir tornam o monetário mais interessante",
       "instrument": "XEON · Xtrackers II EUR Overnight Rate Swap UCITS ETF (Acc)",
-      "body": "O XEON acompanha a taxa de juro de um dia na zona euro e quase não oscila. Serve para o fundo de emergência (3 a 6 meses de despesas) ou para dinheiro de que vai precisar nos próximos 2-3 anos. Semanas como a passada mostram porque esse dinheiro não deve estar em ações: assim nunca é obrigado a vender em baixa.",
+      "body": "O XEON acompanha a taxa de juro de um dia na zona euro, que segue de perto as decisões do BCE. Se o BCE subir juros em 2027, como os mercados esperam, este ETF passa a render mais, quase sem oscilações. Serve para dinheiro que poderás precisar nos próximos 1-3 anos, não para crescer a longo prazo.",
       "horizon": "curto",
       "risk": "baixo",
-      "suggestedAmount": "o valor do fundo de emergência, antes de investir em ações",
-      "potential": "próximo da taxa de juro do BCE, menos custos"
+      "suggestedAmount": "ex.: 10% do investimento mensal, ou o teu fundo de emergência",
+      "potential": "próximo da taxa de juro de curto prazo do BCE; não bate a inflação por muito"
     },
     {
-      "title": "Ideia complementar: obrigações portuguesas depois da subida de rating",
-      "instrument": "Certificados do Tesouro / obrigações do Tesouro português",
-      "body": "A Moody's subiu a nota de Portugal para A2, o que indica menor risco de o Estado não pagar. O juro a 10 anos fechou sexta perto de 3,8%. Pode ser um complemento para quem quer algo mais simples e próximo, mas tem risco de concentração num só país, e a incerteza política em torno do Orçamento de 2027 pode fazer oscilar os preços.",
+      "title": "Obrigações: o preço cai agora, o rendimento futuro sobe",
+      "instrument": "VAGF · Vanguard Global Aggregate Bond UCITS ETF EUR Hedged (Acc)",
+      "body": "Com o Bund alemão a 3,3% e o Treasury americano perto de 4,9%, as obrigações novas pagam bastante mais do que há uns anos. Quando os juros sobem, as obrigações antigas que o ETF já tem perdem algum valor, mas as novas que entram rendem mais. A versão com cobertura em euros evita que a subida ou descida do dólar mexa no teu saldo.",
       "horizon": "médio",
       "risk": "baixo",
-      "suggestedAmount": "no máximo 5-10% do investimento mensal, dentro da parte de obrigações",
-      "potential": "cerca de 3-4%/ano se mantidas até ao vencimento"
+      "suggestedAmount": "ex.: 10-20% do investimento mensal",
+      "potential": "3-4%/ano cenário base, com oscilações se os juros continuarem a subir"
     },
     {
-      "title": "Não tente apanhar a faca a cair nas tecnológicas",
-      "instrument": "NVDA · Nvidia (ação individual)",
-      "body": "A Nvidia caiu cerca de 23% na semana e 14% só na sexta. Pode parecer uma pechincha, mas há muita incerteza (mudança de liderança, investigação e dúvidas sobre a rentabilidade da IA). Se mesmo assim quiser apostar, limite-se a um valor que aceite perder em grande parte; o VWCE já lhe dá exposição à Nvidia de forma diversificada.",
+      "title": "Ouro como pequena proteção, não como aposta",
+      "instrument": "SGLN · iShares Physical Gold ETC",
+      "body": "O ouro subiu mais de 3% num só dia, o que mostra que também é volátil (oscila muito). Não paga juros nem dividendos, mas costuma aguentar-se quando há medo nos mercados. Se quiseres, uma parte muito pequena pode equilibrar a carteira; não compres só porque subiu esta semana.",
       "horizon": "longo",
       "risk": "alto",
-      "suggestedAmount": "0% recomendado para principiantes; se insistir, menos de 5% do investimento mensal",
-      "potential": "muito incerto: pode recuperar fortemente ou continuar a cair"
+      "suggestedAmount": "opcional, no máximo 5% do investimento mensal",
+      "potential": "sem rendimento próprio; valor depende do medo e da inflação, pode cair 20%+ num ano"
     }
   ],
   "news": [
     {
-      "title": "US futures bounce as Asia scrambles to shore up stocks after AI-driven rout",
-      "source": "Reuters (via Yahoo Finance)",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/us-futures-bounce-while-asia-234419517.html",
-      "summary": "Os futuros do S&P 500 subiam 2% e os do Nasdaq 100 quase 3% na madrugada de segunda, enquanto a Coreia do Sul caía cerca de 5% e as autoridades asiáticas preparavam medidas de apoio.",
-      "relevance": "Depois de quedas fortes, é comum haver ressaltos; nem a queda nem o ressalto devem mudar um plano mensal de longo prazo."
+      "title": "S&P 500 tem a melhor semana em 19 meses com recuperação das ações de IA",
+      "source": "The Motley Fool",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/11/27/stock-market-today-nov-27-s-and-p-500-posts-best-week-in-19-months-as-ai-stocks-rebound/",
+      "summary": "O S&P 500 subiu 1,60% para 7.297 pontos e o Nasdaq 2,31%, numa sessão mais curta depois do feriado de Ação de Graças. Amazon (+3,96%) e Micron (+7,60%) estiveram entre as maiores subidas.",
+      "relevance": "Mostra como as bolsas podem recuperar depressa depois de uma queda forte: quem manteve o plano mensal não perdeu esta recuperação."
     },
     {
-      "title": "Asia stocks slide as AI rout deepens despite rebound in U.S. futures",
-      "source": "Investing.com",
-      "url": "https://za.investing.com/news/stock-market-news/asia-stocks-slide-as-ai-rout-deepens-despite-rebound-in-us-futures-4591008",
-      "summary": "A Ásia continuou a cair por causa do medo em torno da IA; o índice MSCI Ásia-Pacífico sem Japão está cerca de 18% abaixo do máximo de junho.",
-      "relevance": "O VWCE inclui a Ásia, por isso também sente estas quedas, mas a diversificação por regiões evita depender de um só mercado."
+      "title": "Dólar caminha para ganho semanal com o regresso do apetite pelo risco",
+      "source": "Reuters (via SRN News)",
+      "url": "https://srnnews.com/dollar-lingers-near-22-month-peak-as-ai-worries-simmer/",
+      "summary": "O euro recuou para cerca de 1,093 dólares. Os mercados de futuros dão 99% de probabilidade a uma subida de juros pela Reserva Federal em dezembro.",
+      "relevance": "Um dólar mais forte faz subir em euros o valor das ações americanas que tens no VWCE; quando o dólar cai, acontece o contrário. A longo prazo, este efeito tende a equilibrar-se."
     },
     {
-      "title": "BCP cai 4% e tomba PSI. Bolsas europeias fecham em forte queda com 'risk-off' a dominar",
-      "source": "Jornal Económico",
-      "url": "https://jornaleconomico.sapo.pt/noticias/bcp-cai-4-e-tomba-psi-bolsas-europeias-fecham-em-forte-queda-com-risk-off-a-dominar/",
-      "summary": "O PSI caiu 1,39% para 9.279,88 pontos na sexta, com o BCP a perder 4%; o Stoxx 600 recuou 1,89% e os juros alemães e portugueses desceram.",
-      "relevance": "Mostra que ações e obrigações se moveram em sentidos opostos, exatamente o equilíbrio que um plano com VWCE e VAGF procura."
+      "title": "Take Five: um dezembro para recordar",
+      "source": "Reuters (via Investing.com)",
+      "url": "https://www.investing.com/news/economy-news/take-five-a-december-to-remember-5053153",
+      "summary": "A agenda de dezembro inclui a reunião da Reserva Federal a 8-9 de dezembro, o depoimento de Jensen Huang no Senado a 3 de dezembro, a reunião da OPEP+ e as eleições em Espanha, ambas no domingo.",
+      "relevance": "Vem aí um mês com muitos acontecimentos que podem mexer nos mercados; para um plano mensal, isto é ruído normal e não pede alterações."
     },
     {
-      "title": "ECO da Semana: OE2027, proposta de Costa para UE e a Black Friday",
+      "title": "Bolsa em queda enfrenta dados do emprego e juros como próximos testes",
+      "source": "Reuters (via KWSN)",
+      "url": "https://kwsn.com/2026/11/27/sliding-stock-market-confronts-jobs-data-rate-view-as-next-tests/",
+      "summary": "Antes da subida de sexta, o S&P 500 estava cerca de 8% abaixo do recorde de 6 de outubro e o Nasdaq mais de 14%. O relatório do emprego de novembro, esperado para a próxima semana, deverá mostrar 90 mil novos empregos.",
+      "relevance": "Uma queda de 10% ou mais face ao máximo chama-se correção e acontece com frequência; não é motivo para parar o investimento mensal."
+    },
+    {
+      "title": "Juros das obrigações da zona euro sobem com regresso do apetite pelo risco",
+      "source": "Reuters / Economic Times (via FVBB)",
+      "url": "https://fvbb.com/ns/eurozone-bond-yields-rise-as-investors/332982",
+      "summary": "A yield do Bund a 10 anos subiu 1,8 pontos base para 3,284%. As atas do BCE mostram que alguns membros queriam subir juros em outubro, e o mercado prevê duas subidas até junho de 2027.",
+      "relevance": "Juros mais altos na Europa fazem render mais o XEON e as obrigações novas do VAGF, mas podem pesar um pouco no preço das obrigações já existentes."
+    },
+    {
+      "title": "Orçamento do Estado para 2027 aprovado em votação final graças à abstenção do PS",
       "source": "ECO",
-      "url": "https://eco.sapo.pt/2026/11/22/eco-da-semana-oe2027-proposta-de-costa-para-ue-e-a-black-friday",
-      "summary": "A Moody's subiu o rating de Portugal para A2; a semana traz a votação final do Orçamento de 2027 na terça e a inflação PCE nos EUA na quarta.",
-      "relevance": "Um rating melhor tende a baixar o custo da dívida do país, positivo para obrigações portuguesas; para ETF globais o impacto é pequeno."
+      "url": "https://eco.sapo.pt/2026/11/24/orcamento-do-estado-para-2027-aprovado-em-votacao-final-gracas-a-abstencao-do-ps/",
+      "summary": "O Orçamento do Estado para 2027 foi aprovado na votação final de terça-feira, 24 de novembro, com a abstenção do PS e do JPP. Bruxelas alertou que a despesa pública cresce acima do recomendado.",
+      "relevance": "Mais estabilidade política em Portugal é positiva para a dívida portuguesa, mas pesa pouco num ETF global, onde Portugal é uma parte muito pequena."
     },
     {
-      "title": "A sua semana dia a dia: Rating de França, Ação de Graças e contas da Ibersol",
-      "source": "Jornal de Negócios",
-      "url": "https://www.jornaldenegocios.pt/mercados/detalhe/a-sua-semana-dia-a-dia-rating-de-franca-acao-de-gracas-e-contas-da-ibersol",
-      "summary": "Agenda da semana: indicadores de atividade (PMI) na segunda, cimeira europeia em Bruxelas, Wall Street fechada na quinta e revisão do rating de França pela S&P.",
-      "relevance": "Semanas com feriado nos EUA têm menos negócio e podem ter movimentos mais bruscos; mais uma razão para não reagir a cada dia."
-    },
-    {
-      "title": "Governo vê nova crise no horizonte e culpa oposição",
-      "source": "Correio da Manhã",
-      "url": "https://cmjornal.pt/economia/amp/governo-ve-nova-crise-no-horizonte-e-culpa-oposicao",
-      "summary": "O Governo diz que alterações ao Orçamento de 2027 aprovadas por Chega e PS colocam o país em risco de défice; a oposição rejeita responsabilidades.",
-      "relevance": "A política nacional pode mexer com o PSI e os juros portugueses, mas tem pouco peso num ETF global, onde Portugal é uma fração mínima."
-    },
-    {
-      "title": "Is the stock market down for the year? Only the Nasdaq; the S&P 500 and Dow are barely up for 2026",
-      "source": "Nacionale (AP)",
-      "url": "https://www.nacionale.com/en/articles/is-the-stock-market-down-for-the-year-2026-sp-500-dow-nasdaq-year-to-date-november-20",
-      "summary": "Depois da semana de quedas, o S&P 500 está apenas cerca de 0,9% acima do início do ano e o Nasdaq cerca de 2,7% abaixo.",
-      "relevance": "Um ano pode passar de bom a quase nulo em poucas semanas; o que conta para si são décadas, não meses."
+      "title": "Bolsa de Lisboa fecha a subir 1,20% numa Europa positiva",
+      "source": "Executive Digest / Lusa",
+      "url": "https://executivedigest.sapo.pt/bolsa-de-lisboa-fecha-a-subir-120-numa-europa-positiva/",
+      "summary": "O PSI subiu 1,20% para 9.489,66 pontos, com 14 das 16 ações em alta e o BCP a liderar (+2,45%). Madrid ganhou 1,72% e Frankfurt 0,90%.",
+      "relevance": "A bolsa portuguesa acompanhou a Europa; para quem investe no mundo inteiro, o importante é a tendência global, não um mercado só."
     }
   ],
   "signals": [
     {
       "symbol": "VWCE.DE",
       "action": "MANTER",
-      "reason": "Núcleo do plano. Continuar a compra mensal; as quedas compram mais unidades ao mesmo preço mensal."
+      "reason": "É o núcleo do plano. A recuperação desta semana mostra porque vale a pena continuar a comprar todos os meses, haja subidas ou descidas."
     },
     {
       "symbol": "VAGF.DE",
       "action": "MANTER",
-      "reason": "As obrigações subiram de preço com a descida dos juros e amorteceram a queda. Manter a percentagem definida."
+      "reason": "As yields altas tornam as obrigações mais rentáveis daqui para a frente. Pode oscilar se a Fed e o BCE subirem juros, mas amortece as quedas das ações."
     },
     {
       "symbol": "XEON.DE",
       "action": "MANTER",
-      "reason": "Reserva estável para emergências e curto prazo; não serve para tentar acertar no momento de entrada."
+      "reason": "Com o BCE a admitir subir juros, o rendimento do monetário deve manter-se ou subir. Ideal para dinheiro de curto prazo."
     },
     {
       "symbol": "VUAA.L",
-      "action": "MANTER",
-      "reason": "S&P 500 em correção (mais de 10% abaixo do máximo). Para quem já tem, manter; não é altura de vender em pânico."
+      "action": "REVER",
+      "reason": "Replica o S&P 500, que já representa grande parte do VWCE. Se tiveres os dois, estás a reforçar muito os EUA e as grandes tecnológicas sem perceberes."
     },
     {
       "symbol": "IWDA.AS",
-      "action": "MANTER",
-      "reason": "Alternativa ao VWCE (só países desenvolvidos). Não há razão para trocar; não ter os dois em duplicado."
+      "action": "REVER",
+      "reason": "Cobre os países desenvolvidos e sobrepõe-se quase totalmente ao VWCE. Para simplificar, basta um dos dois."
     },
     {
       "symbol": "SXR8.DE",
-      "action": "MANTER",
-      "reason": "Mesmo índice que o VUAA/CSPX. Muito concentrado em grandes tecnológicas, por isso mais sensível às quedas da IA."
+      "action": "REVER",
+      "reason": "Também é um ETF do S&P 500, igual ao VUAA e ao CSPX. Ter vários destes não diversifica; escolhe no máximo um, ou fica só pelo VWCE."
     },
     {
       "symbol": "CSPX.L",
-      "action": "MANTER",
-      "reason": "S&P 500 em correção; manter quem já tem e evitar decisões por impulso."
+      "action": "REVER",
+      "reason": "Mesmo índice que o SXR8 e o VUAA, e cotado em dólares em Londres. Para um principiante na Europa, o VWCE já inclui estas empresas."
     },
     {
       "symbol": "AAPL",
       "action": "MANTER",
-      "reason": "Ação individual; a queda foi sobretudo nas empresas de chips. Peso pequeno na carteira, se tiver."
+      "reason": "Subiu cerca de 0,8% na sexta. Se já tens, mantém como parte pequena da carteira; a Apple já está dentro do VWCE."
     },
     {
       "symbol": "MSFT",
-      "action": "REVER",
-      "reason": "É dos maiores investidores em centros de dados de IA, o tema que preocupa o mercado. Verifique se o peso na carteira não é excessivo."
+      "action": "MANTER",
+      "reason": "Subiu cerca de 0,6% na sexta, mas o setor da IA continua muito volátil. Se já tens, mantém com peso pequeno; não é preciso reforçar."
     },
     {
       "symbol": "NVDA",
       "action": "REVER",
-      "reason": "Caiu cerca de 23% na semana, com mudança na liderança e muita incerteza. Rever se o peso é aceitável; não reforçar por impulso."
+      "reason": "A empresa passou semanas de grande instabilidade na liderança, e Jensen Huang testemunha no Senado americano a 3 de dezembro. Se tiveres, confirma que não pesa mais do que uma pequena parte do total."
     }
   ],
   "disclaimer": "Informação e análise educativa, não aconselhamento financeiro personalizado.",
-  "lessonTitle": "O que é o rating de um país",
-  "lessonBody": "O rating é uma nota dada por agências como a Moody's, a S&P ou a Fitch sobre a probabilidade de um país pagar as suas dívidas. Quanto melhor a nota (A2 é melhor que A3), mais confiança têm os investidores e menor tende a ser o juro que o país paga para pedir dinheiro emprestado. Juros mais baixos poupam dinheiro ao Estado e fazem subir o preço das obrigações que já existem. Para si, que investe em ETF globais, o rating de Portugal pesa pouco, mas ajuda a perceber porque os juros mudam e porque as obrigações sobem quando os juros descem.",
-  "beginnerNote": "Hoje não há nada a fazer: mantenha a compra mensal automática e não olhe para a carteira todos os dias. Depois de uma semana de quedas, vender seria transformar uma perda temporária numa perda real, e o ressalto desta manhã mostra como é impossível acertar no timing."
+  "lessonTitle": "Porque é que a subida dos juros mexe nas obrigações",
+  "lessonBody": "A yield é o rendimento anual que uma obrigação paga a quem a compra hoje, e funciona como uma balança: quando a yield sobe, o preço das obrigações que já existem desce, e vice-versa. Isto acontece porque ninguém quer pagar o mesmo por uma obrigação antiga que rende 2% se as novas já rendem 3,3%. Esta semana a yield do Treasury americano subiu para perto de 4,9% e a do Bund alemão está em torno de 3,3%, porque os mercados esperam que a Fed e o BCE subam juros. Para quem compra o VAGF todos os meses, isto tem um lado bom: cada nova compra entra a render mais, e com o tempo esse rendimento extra compensa as perdas de preço.",
+  "beginnerNote": "Mantém o plano mensal tal como está e não reajas à euforia desta semana, tal como não devias ter reagido ao pânico da anterior. O investimento automático funciona precisamente porque não depende de adivinhar o que o mercado vai fazer."
 }

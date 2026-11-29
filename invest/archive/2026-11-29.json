@@ -1,0 +1,185 @@
+{
+  "date": "2026-11-29",
+  "generatedBy": "Claude · análise diária",
+  "marketSummary": "Hoje é domingo e as bolsas estão fechadas, por isso os números são do fecho de sexta-feira, 27 de novembro. Foi uma semana de recuperação forte: o S&P 500 subiu 1,60% na sexta e 5,6% na semana, a melhor desde abril de 2025, puxado pelas ações de chips e tecnologia e por uma subida das bolsas da China. Na Europa, o Stoxx 600 ganhou 1,07% e o PSI subiu 1,20%, com 14 das 16 empresas a subir. Mesmo assim, novembro continua negativo (o S&P 500 cai 3,7% no mês, a caminho do pior novembro desde 2008) porque a inflação nos EUA está alta e o mercado espera que a Reserva Federal suba juros a 8-9 de dezembro. Hoje a OPEP+ reúne-se para decidir a produção de petróleo de 2027, e o Bitcoin continua fraco, perto dos 59.500 dólares.",
+  "mood": "neutro",
+  "indices": [
+    {
+      "name": "S&P 500",
+      "change": "+1,60% (7.297)"
+    },
+    {
+      "name": "Nasdaq Composite",
+      "change": "+2,31% (24.130)"
+    },
+    {
+      "name": "Stoxx 600",
+      "change": "+1,07% (643,81)"
+    },
+    {
+      "name": "PSI",
+      "change": "+1,20% (9.489,66)"
+    },
+    {
+      "name": "Treasury 10 anos (EUA)",
+      "change": "+8 pb (4,93%)"
+    },
+    {
+      "name": "EUR/USD",
+      "change": "-0,29% (1,0939)"
+    },
+    {
+      "name": "Ouro",
+      "change": "+2,9% (≈3.675 USD/onça)"
+    },
+    {
+      "name": "Bitcoin",
+      "change": "-1,1% (≈59.845 USD)"
+    }
+  ],
+  "tips": [
+    {
+      "title": "O plano mensal é a tua melhor ferramenta num mês agitado",
+      "instrument": "VWCE · Vanguard FTSE All-World UCITS ETF (Acc)",
+      "body": "Novembro teve uma semana de quedas fortes seguida da melhor semana em 19 meses. Ninguém consegue prever estas viragens com regularidade. Ao investires o mesmo valor todos os meses no VWCE, compras mais unidades quando o preço está baixo e menos quando está alto, e isso faz o trabalho por ti.",
+      "horizon": "longo",
+      "risk": "médio",
+      "suggestedAmount": "a fatia principal do plano (ex.: 70-80% do investimento mensal)",
+      "potential": "6-8%/ano cenário base a 15+ anos, com anos negativos pelo meio; nada garantido"
+    },
+    {
+      "title": "Obrigações para amortecer os sustos",
+      "instrument": "VAGF · Vanguard Global Aggregate Bond UCITS ETF EUR Hedged (Acc)",
+      "body": "Com o Treasury americano a 10 anos em 4,93%, as obrigações novas pagam juros bem mais altos do que há poucos anos. Se a Reserva Federal subir juros em dezembro, o preço do VAGF pode descer um pouco no curto prazo, mas o rendimento futuro sobe. A cobertura em euros (hedged) evita que as oscilações do dólar mexam no teu saldo.",
+      "horizon": "médio",
+      "risk": "baixo",
+      "suggestedAmount": "ex.: 10-20% do investimento mensal",
+      "potential": "3-4%/ano cenário base; pode oscilar se os juros continuarem a subir"
+    },
+    {
+      "title": "Monetário para o dinheiro de curto prazo",
+      "instrument": "XEON · Xtrackers II EUR Overnight Rate Swap UCITS ETF (Acc)",
+      "body": "O XEON acompanha a taxa de juro diária da zona euro e quase não oscila. É o sítio certo para o fundo de emergência ou para dinheiro que vais precisar em 1-3 anos, porque não sofre com as quedas das bolsas. Não serve para fazer crescer o património a longo prazo.",
+      "horizon": "curto",
+      "risk": "baixo",
+      "suggestedAmount": "ex.: 10% do investimento mensal, ou o teu fundo de emergência",
+      "potential": "próximo da taxa de juro de curto prazo do BCE"
+    },
+    {
+      "title": "Semicondutores: potencial alto, sustos também",
+      "instrument": "SMH · VanEck Semiconductor UCITS ETF",
+      "body": "As empresas de chips lideraram a subida de sexta (o índice do setor subiu mais de 4% nos EUA e a ASML e a Infineon também subiram na Europa). Este setor está no centro da inteligência artificial, mas pode cair 30-40% em poucos meses, como se viu em novembro. Se quiseres uma ideia complementar, mantém-na muito pequena e para muitos anos; lembra-te de que o VWCE já tem estas empresas.",
+      "horizon": "longo",
+      "risk": "alto",
+      "suggestedAmount": "opcional, no máximo 5% do investimento mensal",
+      "potential": "pode bater o mercado em anos bons e perder muito em anos maus; sem garantia"
+    }
+  ],
+  "news": [
+    {
+      "title": "S&P 500 precisa de uma segunda-feira enorme para evitar o pior novembro desde 2008",
+      "source": "24/7 Wall St.",
+      "url": "https://247wallst.com/investing/2026/11/28/one-day-left-the-sp-500-needs-a-huge-monday-to-avoid-its-worst-november-since-2008/",
+      "summary": "Apesar da subida de 1,6% na sexta, o S&P 500 cai 3,73% em novembro e o Nasdaq 5,14%. No ano, o S&P 500 ainda sobe cerca de 6,8%.",
+      "relevance": "Um mês mau não apaga um ano positivo. Quem investe todos os meses durante anos vai viver muitos meses assim."
+    },
+    {
+      "title": "O fecho de sexta: chips e China levam Wall Street à melhor semana em 19 meses",
+      "source": "The Weekend Spread",
+      "url": "https://theweekendspread.substack.com/p/the-close-friday-november-27-2026",
+      "summary": "A sessão foi curta por causa do feriado de Ação de Graças, com todos os setores do S&P 500 a subir e os chips na liderança. A inflação subjacente nos EUA está em 3,3%, o que mantém em cima da mesa uma subida de juros da Fed em dezembro.",
+      "relevance": "Subidas rápidas com pouco volume de negociação podem inverter-se depressa; o plano mensal protege-te de tentar adivinhar."
+    },
+    {
+      "title": "Bolsas europeias sobem com caça às pechinchas; Stoxx 600 tem a maior subida semanal desde maio",
+      "source": "World Today Journal (via Newspim)",
+      "url": "https://world-today-journal.com/european-stocks-surge-on-bargain-hunting-stoxx-600-posts-largest-weekly-gain-since-mid-may/",
+      "summary": "O Stoxx 600 subiu 1,07% para 643,81 pontos e cerca de 3% na semana, com tecnologia, mineiras e defesa a liderar. Os EUA ponderam novas tarifas sobre produtos europeus, mas o mercado reagiu com calma.",
+      "relevance": "Cerca de 15% do VWCE são empresas europeias, por isso estas subidas também te tocam diretamente."
+    },
+    {
+      "title": "Bolsa de Lisboa fecha a subir 1,20% numa Europa positiva",
+      "source": "Executive Digest (Lusa)",
+      "url": "https://executivedigest.sapo.pt/bolsa-de-lisboa-fecha-a-subir-120-numa-europa-positiva/",
+      "summary": "O PSI subiu 1,20% para 9.489,66 pontos, com 14 das 16 cotadas em alta. O BCP liderou, a subir 2,45% para 1,07 euros.",
+      "relevance": "Portugal pesa muito pouco num ETF global; é por isso que um ETF mundial diversifica mais do que comprar só empresas portuguesas."
+    },
+    {
+      "title": "Ministros da OPEP+ reúnem-se hoje para definir a produção de petróleo de 2027",
+      "source": "Wisevoter",
+      "url": "https://wisevoter.com/world/2026/11/29/opec-ministers-meet-2027-oil-production-plans",
+      "summary": "A reunião virtual de domingo deverá discutir as quotas de produção de 2027. Antes da reunião, as fontes apontavam para a manutenção das metas atuais pelo menos até ao primeiro trimestre de 2027.",
+      "relevance": "O preço do petróleo afeta a inflação e, por isso, os juros; mas para um ETF global é apenas um dos muitos fatores."
+    },
+    {
+      "title": "Mercado cripto: Bitcoin perto dos 59.500 dólares e a recuperação de sexta perde força",
+      "source": "Eurasia Business News",
+      "url": "https://eurasiabusinessnews.com/2026/11/28/crypto-market-today-november-28-2026-bitcoin-near-59500-as-fridays-rebound-fades/",
+      "summary": "O Bitcoin chegou a 62.100 dólares na sexta mas recuou. Está cerca de 52% abaixo do máximo de outubro de 2025 e cai cerca de 20% em novembro.",
+      "relevance": "Mostra o risco muito alto das criptomoedas: perder metade do valor num ano é possível. Não fazem parte do teu plano base."
+    },
+    {
+      "title": "Take Five: um dezembro para recordar",
+      "source": "Reuters (via Investing.com)",
+      "url": "https://www.investing.com/news/economy-news/take-five-a-december-to-remember-5053153",
+      "summary": "Dezembro traz a reunião da Reserva Federal a 8-9 de dezembro, a reunião da OPEP+ e outros eventos políticos que podem mexer nos mercados.",
+      "relevance": "Haverá muitas manchetes nas próximas semanas; nenhuma delas pede que alteres um plano de longo prazo."
+    }
+  ],
+  "signals": [
+    {
+      "symbol": "VWCE.DE",
+      "action": "MANTER",
+      "reason": "É o núcleo do plano. Novembro mostrou quedas e recuperações rápidas; continuar a comprar todos os meses é a forma mais simples de lidar com isso."
+    },
+    {
+      "symbol": "VAGF.DE",
+      "action": "MANTER",
+      "reason": "Os juros altos tornam as obrigações mais rentáveis daqui para a frente. Pode oscilar com a decisão da Fed em dezembro, mas ajuda a amortecer quedas das ações."
+    },
+    {
+      "symbol": "XEON.DE",
+      "action": "MANTER",
+      "reason": "Rendimento estável ligado aos juros do BCE. Ideal para dinheiro de curto prazo e fundo de emergência."
+    },
+    {
+      "symbol": "VUAA.L",
+      "action": "REVER",
+      "reason": "Replica o S&P 500, que já é uma grande parte do VWCE. Ter os dois concentra muito a carteira nos EUA e nas grandes tecnológicas."
+    },
+    {
+      "symbol": "IWDA.AS",
+      "action": "REVER",
+      "reason": "Cobre os países desenvolvidos e sobrepõe-se quase totalmente ao VWCE. Para manter as coisas simples, basta um dos dois."
+    },
+    {
+      "symbol": "SXR8.DE",
+      "action": "REVER",
+      "reason": "Outro ETF do S&P 500, igual ao VUAA e ao CSPX. Ter vários destes não diversifica; o VWCE já inclui estas empresas."
+    },
+    {
+      "symbol": "CSPX.L",
+      "action": "REVER",
+      "reason": "Mesmo índice que o SXR8 e o VUAA, cotado em dólares em Londres. Para um principiante na Europa, não acrescenta nada ao VWCE."
+    },
+    {
+      "symbol": "AAPL",
+      "action": "MANTER",
+      "reason": "Se já tens, mantém como parte pequena da carteira. A Apple já está dentro do VWCE, por isso não precisas de reforçar."
+    },
+    {
+      "symbol": "MSFT",
+      "action": "MANTER",
+      "reason": "O setor tecnológico recuperou na sexta, mas continua muito volátil. Se já tens, mantém com peso pequeno."
+    },
+    {
+      "symbol": "NVDA",
+      "action": "REVER",
+      "reason": "Subiu só 0,8% na sexta, travada por notícias sobre vendas para a China e por investigações à empresa que continuam em curso. Se tiveres, confirma que pesa pouco no total."
+    }
+  ],
+  "disclaimer": "Informação e análise educativa, não aconselhamento financeiro personalizado.",
+  "lessonTitle": "Um mês mau não é um ano mau",
+  "lessonBody": "O S&P 500 está a caminho do pior novembro desde 2008, mas no conjunto do ano ainda sobe cerca de 7%. Isto mostra que o horizonte temporal muda tudo: num mês, as bolsas podem cair bastante; ao longo de 10 ou 20 anos, a tendência histórica tem sido de subida, embora sem garantias. Os meses negativos são normais e acontecem em quase todos os anos. Quem investe com um plano mensal deve olhar para o resultado ao longo de muitos anos, não para o extrato de um mês.",
+  "beginnerNote": "Hoje não há nada a fazer: as bolsas estão fechadas e o teu plano mensal continua a funcionar sozinho. Um novembro negativo é ruído normal num horizonte de 15 ou 20 anos, por isso mantém o investimento automático como está."
+}

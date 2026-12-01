@@ -1,114 +1,185 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "generatedBy": "Claude · análise diária",
-  "marketSummary": "Hoje é o último dia de novembro e as bolsas europeias e americanas ainda não abriram, por isso os números são do fecho de sexta-feira, 27 de novembro, quando o S&P 500 subiu 1,60% e fechou a melhor semana desde abril de 2025 (+5,6%). Esta manhã a Ásia continua a subir (o Nikkei, do Japão, ganha cerca de 1,6%) e os futuros das bolsas americanas apontam para uma abertura positiva, com o regresso do interesse pelas empresas de inteligência artificial. No domingo, a OPEP+ (o grupo dos grandes países produtores de petróleo) não chegou a acordo sobre a produção de 2027 e adiou a decisão para junho; o Brent está perto dos 95 dólares e caminha para uma queda de cerca de 20% em novembro. O grande tema da semana continua a ser a Reserva Federal americana: o mercado dá como quase certa uma subida de juros a 9 de dezembro, e na sexta saem os números do emprego nos EUA.",
+  "marketSummary": "Na segunda-feira, último dia de novembro, as bolsas americanas fecharam em alta: o S&P 500 subiu 0,65% e o Nasdaq 1,45%, puxados pelo regresso do interesse nas empresas de inteligência artificial e de chips. Mesmo assim, novembro foi o pior mês para o S&P 500 e o Nasdaq desde 2008, com o S&P a cair cerca de 3,2% no mês, depois de ter entrado em 'correção' (uma queda de 10% face ao máximo) a meio do mês. Na Europa o Stoxx 600 ficou estável e perdeu 0,4% em novembro, com receios sobre o retorno dos investimentos em IA e as eleições em Espanha; Lisboa subiu 0,56%, ajudada pela Galp. Os juros americanos voltaram a subir porque o mercado dá como praticamente certa uma subida das taxas da Reserva Federal a 9 de dezembro, e a Bitcoin perdeu mais de 20% no mês. Hoje de manhã a Ásia está mista e os futuros europeus apontam para ligeiras subidas.",
   "mood": "neutro",
   "indices": [
-    {"name": "S&P 500", "change": "+1,60% (7.297, fecho de sexta)"},
-    {"name": "Stoxx 600", "change": "+1,07% (643,85, fecho de sexta)"},
-    {"name": "PSI", "change": "+1,20% (9.489,66, fecho de sexta)"},
-    {"name": "Treasury 10 anos (EUA)", "change": "+8 pb (4,93%, fecho de sexta)"},
-    {"name": "Bund 10 anos (Alemanha)", "change": "+1 pb (3,27%, fecho de sexta)"},
-    {"name": "EUR/USD", "change": "-0,16% (1,0957, referência BCE de sexta)"},
-    {"name": "Petróleo Brent", "change": "-1,17% (95,44 USD/barril, fecho de sexta)"},
-    {"name": "Bitcoin", "change": "+1,0% em 24h (≈60.050 USD, segunda de manhã)"}
+    {
+      "name": "S&P 500",
+      "change": "+0,65% (7.344,73)"
+    },
+    {
+      "name": "Nasdaq",
+      "change": "+1,45% (24.479,21)"
+    },
+    {
+      "name": "Stoxx 600",
+      "change": "+0,01% (643,92)"
+    },
+    {
+      "name": "PSI",
+      "change": "+0,56% (9.542,60)"
+    },
+    {
+      "name": "Treasury 10 anos (EUA)",
+      "change": "+9 pb (≈4,96%)"
+    },
+    {
+      "name": "EUR/USD",
+      "change": "-0,3% (1,0900)"
+    },
+    {
+      "name": "Petróleo WTI",
+      "change": "-0,82% (82,40 USD)"
+    },
+    {
+      "name": "Bitcoin",
+      "change": "-1,5% (≈58.500 USD)"
+    }
   ],
   "tips": [
     {
-      "title": "Último dia do mês: deixa o plano automático fazer o seu trabalho",
+      "title": "Manter o investimento mensal no ETF global",
       "instrument": "VWCE · Vanguard FTSE All-World UCITS ETF (Acc)",
-      "body": "Novembro teve uma semana de quedas fortes e logo a seguir a melhor semana em 19 meses. Quem tentou sair e voltar a entrar provavelmente perdeu a recuperação. O VWCE junta milhares de empresas de todo o mundo, e o investimento mensal compra mais unidades quando o preço está em baixo, sem teres de adivinhar nada.",
+      "body": "Novembro foi um mês fraco, mas quem investe todos os meses compra mais unidades quando os preços estão mais baixos. O VWCE reúne milhares de empresas de todo o mundo, por isso nenhuma notícia isolada decide o resultado. Num horizonte de 10 ou mais anos, as quedas de um mês pesam pouco.",
       "horizon": "longo",
       "risk": "médio",
-      "suggestedAmount": "a fatia principal do plano (ex.: 70-80% do investimento mensal)",
-      "potential": "6-8%/ano cenário base a 15+ anos, com anos negativos pelo meio; nada garantido"
+      "suggestedAmount": "70-80% do investimento mensal (núcleo do plano)",
+      "potential": "6-8%/ano cenário base a longo prazo, com anos negativos pelo caminho"
     },
     {
-      "title": "Obrigações com juros mais altos do que há poucos anos",
+      "title": "Obrigações globais como amortecedor",
       "instrument": "VAGF · Vanguard Global Aggregate Bond UCITS ETF EUR Hedged (Acc)",
-      "body": "O Bund alemão a 10 anos paga 3,27% e o Treasury americano 4,93%, níveis altos face à última década. Se a Fed subir juros a 9 de dezembro, o preço do VAGF pode descer um pouco no curto prazo, mas as obrigações novas que o fundo compra passam a render mais. A cobertura cambial em euros (hedged) evita que as oscilações do dólar mexam no teu saldo.",
+      "body": "Com os juros altos, as obrigações novas pagam mais do que há poucos anos, o que melhora o rendimento esperado deste ETF. A cobertura em euros ('hedged') protege-te das oscilações do dólar. Se os juros subirem mais com a Reserva Federal, o preço pode descer um pouco no curto prazo, mas é essa parte que costuma estabilizar a carteira quando as ações caem a sério.",
       "horizon": "médio",
       "risk": "baixo",
-      "suggestedAmount": "ex.: 10-20% do investimento mensal",
-      "potential": "3-4%/ano cenário base; pode oscilar se os juros continuarem a subir"
+      "suggestedAmount": "15-20% do investimento mensal",
+      "potential": "3-4%/ano cenário base"
     },
     {
-      "title": "Monetário para o dinheiro que não pode oscilar",
+      "title": "Monetário para o fundo de emergência e dinheiro de curto prazo",
       "instrument": "XEON · Xtrackers II EUR Overnight Rate Swap UCITS ETF (Acc)",
-      "body": "O XEON acompanha a taxa de juro diária da zona euro e quase não mexe de valor. É o lugar certo para o fundo de emergência ou para dinheiro que vais precisar em 1-3 anos. Não serve para crescer a longo prazo, mas dá tranquilidade numa semana com Fed e dados de emprego pela frente.",
+      "body": "O XEON acompanha a taxa de juro de curtíssimo prazo do euro, por isso quase não oscila. Serve para dinheiro que possas precisar nos próximos 1-2 anos, não para crescer muito. Antes de aumentar ações, confirma que tens aqui (ou numa conta poupança) alguns meses de despesas.",
       "horizon": "curto",
       "risk": "baixo",
-      "suggestedAmount": "ex.: 10% do investimento mensal, ou o teu fundo de emergência",
-      "potential": "próximo da taxa de juro de curto prazo do BCE"
+      "suggestedAmount": "0-10% do investimento mensal, até ter o fundo de emergência completo",
+      "potential": "perto da taxa do BCE, cerca de 2-3%/ano"
     },
     {
-      "title": "Ouro como pequeno amortecedor (opcional)",
-      "instrument": "SGLD · Invesco Physical Gold ETC",
-      "body": "O ouro está perto dos 3.670 dólares por onça, mas caminha para o terceiro mês seguido de queda. Um ETC (um título parecido com um ETF, garantido por ouro físico guardado num cofre) não paga juros nem dividendos e pode passar anos sem subir; o seu papel é às vezes aguentar melhor quando há crises. Se quiseres experimentar, mantém uma fatia muito pequena e lembra-te de que é cotado em dólares, por isso o câmbio também mexe no valor.",
+      "title": "Ideia complementar: um pouco mais de Europa",
+      "instrument": "MEUD · Amundi Core Stoxx Europe 600 UCITS ETF (Acc)",
+      "body": "O VWCE tem cerca de 60% em empresas americanas, muito ligadas à IA, o setor que mais tem oscilado. Um ETF de ações europeias, mais baratas face aos lucros, diversifica um pouco esse peso. Atenção: a Europa também tem riscos (política em Espanha e França, crescimento fraco) e isto é opcional, não obrigatório.",
       "horizon": "longo",
       "risk": "médio",
-      "suggestedAmount": "opcional, no máximo 5% do investimento mensal",
-      "potential": "historicamente próximo da inflação a longo prazo, com grandes oscilações; sem garantia"
+      "suggestedAmount": "no máximo 5-10% do investimento mensal",
+      "potential": "5-8%/ano cenário base, sem garantias"
     }
   ],
   "news": [
     {
-      "title": "OPEP+ não chega a acordo sobre a produção de 2027 e adia decisão para junho",
-      "source": "Upstox",
-      "url": "https://upstox.com/news/business-news/latest-updates/opec-fails-to-agree-on-2027-output-levels-defers-decision-to-june/article-204138/",
-      "summary": "Na reunião virtual de domingo, os países da OPEP+ aceitaram uma avaliação da capacidade de produção de cada membro, mas adiaram as quotas de 2027 para 6 de junho. As metas atuais mantêm-se inalteradas desde setembro.",
-      "relevance": "Menos incerteza imediata sobre o petróleo ajuda a conter a inflação, mas para um ETF global é só um dos muitos fatores."
+      "title": "AI stocks rebound, but S&P 500 and Nasdaq post worst November since 2008",
+      "source": "The Motley Fool",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/11/30/stock-market-today-nov-30-ai-stocks-rebound-but-s-and-p-500-and-nasdaq-post-worst-november-since-2008/",
+      "summary": "As bolsas americanas subiram na segunda-feira com a tecnologia e a IA, mas fecharam o pior novembro desde a crise de 2008.",
+      "relevance": "Mostra que meses maus acontecem mesmo em mercados de longo prazo positivos; quem investe mensalmente comprou mais barato em novembro."
     },
     {
-      "title": "Petróleo a caminho da primeira queda mensal em cinco meses",
-      "source": "Reuters (via Business Recorder)",
-      "url": "https://www.brecorder.com/news/40451259/oil-heads-for-first-monthly-loss-in-five-on-middle-east-exports?v=d8nTrPnwm26oEK_Y0fZFKwx6",
-      "summary": "O Brent está perto dos 95 dólares e cai cerca de 20% em novembro, depois de ter passado os 110 dólares em outubro. Os países do Golfo continuaram a exportar apesar dos ataques a petroleiros e instalações.",
-      "relevance": "Petróleo mais barato alivia a inflação e, com o tempo, pode reduzir a pressão para subir juros, o que é bom para ações e obrigações."
+      "title": "European shares log modest November loss on AI concerns; Spanish elections in focus",
+      "source": "Reuters (via AOL)",
+      "url": "https://www.aol.com/articles/european-shares-gain-tech-boost-081943000.html",
+      "summary": "O Stoxx 600 fechou estável e perdeu 0,4% em novembro, com dúvidas sobre a IA e a vitória do PP em Espanha, que deverá procurar aliança com o Vox.",
+      "relevance": "A Europa caiu bem menos que os EUA este mês, um bom exemplo de como a diversificação geográfica de um ETF global suaviza as quedas."
     },
     {
-      "title": "Bolsas asiáticas sobem antes da semana da Nvidia e dos dados de emprego dos EUA",
-      "source": "Piq Markets (com Reuters)",
-      "url": "https://piqmarkets.com/story/asian-shares-rally-as-nvidia-governance-worries-and-us-jobs-data-loom",
-      "summary": "O Nikkei sobe 1,6% e a Coreia do Sul 2,7%. A S&P pôs a Nvidia sob vigilância para possível descida de rating por questões de governo da empresa, e o presidente Jensen Huang vai ser ouvido no Congresso americano a 3 de dezembro.",
-      "relevance": "A Nvidia é uma das maiores empresas do VWCE; um ETF global dilui o risco de uma só empresa ter problemas."
+      "title": "Bolsa de Lisboa fecha em alta em contraciclo com Europa e Galp avança 2,46%",
+      "source": "Executive Digest / Lusa",
+      "url": "https://executivedigest.sapo.pt/bolsa-de-lisboa-fecha-em-alta-em-contraciclo-com-europa-e-galp-avanca-246/",
+      "summary": "O PSI subiu 0,56% para 9.542,60 pontos, com a Galp a liderar, enquanto a maioria das bolsas europeias caiu ligeiramente.",
+      "relevance": "Portugal pesa muito pouco num ETF global; o PSI é interessante de seguir, mas não muda o teu plano."
     },
     {
-      "title": "Bitcoin volta a passar os 60.000 dólares com a recuperação das tecnológicas",
-      "source": "FinScans (com CoinDesk)",
-      "url": "https://finscans.com/news/2026/11/30/bitcoin-reclaims-60400-as-ai-stock-rebound-lifts-asian",
-      "summary": "O Bitcoin subiu cerca de 2% para perto de 60.400 dólares, depois de tocar 58.300 no domingo. Os futuros do Nasdaq 100 sobem cerca de 1% e os do S&P 500 0,5%.",
-      "relevance": "Mesmo com esta subida, o Bitcoin continua muito abaixo do máximo de 2025; é um ativo de risco muito alto e não faz parte do plano base."
+      "title": "Morning Bid: Santa rally coming to town?",
+      "source": "Reuters (via WHTC)",
+      "url": "https://whtc.com/2026/12/01/morning-bid-santa-rally-coming-to-town/",
+      "summary": "A Ásia recupera com os chips e o mercado considera garantida uma subida de juros da Fed a 9 de dezembro; sexta-feira saem os dados do emprego nos EUA.",
+      "relevance": "Uma subida de juros já esperada costuma ter pouco efeito surpresa; o que mexe com os mercados é o que a Fed disser sobre 2027."
     },
     {
-      "title": "Bolsa esta semana: Wall Street sobe 5,6%, mas 10.000 euros ainda valem menos",
-      "source": "Contas Poupança",
-      "url": "https://contaspoupanca.pt/investimentos/2026-11-28-bolsa-esta-semana-wall-street-sobe-56-mas-10.000-euros-ainda-valem-menos-4179fd82",
-      "summary": "O S&P 500 subiu 5,6% na semana, depois de ter caído 8,6% na semana anterior; o Stoxx 600 ganhou 2,91% e o PSI 2,26%. Mesmo assim, o S&P 500 ainda está abaixo do valor de 9 de outubro.",
-      "relevance": "Mostra como é difícil acertar no momento: a melhor semana veio logo a seguir a uma das piores. Investir todos os meses evita esse jogo."
+      "title": "Asian stocks pause, dollar supported as AI and US Fed risks in focus",
+      "source": "Reuters (via Business Standard)",
+      "url": "https://www.business-standard.com/markets/news/asian-stocks-pause-dollar-supported-as-ai-and-us-fed-risks-in-focus-126120100098_1.html",
+      "summary": "As bolsas asiáticas estão mistas e o dólar mantém-se forte com a subida dos juros americanos; o euro está perto de 1,089 dólares.",
+      "relevance": "Um dólar mais forte aumenta o valor em euros das ações americanas dentro do VWCE; nos ETF de obrigações com cobertura (VAGF) esse efeito é neutralizado."
     },
     {
-      "title": "Take Five: um dezembro para recordar",
-      "source": "Reuters (via Investing.com)",
-      "url": "https://www.investing.com/news/economy-news/take-five-a-december-to-remember-5053153",
-      "summary": "Dezembro traz a reunião da Reserva Federal, com uma subida de juros amplamente esperada, além de dados de emprego e outros eventos que podem mexer nos mercados.",
-      "relevance": "Vão surgir muitas manchetes nas próximas semanas; nenhuma delas pede que alteres um plano de longo prazo."
+      "title": "U.S. stock market today: Nasdaq leads as tech rally rolls on, oil at $84 and gold at $3,665",
+      "source": "Eurasia Business News",
+      "url": "https://eurasiabusinessnews.com/2026/12/01/u-s-stock-market-today-november-30-2026-nasdaq-leads-as-tech-rally-rolls-on-oil-at-84-and-gold-at-3665/",
+      "summary": "O petróleo teve a maior queda mensal em vários meses (Brent perto de -19% em novembro) e a Bitcoin caiu 23,6% no mês.",
+      "relevance": "Petróleo mais barato ajuda a travar a inflação; a queda da Bitcoin lembra porque ativos muito voláteis devem ser, no máximo, uma parte mínima da carteira."
+    },
+    {
+      "title": "German November CPI inflation prints at 2.8%, exceeding 2.7% forecast",
+      "source": "FinScans",
+      "url": "https://finscans.com/news/2026/11/30/german-november-cpi-inflation-prints-at-28-exceeding-27",
+      "summary": "A inflação na Alemanha ficou em 2,8% em novembro, acima do esperado, o que reforça a ideia de que o BCE não vai baixar juros tão cedo.",
+      "relevance": "Juros do BCE estáveis ou altos mantêm boa remuneração no XEON e nas obrigações novas do VAGF."
     }
   ],
   "signals": [
-    {"symbol": "VWCE.DE", "action": "MANTER", "reason": "É o núcleo do plano. A recuperação rápida depois das quedas de novembro mostra porque compensa continuar a comprar todos os meses."},
-    {"symbol": "VAGF.DE", "action": "MANTER", "reason": "Os juros altos tornam as obrigações mais rentáveis daqui para a frente. Pode oscilar com a Fed a 9 de dezembro, mas ajuda a amortecer quedas das ações."},
-    {"symbol": "XEON.DE", "action": "MANTER", "reason": "Rendimento estável ligado aos juros do BCE. Ideal para o fundo de emergência e dinheiro de curto prazo."},
-    {"symbol": "VUAA.L", "action": "REVER", "reason": "Replica o S&P 500, que já é uma grande parte do VWCE. Ter os dois concentra a carteira nos EUA e nas grandes tecnológicas."},
-    {"symbol": "IWDA.AS", "action": "REVER", "reason": "Cobre os países desenvolvidos e sobrepõe-se quase totalmente ao VWCE. Para manter tudo simples, basta um dos dois."},
-    {"symbol": "SXR8.DE", "action": "REVER", "reason": "Outro ETF do S&P 500, igual ao VUAA e ao CSPX. Ter vários destes não diversifica; o VWCE já inclui estas empresas."},
-    {"symbol": "CSPX.L", "action": "REVER", "reason": "Mesmo índice que o SXR8 e o VUAA, cotado em dólares em Londres. Para um principiante na Europa, não acrescenta nada ao VWCE."},
-    {"symbol": "AAPL", "action": "MANTER", "reason": "Se já tens, mantém como parte pequena da carteira. A Apple já está dentro do VWCE, por isso não precisas de reforçar."},
-    {"symbol": "MSFT", "action": "MANTER", "reason": "As tecnológicas recuperaram, mas continuam muito voláteis antes da decisão da Fed. Se já tens, mantém com peso pequeno."},
-    {"symbol": "NVDA", "action": "REVER", "reason": "Subiu cerca de 20% na semana passada, mas cai 26% em novembro e a S&P pôs a empresa sob vigilância por questões de governo, com audições no Congresso a 3 de dezembro. Se tiveres, confirma que pesa pouco no total."}
+    {
+      "symbol": "VWCE.DE",
+      "action": "MANTER",
+      "reason": "Núcleo do plano; a fraqueza de novembro é ruído para um horizonte longo e o investimento mensal aproveita preços mais baixos."
+    },
+    {
+      "symbol": "VAGF.DE",
+      "action": "MANTER",
+      "reason": "Juros altos melhoram o rendimento futuro das obrigações; continua a ser o amortecedor da carteira."
+    },
+    {
+      "symbol": "XEON.DE",
+      "action": "MANTER",
+      "reason": "Remuneração estável perto da taxa do BCE; ideal para fundo de emergência, não para longo prazo."
+    },
+    {
+      "symbol": "VUAA.L",
+      "action": "MANTER",
+      "reason": "Bom ETF do S&P 500, mas sobrepõe-se ao VWCE; só faz sentido se quiseres reforçar deliberadamente os EUA."
+    },
+    {
+      "symbol": "IWDA.AS",
+      "action": "MANTER",
+      "reason": "Alternativa ao VWCE (sem mercados emergentes); não é preciso ter os dois."
+    },
+    {
+      "symbol": "SXR8.DE",
+      "action": "MANTER",
+      "reason": "Igual ao VUAA/CSPX (S&P 500); evitar duplicar o mesmo índice em vários ETF."
+    },
+    {
+      "symbol": "CSPX.L",
+      "action": "MANTER",
+      "reason": "Mesmo índice que o SXR8 e o VUAA; escolhe apenas um se quiseres exposição extra aos EUA."
+    },
+    {
+      "symbol": "AAPL",
+      "action": "REVER",
+      "reason": "Ações individuais têm mais risco que um ETF; a Apple já está dentro do VWCE, por isso comprar à parte aumenta a concentração."
+    },
+    {
+      "symbol": "MSFT",
+      "action": "REVER",
+      "reason": "Exposta ao debate sobre o retorno dos investimentos em IA; para principiante, a exposição via ETF chega."
+    },
+    {
+      "symbol": "NVDA",
+      "action": "REVER",
+      "reason": "Ficou para trás no rebound de segunda e enfrenta escrutínio no Congresso dos EUA; muito volátil para quem está a começar."
+    }
   ],
   "disclaimer": "Informação e análise educativa, não aconselhamento financeiro personalizado.",
-  "lessonTitle": "O que acontece quando um banco central sobe juros",
-  "lessonBody": "A Reserva Federal americana deve subir a sua taxa de juro a 9 de dezembro para travar a inflação, que está acima do desejado. Subir juros torna o crédito mais caro para famílias e empresas, o que arrefece a economia e, com o tempo, os preços. Para as ações, isto costuma ser um travão no curto prazo, porque os lucros futuros das empresas valem menos quando o dinheiro parado rende mais. Para as obrigações, os preços das que já existem descem um pouco, mas as novas passam a pagar juros mais altos. É por isso que um plano com ações (VWCE), obrigações (VAGF) e monetário (XEON) reage de formas diferentes e equilibra-se.",
-  "beginnerNote": "Não há nada a fazer hoje: o teu investimento mensal continua como está. A decisão da Fed já é esperada pelo mercado e, num horizonte de 15 ou 20 anos, uma subida de juros é só mais um episódio normal do ciclo económico."
+  "lessonTitle": "O que é uma correção?",
+  "lessonBody": "Chama-se 'correção' a uma queda de pelo menos 10% de um índice face ao seu máximo recente; foi o que aconteceu ao S&P 500 a meio de novembro. Se a queda passar dos 20%, fala-se em 'mercado em baixa' (bear market). As correções são normais: historicamente acontecem, em média, quase uma vez por ano e a maioria recupera em poucos meses. Para quem investe todos os meses, uma correção significa comprar unidades em saldo, e foi exatamente isso que o teu plano fez em novembro.",
+  "beginnerNote": "Mantém o investimento mensal como está e não reajas à subida de juros da Fed nem ao mau novembro: são acontecimentos já esperados e o teu plano foi feito para atravessar meses assim. Aproveita para confirmar que tens o fundo de emergência em dia."
 }

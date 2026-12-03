@@ -1,185 +1,185 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "generatedBy": "Claude · análise diária",
-  "marketSummary": "Terça-feira foi um dia de subidas: o S&P 500 ganhou 0,81% (terceira sessão seguida em alta) e o Nasdaq 1,31%, com as empresas de tecnologia e chips a recuperarem das quedas de novembro. Na Europa, o Stoxx 600 subiu 0,75% e Lisboa também 0,75%, ajudadas pela energia e pela banca, depois de a inflação da zona euro ter descido para 3,7% em novembro. O grande susto veio do petróleo: o Brent saltou cerca de 4,7%, para perto de 92 dólares (e tocou nos 95 esta madrugada), depois de o Irão dizer que três petroleiros bateram em minas junto ao Estreito de Ormuz. Com petróleo mais caro e dados de emprego fortes nos EUA, os juros americanos a 10 anos subiram para cerca de 5,05%; o euro ficou perto de 1,09 dólares e a Bitcoin continua à volta dos 60 mil dólares. Ao fim do dia, a Berkshire Hathaway anunciou a morte de Warren Buffett, aos 96 anos.",
+  "marketSummary": "Quarta-feira foi um dia dividido. Nos EUA, o S&P 500 ficou praticamente igual (-0,04%) e o Nasdaq caiu 0,45%, porque os investidores trocaram ações de tecnologia por setores mais defensivos (eletricidade, saúde), com a Nvidia a cair cerca de 3% por causa do escrutínio no Congresso sobre a venda de chips à China. A Europa esteve melhor: o Stoxx 600 subiu cerca de 1,2% e Lisboa 1,16%, puxada pela EDP Renováveis. O petróleo continuou caro (Brent perto de 95-96 dólares) depois de novos relatos de navios atingidos por minas no Estreito de Ormuz, e os juros americanos a 10 anos mantiveram-se acima dos 5%, porque o mercado já dá como quase certa uma subida de juros da Reserva Federal (Fed) a 9 de dezembro. O euro desceu para cerca de 1,085 dólares, o valor mais baixo em 20 meses, e a Bitcoin continua à volta dos 59-60 mil dólares.",
   "mood": "neutro",
   "indices": [
     {
       "name": "S&P 500",
-      "change": "+0,81% (7.404,20)"
+      "change": "-0,04% (7.401,26)"
     },
     {
       "name": "Nasdaq",
-      "change": "+1,31% (24.800,05)"
+      "change": "-0,45% (24.689,01)"
     },
     {
       "name": "Stoxx 600",
-      "change": "+0,75% (648,76)"
+      "change": "+1,2%"
     },
     {
       "name": "PSI",
-      "change": "+0,75% (9.613,98)"
+      "change": "+1,16% (9.725,34)"
     },
     {
       "name": "Treasury 10 anos (EUA)",
-      "change": "+13 pb (≈5,05%)"
+      "change": "≈5,06% (+1 a 2 pb, acima de 5%)"
     },
     {
-      "name": "Bund 10 anos (Alemanha)",
-      "change": "+7 pb (≈3,32%)"
+      "name": "EUR/USD",
+      "change": "-0,2% (≈1,084)"
     },
     {
       "name": "Petróleo Brent",
-      "change": "+4,7% (92,06 USD)"
+      "change": "+1,1% (≈95,9 USD)"
     },
     {
       "name": "Ouro",
-      "change": "-0,5% (≈3.610 USD/onça)"
+      "change": "+1,3% (≈3.670 USD/onça)"
     }
   ],
   "tips": [
     {
-      "title": "Continuar o investimento mensal no ETF global",
+      "title": "Mantém o motor do plano: ações do mundo inteiro",
       "instrument": "VWCE · Vanguard FTSE All-World UCITS ETF (Acc)",
-      "body": "Warren Buffett, o investidor mais famoso do mundo, recomendou durante anos que a maioria das pessoas comprasse um fundo de índice barato e o mantivesse décadas. É exatamente isso que o VWCE faz: milhares de empresas de todo o mundo num só produto. Sustos como o do petróleo de ontem são normais e passam; o que conta é a regularidade.",
+      "body": "Ontem a tecnologia americana caiu e a Europa subiu; o VWCE tem as duas coisas lá dentro, por isso uma parte compensa a outra. É exatamente para isto que serve um ETF global: não precisas de adivinhar qual região vai ganhar. Continua a comprar todos os meses, com o mesmo valor.",
       "horizon": "longo",
       "risk": "médio",
-      "suggestedAmount": "70-80% do investimento mensal (núcleo do plano)",
-      "potential": "6-8%/ano cenário base a longo prazo, com anos negativos pelo caminho"
+      "suggestedAmount": "70-80% do investimento mensal (parte principal do plano base)",
+      "potential": "6-8%/ano em média no longo prazo (cenário base), com anos negativos pelo meio"
     },
     {
-      "title": "Obrigações: juros mais altos, mais rendimento futuro",
+      "title": "Obrigações estão a pagar mais do que há uns anos",
       "instrument": "VAGF · Vanguard Global Aggregate Bond UCITS ETF EUR Hedged (Acc)",
-      "body": "Quando os juros sobem (como ontem), o preço das obrigações já existentes desce um pouco, mas as novas obrigações que o fundo compra passam a render mais. A cobertura em EUR ('hedged') protege-te das oscilações do dólar. Serve de amortecedor quando as ações caem.",
+      "body": "Com os juros americanos acima de 5% e os alemães perto de 3,35%, as obrigações novas pagam mais. O VAGF junta milhares de obrigações de governos e empresas e protege-te da variação do dólar (\"EUR Hedged\" significa que o efeito do câmbio é anulado). Se os juros subirem mais, o preço pode cair um pouco no curto prazo, mas o rendimento futuro fica mais alto.",
       "horizon": "médio",
       "risk": "baixo",
-      "suggestedAmount": "10-20% do investimento mensal",
-      "potential": "3-4%/ano cenário base, próximo do rendimento atual das obrigações"
+      "suggestedAmount": "15-20% do investimento mensal",
+      "potential": "3-4%/ano cenário base, ligado ao nível atual dos juros"
     },
     {
-      "title": "Reserva de curto prazo no monetário",
+      "title": "Almofada para dinheiro de curto prazo",
       "instrument": "XEON · Xtrackers II EUR Overnight Rate Swap UCITS ETF (Acc)",
-      "body": "O XEON acompanha a taxa de juro diária do BCE, por isso quase não oscila. Como o mercado dá como muito provável uma subida de juros do BCE a 17 de dezembro, o rendimento deste fundo deverá subir ligeiramente. É o sítio para dinheiro que possas precisar nos próximos 1-2 anos, não para crescer a longo prazo.",
+      "body": "O XEON rende aproximadamente a taxa de juro diária do Banco Central Europeu, quase sem oscilações. Como o mercado espera que o BCE também suba juros, este rendimento tende a acompanhar. Serve para dinheiro que vais precisar nos próximos 1-2 anos, não para crescer no longo prazo.",
       "horizon": "curto",
       "risk": "baixo",
-      "suggestedAmount": "0-10% do investimento mensal (ou o fundo de emergência)",
-      "potential": "≈2,5-3%/ano, acompanhando a taxa do BCE"
+      "suggestedAmount": "5-10% do investimento mensal (ou o fundo de emergência)",
+      "potential": "próximo da taxa diária do BCE (sobe se o BCE subir juros)"
     },
     {
-      "title": "Ideia complementar: um pouco de ouro como diversificação",
-      "instrument": "SGLN · iShares Physical Gold ETC",
-      "body": "O ouro tende a comportar-se de forma diferente das ações, o que pode suavizar a carteira em momentos de tensão geopolítica. Mas não paga juros nem dividendos e pode ficar anos sem subir ou até cair muito. Se quiseres experimentar, que seja uma fatia pequena e só depois de o plano base estar a funcionar.",
+      "title": "Ideia complementar: um pouco mais de Europa",
+      "instrument": "MEUD · Amundi Core Stoxx Europe 600 UCITS ETF (Acc)",
+      "body": "As ações europeias têm estado mais fortes do que a tecnologia americana nos últimos dias e costumam ser mais baratas face aos lucros. Atenção: o VWCE já tem cerca de 15% em Europa, por isso isto é só um reforço opcional, não uma necessidade. Uma subida forte do petróleo ou uma recessão na Europa podem pesar neste ETF.",
       "horizon": "longo",
       "risk": "médio",
-      "suggestedAmount": "no máximo 5% do investimento mensal",
-      "potential": "Sem retorno esperado definido; acompanha o preço do ouro, com fortes oscilações"
+      "suggestedAmount": "no máximo 5% do investimento mensal, só se quiseres",
+      "potential": "5-8%/ano cenário base, com grande variação de ano para ano"
     }
   ],
   "news": [
     {
-      "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
-      "summary": "A Berkshire Hathaway anunciou na terça-feira a morte de Warren Buffett, aos 96 anos, depois de seis décadas à frente da empresa.",
-      "relevance": "Buffett defendia que a maioria das pessoas deveria investir em fundos de índice baratos e não tentar adivinhar o mercado — a mesma lógica do teu plano com ETF globais."
+      "title": "Asian market rebound battles into sixth day as Nvidia and Fed loom large",
+      "source": "Reuters (via Investing.com)",
+      "url": "https://www.investing.com/news/economy-news/asian-market-rebound-battles-into-sixth-day-as-nvidia-and-fed-loom-large-5063053",
+      "summary": "As bolsas asiáticas subiram pelo sexto dia, mas as audições ao CEO da Nvidia no Congresso e a reunião da Fed travam o entusiasmo; os futuros dão cerca de 92% de probabilidade a uma subida de 0,25 pontos a 9 de dezembro.",
+      "relevance": "A Nvidia é das maiores empresas do VWCE; notícias destas fazem barulho no curto prazo, mas o teu ETF tem milhares de empresas e não depende de uma só."
     },
     {
-      "title": "Oil rises nearly 5% as demand rebounds, Middle East supply disrupted",
+      "title": "10-Year Treasury Yield Breaks Above 5% as Markets Bet on a December Fed Hike; Dollar Nears 21-Month High",
+      "source": "Reuters/Dow Jones (via GSM Global News)",
+      "url": "https://gsmglobalnews.com/article/d20261202-gap0257-yields1.html",
+      "summary": "Os juros da dívida americana a 10 anos tocaram 5,076%, o máximo desde 19 de novembro, e o dólar ficou perto de máximos de 21 meses, com o mercado a contar com uma subida de juros da Fed.",
+      "relevance": "Juros altos tornam as obrigações (VAGF) mais atrativas para quem compra agora, mas pressionam as ações de crescimento; manter a mistura do plano é a resposta simples."
+    },
+    {
+      "title": "Stock Market Today, Dec. 2: Dow Surges While Nasdaq Slides as Investors Flee Tech Stocks",
+      "source": "The Motley Fool",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/02/stock-market-today-dec-2-dow-surges-while-nasdaq-slides-as-investors-flee-tech-stocks/",
+      "summary": "Os investidores trocaram tecnologia por setores defensivos; a Nvidia caiu cerca de 3% e o emprego privado (ADP) mostrou 76 mil novos postos em novembro.",
+      "relevance": "Mostra a vantagem da diversificação: quando a tecnologia cai, outros setores dentro do mesmo ETF global podem subir."
+    },
+    {
+      "title": "European Markets Close On Firm Note On Positive Economic Data, Corporate News",
+      "source": "RTTNews (via finanzen.ch)",
+      "url": "https://www.finanzen.ch/nachrichten/aktien/european-markets-close-on-firm-note-on-positive-economic-data-corporate-news-1036818225",
+      "summary": "As bolsas europeias fecharam em alta, com o Stoxx 600 a subir cerca de 1,2%, apoiadas na descida da inflação da zona euro para 3,7% e em notícias de empresas.",
+      "relevance": "A Europa é uma parte mais pequena do VWCE, mas dias assim ajudam a equilibrar as quedas na tecnologia americana."
+    },
+    {
+      "title": "Bolsa de Lisboa segue restante Europa e fecha em alta com EDP Renováveis a avançar 3%",
+      "source": "Lusa (via Executive Digest)",
+      "url": "https://executivedigest.sapo.pt/bolsa-de-lisboa-segue-restante-europa-e-fecha-em-alta-com-edp-renovaveis-a-avancar-3/",
+      "summary": "O PSI subiu 1,16% para 9.725,34 pontos, com 13 das 16 ações em alta e a EDP Renováveis a ganhar 3,17%.",
+      "relevance": "Portugal pesa muito pouco num ETF global; é bom acompanhar, mas não deve mudar o teu plano."
+    },
+    {
+      "title": "European shares edge up as investors focus on Fed, ECB outlook",
       "source": "Reuters (via Yahoo Finance)",
-      "url": "https://finance.yahoo.com/energy/articles/oil-edges-higher-mideast-disruptions-014454448.html",
-      "summary": "O petróleo subiu quase 5% na terça-feira, com perturbações no fornecimento do Médio Oriente.",
-      "relevance": "Petróleo caro pode puxar a inflação e os juros para cima e assustar as bolsas a curto prazo; num ETF global, as petrolíferas sobem e outros setores descem, o que equilibra parte do efeito."
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/european-shares-muted-rally-fed-081502831.html",
+      "summary": "A Inditex (dona da Zara) subiu 2,6% com vendas de novembro a crescer 8%, enquanto a construtora britânica Berkeley afundou cerca de 30% após avisar que os lucros podem cair mais de 41%.",
+      "relevance": "Ações individuais podem cair 30% num dia; num ETF com milhares de empresas, um caso destes quase não se nota."
     },
     {
-      "title": "Iran says three tankers hit naval mines near the Strait of Hormuz",
-      "source": "Reuters (via WHBL)",
-      "url": "https://whbl.com/2026/12/01/iran-says-three-tankers-hit-naval-mines-near-the-strait-of-hormuz/",
-      "summary": "O Irão disse que três petroleiros atingiram minas perto do Estreito de Ormuz, uma das rotas de petróleo mais importantes do mundo.",
-      "relevance": "Tensões geopolíticas geram oscilações bruscas; é precisamente o tipo de ruído a que um investidor de longo prazo não deve reagir."
-    },
-    {
-      "title": "Banks, commodity shares lift Europe's STOXX 600; inflation data in focus",
-      "source": "Reuters (via MarketScreener)",
-      "url": "https://www.marketscreener.com/news/banks-commodity-shares-lift-europe-s-stoxx-600-inflation-data-in-focus-ce7851dfd18aff20",
-      "summary": "As ações europeias subiram pela quarta sessão seguida, com bancos, energia e mineiras a liderar, depois de uma inflação abaixo do esperado.",
-      "relevance": "A Europa pesa cerca de 15% num ETF global; dias bons na Europa e nos EUA ao mesmo tempo ajudam toda a carteira."
-    },
-    {
-      "title": "Inflação na zona euro desce para 3,7% em novembro e euro mantém-se nos 1,08 dólares",
-      "source": "Pressnet / Lusa",
-      "url": "https://pressnet.pt/2026/12/01/inflacao-na-zona-euro-desce-para-37-em-novembro-e-euro-mantem-se-nos-108-dolares/",
-      "summary": "A inflação da zona euro abrandou para 3,7% em novembro, ainda bem acima da meta de 2% do BCE.",
-      "relevance": "Inflação alta faz o BCE subir juros: é bom para o monetário (XEON) e para novas obrigações (VAGF), mas pode travar um pouco as ações."
-    },
-    {
-      "title": "PSI fecha em alta no dia da Restauração com BCP a dominar. Europa fecha no verde",
-      "source": "Jornal Económico",
-      "url": "https://jornaleconomico.sapo.pt/noticias/psi-fecha-em-alta-no-dia-da-restauracao-com-bcp-a-dominar-europa-fecha-no-verde/",
-      "summary": "O PSI subiu 0,75% para 9.613,98 pontos, com o BCP a ganhar 2,3% e a energia (Galp, EDP, EDPR) também em alta.",
-      "relevance": "A bolsa portuguesa é muito pequena num ETF global (menos de 0,1%); o teu investimento não depende de Lisboa, e isso é bom para a diversificação."
-    },
-    {
-      "title": "S&P 500 extends recovery to third session as technology shares rise",
-      "source": "JournalArta",
-      "url": "https://journalarta.com/en/2026/12/02/sp-500-extends-recovery-to-third-session-as-technology-shares-rise",
-      "summary": "O S&P 500 subiu 0,81% com a tecnologia a recuperar, mas a subida dos juros e do petróleo limitou os ganhos.",
-      "relevance": "Depois do pior novembro desde 2008, a recuperação mostra porque não vale a pena vender em pânico nas quedas."
+      "title": "Bitcoin Price Today 2 December 2026: BTC Stuck Near $60,000",
+      "source": "Admirals",
+      "url": "https://admiralmarkets.com/analytics/traders-blog/bitcoin-price-today-2-december-2026-etf-outflows",
+      "summary": "A Bitcoin ronda os 59-60 mil dólares, com dez dias seguidos de saídas de dinheiro dos ETF de Bitcoin nos EUA e um índice de sentimento em 'medo extremo'.",
+      "relevance": "Criptomoedas são muito voláteis e não fazem parte do plano base; se quiseres ter alguma, deve ser uma fatia muito pequena e dinheiro que aceitas perder."
     }
   ],
   "signals": [
     {
       "symbol": "VWCE.DE",
       "action": "MANTER",
-      "reason": "Núcleo do plano; o salto do petróleo e dos juros é ruído de curto prazo para quem investe a 10+ anos."
+      "reason": "Núcleo do plano; a queda da tecnologia americana foi compensada pela subida da Europa. Continuar as compras mensais."
     },
     {
       "symbol": "VAGF.DE",
       "action": "MANTER",
-      "reason": "Juros mais altos aumentam o rendimento futuro das obrigações; continua a ser o amortecedor da carteira."
+      "reason": "Com juros acima de 5% nos EUA e perto de 3,35% na Alemanha, as obrigações oferecem rendimentos mais altos; manter a percentagem do plano."
     },
     {
       "symbol": "XEON.DE",
       "action": "MANTER",
-      "reason": "Provável subida de juros do BCE a 17 de dezembro melhora ligeiramente o seu rendimento; ideal para dinheiro de curto prazo."
+      "reason": "Rende perto da taxa do BCE com muito pouca oscilação; ideal para o dinheiro de curto prazo."
     },
     {
       "symbol": "VUAA.L",
       "action": "MANTER",
-      "reason": "Bom ETF do S&P 500, mas sobrepõe-se em ~60% ao VWCE; quem já tem VWCE não precisa de o acrescentar."
+      "reason": "S&P 500 ficou estável; para quem já tem VWCE, este ETF repete grande parte das mesmas empresas."
     },
     {
       "symbol": "IWDA.AS",
       "action": "MANTER",
-      "reason": "Alternativa válida ao VWCE (só países desenvolvidos); não faz sentido ter os dois — escolhe um e mantém."
+      "reason": "Alternativa ao VWCE (só países desenvolvidos); não é preciso ter os dois."
     },
     {
       "symbol": "SXR8.DE",
       "action": "MANTER",
-      "reason": "ETF do S&P 500 cotado em euros; duplica a parte americana do VWCE, por isso só como complemento pequeno."
+      "reason": "Mesmo índice que o S&P 500, estável ontem; sem razão para mexer."
     },
     {
       "symbol": "CSPX.L",
       "action": "MANTER",
-      "reason": "Mesmo índice que o SXR8 e o VUAA; não acumules vários ETF do S&P 500, basta um ou nenhum se já tens VWCE."
+      "reason": "Equivalente ao SXR8 cotado em dólares em Londres; para quem investe em euros, o SXR8 costuma ser mais simples."
     },
     {
       "symbol": "AAPL",
       "action": "MANTER",
-      "reason": "Já está dentro do VWCE; comprar ações individuais aumenta o risco sem ser necessário para um principiante."
+      "reason": "Praticamente inalterada (-0,1%); sem notícias novas que mudem a tese."
     },
     {
       "symbol": "MSFT",
       "action": "MANTER",
-      "reason": "Já representada no VWCE; se tens a ação, mantém uma posição pequena e não reajas às oscilações diárias."
+      "reason": "Subiu ligeiramente (+0,2%) num dia mau para a tecnologia; sem alterações relevantes."
     },
     {
       "symbol": "NVDA",
       "action": "REVER",
-      "reason": "Sobe e desce muito com as notícias de IA (ontem os chips subiram com força); confirma que pesa pouco na tua carteira total."
+      "reason": "Caiu cerca de 3% com as audições no Senado sobre chips vendidos à China; o risco regulatório subiu e o tema pode continuar a pesar nos próximos dias."
     }
   ],
   "disclaimer": "Informação e análise educativa, não aconselhamento financeiro personalizado.",
-  "lessonTitle": "Porque é que o petróleo mexe com os juros",
-  "lessonBody": "Quando o petróleo fica mais caro, sobem os custos de transportes, energia e produção, e isso tende a aumentar a inflação (a subida geral dos preços). Para travar a inflação, os bancos centrais sobem as taxas de juro, e os investidores antecipam isso exigindo juros mais altos nas obrigações — por isso o juro a 10 anos dos EUA subiu ontem para cerca de 5%. Juros mais altos tornam o dinheiro mais caro para as empresas e podem pressionar as ações a curto prazo. Mas também significam que obrigações (VAGF) e monetário (XEON) passam a render mais: é por isso que um plano com várias peças se equilibra sozinho.",
-  "beginnerNote": "Hoje não há nada a fazer: mantém o investimento mensal como está. Petróleo, juros e até a morte de um investidor lendário mexem com os preços durante dias, mas não mudam o motivo pelo qual investes a longo prazo — e o próprio Buffett aconselhava precisamente isto."
+  "lessonTitle": "Dólar forte: bom ou mau para o teu ETF?",
+  "lessonBody": "O euro desceu para cerca de 1,085 dólares, o valor mais baixo em 20 meses, ou seja, o dólar está mais forte. Cerca de 60% do VWCE são empresas americanas cotadas em dólares; quando o dólar sobe face ao euro, esses ativos valem mais euros, por isso o dólar forte até ajuda um pouco o teu VWCE. O contrário também acontece: se o dólar cair, o ETF perde algum valor em euros mesmo que as ações não mexam. É por isso que nas obrigações (VAGF) se usa a versão 'EUR Hedged', que anula este efeito, enquanto nas ações, a longo prazo, as variações do câmbio tendem a equilibrar-se.",
+  "beginnerNote": "Mantém o plano mensal tal como está: ontem a tecnologia caiu e a Europa subiu, e o teu ETF global já tem as duas, por isso não há nada a fazer. A reunião da Fed a 9 de dezembro e o relatório de emprego de sexta-feira podem trazer dias agitados, mas compras regulares aproveitam precisamente essas oscilações."
 }

@@ -1,0 +1,185 @@
+{
+  "date": "2026-12-04",
+  "generatedBy": "Claude · análise diária",
+  "marketSummary": "Quinta-feira foi um dia calmo para as ações e agitado nas criptomoedas. Em Wall Street, o S&P 500 ficou praticamente igual (+0,06%) e o Nasdaq subiu 0,34%, puxado pelas empresas de cibersegurança depois de avisos do governo dos EUA sobre falhas de encriptação; na Europa, o Stoxx 600 subiu 0,10% (sexta sessão seguida a subir), mas Lisboa caiu 0,81%. Os mesmos receios sobre a segurança da encriptação fizeram a Bitcoin cair cerca de 12%, e parte desse dinheiro foi para o ouro, que subiu cerca de 2%. O petróleo recuou (Brent perto de 93 dólares) com mais stocks nos EUA. Os juros continuam altos: a obrigação americana a 10 anos rende cerca de 5,07% e a alemã cerca de 3,30%, porque os mercados esperam que a Fed (9 de dezembro) e o BCE (17 de dezembro) voltem a subir as taxas; hoje sai o relatório de emprego dos EUA, que pode mexer com os mercados.",
+  "mood": "neutro",
+  "indices": [
+    {
+      "name": "S&P 500",
+      "change": "+0,06%"
+    },
+    {
+      "name": "Nasdaq",
+      "change": "+0,34%"
+    },
+    {
+      "name": "Stoxx 600",
+      "change": "+0,10%"
+    },
+    {
+      "name": "PSI",
+      "change": "-0,81%"
+    },
+    {
+      "name": "EUR/USD",
+      "change": "-0,21%"
+    },
+    {
+      "name": "Petróleo Brent",
+      "change": "-2,5%"
+    },
+    {
+      "name": "Ouro",
+      "change": "+2,0%"
+    },
+    {
+      "name": "Bitcoin",
+      "change": "-12%"
+    }
+  ],
+  "tips": [
+    {
+      "title": "O teu núcleo continua a ser o ETF do mundo",
+      "instrument": "VWCE · Vanguard FTSE All-World UCITS ETF (Acc)",
+      "body": "O VWCE junta milhares de empresas de dezenas de países num só produto, por isso um dia mau numa empresa ou num setor quase não se nota. Ontem as ações mundiais mexeram pouco, mesmo com a Bitcoin a afundar: é precisamente esta diversificação (não pôr os ovos todos no mesmo cesto) que protege quem está a começar. Continua a comprar todos os meses, sem tentar adivinhar o melhor dia.",
+      "horizon": "longo",
+      "risk": "médio",
+      "suggestedAmount": "a maior parte do investimento mensal, conforme o plano base (ex.: 70-80%)",
+      "potential": "6-9%/ano cenário base em horizontes de 10+ anos, sem garantias e com anos negativos pelo meio"
+    },
+    {
+      "title": "Juros a subir tornam o monetário mais útil",
+      "instrument": "XEON · Xtrackers II EUR Overnight Rate Swap UCITS ETF (Acc)",
+      "body": "O XEON acompanha a taxa de juro de curtíssimo prazo do euro, que sobe quando o BCE sobe os juros. Com o mercado a esperar que o BCE leve a taxa de depósito para 2,75% a 17 de dezembro, este ETF tende a render um pouco mais. É o sítio certo para o fundo de emergência e para dinheiro que vais precisar em menos de 2-3 anos, não para crescer muito.",
+      "horizon": "curto",
+      "risk": "baixo",
+      "suggestedAmount": "o necessário para a reserva de emergência; depois, cerca de 5-10% do investimento mensal",
+      "potential": "perto da taxa do BCE (cerca de 2,5-2,75%/ano bruto), varia com as decisões do BCE"
+    },
+    {
+      "title": "Obrigações voltaram a pagar juros a sério",
+      "instrument": "VAGF · Vanguard Global Aggregate Bond UCITS ETF EUR Hedged (Acc)",
+      "body": "Uma obrigação é um empréstimo a um Estado ou empresa, e a yield é o juro anual que recebes. Hoje a obrigação alemã a 10 anos rende cerca de 3,3% e a americana cerca de 5%, valores bem mais altos do que há uns anos. O VAGF dá-te um cabaz global destas obrigações com cobertura cambial (o efeito do dólar fica neutralizado) e serve para amortecer as quedas das ações; se os juros subirem ainda mais, o preço pode descer um pouco no curto prazo.",
+      "horizon": "médio",
+      "risk": "baixo",
+      "suggestedAmount": "10-20% do investimento mensal, conforme o plano base",
+      "potential": "3-4%/ano cenário base, próximo das yields atuais, sem garantias"
+    },
+    {
+      "title": "Ouro como pequena proteção, não como aposta",
+      "instrument": "SGLN · iShares Physical Gold ETC",
+      "body": "O ouro subiu cerca de 2% ontem porque, em dias de medo (como a queda da Bitcoin), muitos investidores procuram um ativo considerado refúgio. Não paga juros nem dividendos e pode passar anos a cair, por isso só faz sentido como uma fatia pequena. Nota: é um ETC (um título garantido por ouro físico), não um ETF UCITS, e a tributação e o risco são diferentes.",
+      "horizon": "longo",
+      "risk": "médio",
+      "suggestedAmount": "no máximo 5% do investimento mensal, e só depois de o plano base estar em marcha",
+      "potential": "sem cenário de rendimento fiável; serve sobretudo para diversificar em crises"
+    }
+  ],
+  "news": [
+    {
+      "title": "Stock Market Today, Dec. 3: Cybersecurity Stocks Soar as Nvidia Faces Congress and the Dow Slips",
+      "source": "Yahoo Finance / The Motley Fool",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-3-220555628.html",
+      "summary": "O S&P 500 fechou em 7.406 pontos (+0,06%) e o Nasdaq subiu 0,34%, com a Palo Alto Networks a disparar 14% depois de avisos federais sobre vulnerabilidades de encriptação. O CEO da Nvidia foi ouvido no Senado sobre a exportação de chips para a China.",
+      "relevance": "Mostra a vantagem do VWCE: um setor dispara, outro cai, e o teu ETF global quase não mexe. Não precisas de escolher vencedores."
+    },
+    {
+      "title": "Bitcoin Slides 12% on Fears AI Could Crack Crypto Security, Nasdaq Gains 0.3%, Gold Jumps",
+      "source": "Eurasia Business News",
+      "url": "https://eurasiabusinessnews.com/2026/12/04/stock-market-today-december-3-2026-bitcoin-slides-12-on-fears-ai-could-crack-crypto-security-nasdaq-gains-0-3-gold-jumps-to-3733/",
+      "summary": "A Bitcoin caiu cerca de 12%, para perto de 52.450 dólares, o pior dia desde fevereiro, depois de a NSA pedir uma transição rápida para encriptação resistente a computadores quânticos. O ouro subiu cerca de 2%.",
+      "relevance": "Lembra porque as criptomoedas não fazem parte do plano base: podem perder mais num dia do que um ETF global perde num ano mau. Se tiveres alguma, deve ser uma fatia muito pequena."
+    },
+    {
+      "title": "Europa fecha em alta moderada. Stoxx 600 com maior sequência de subidas desde agosto",
+      "source": "Jornal de Negócios",
+      "url": "https://www.jornaldenegocios.pt/mercados/mercados-num-minuto/detalhe/bolsas-asiaticas-com-nova-sessao-forte-impulsionada-pela-ia-sk-hynix-sobe-mais-de-3",
+      "summary": "O Stoxx 600 subiu 0,10% para 656,67 pontos, com defesa e tecnologia a compensar a queda da banca; o PSI caiu 0,81%. O euro desceu 0,21% para 1,0814 dólares e o Bund a 10 anos recuou para 3,297%.",
+      "relevance": "A Europa é só uma parte do VWCE; a queda de Lisboa num dia tem impacto mínimo numa carteira global."
+    },
+    {
+      "title": "What To Expect From the November Jobs Report on Friday",
+      "source": "Investopedia via Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/policy/articles/expect-november-jobs-report-friday-170549985.html",
+      "summary": "Os economistas esperam 86 mil novos empregos nos EUA em novembro (contra 165 mil em outubro) e desemprego em 4,1%. Os mercados dão cerca de 92% de probabilidade a uma subida de 0,25 pontos dos juros da Fed a 9 de dezembro.",
+      "relevance": "Os números de hoje podem causar oscilações nas bolsas e no dólar. Para quem investe todos os meses, é ruído de curto prazo: o plano não muda."
+    },
+    {
+      "title": "Prestação da casa agrava-se em dezembro para o valor mais alto em dois anos",
+      "source": "ECO",
+      "url": "https://eco.sapo.pt/2026/11/30/prestacao-da-casa-agrava-se-em-dezembro-para-o-valor-mais-alto-em-dois-anos/",
+      "summary": "Com a Euribor a subir, a prestação de um crédito de 150 mil euros a 30 anos aumenta entre 23 e 93 euros em dezembro. O BCE deverá subir a taxa de depósito para 2,75% a 17 de dezembro.",
+      "relevance": "Juros mais altos encarecem o crédito mas fazem o XEON e as obrigações (VAGF) render mais. Antes de investir mais, confirma que o orçamento aguenta a prestação."
+    },
+    {
+      "title": "With the World's Biggest Tech Stocks Down as Much as 57%, Here's What the Most Popular Market Indicators Are Signaling",
+      "source": "The Motley Fool",
+      "url": "https://www.fool.com/investing/2026/12/03/with-the-world-s-biggest-tech-stocks-down-as-much-as-57-here-s-what-the-most-popular-market-indicators-are-signaling/",
+      "summary": "A Oracle está 57% abaixo do máximo de junho e a Nvidia 37% abaixo do pico de outubro, enquanto o S&P 500 sobe cerca de 6,7% em 2026. O índice do medo (VIX) desceu de 40 a 20 de novembro para 18,46.",
+      "relevance": "Mesmo grandes empresas podem cair muito; um ETF global dilui esse risco. Ações caras (CAPE perto de 38) são mais uma razão para investir aos poucos, todos os meses."
+    },
+    {
+      "title": "PSI recupera quase 3% em novembro e soma mais de 15% em 2026, acima do Stoxx 600",
+      "source": "Jornal de Negócios",
+      "url": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/psi-recupera-quase-3-em-novembro-e-soma-mais-de-15-em-2026-acima-do-stoxx-600",
+      "summary": "O PSI subiu 2,87% em novembro, para 9.542,60 pontos, e acumula 15,48% em 2026, enquanto o Stoxx 600 caiu 0,44% no mês.",
+      "relevance": "Portugal teve um bom ano, mas é uma fração ínfima do mercado mundial. Apostar só no país de origem é concentrar risco; o VWCE já inclui a Europa."
+    }
+  ],
+  "signals": [
+    {
+      "symbol": "VWCE.DE",
+      "action": "MANTER",
+      "reason": "Núcleo do plano; o mercado mundial mexeu pouco e não há nada que justifique mudar a compra mensal."
+    },
+    {
+      "symbol": "VAGF.DE",
+      "action": "MANTER",
+      "reason": "Com yields de cerca de 3,3% (Alemanha) e 5% (EUA), as obrigações voltaram a oferecer juro razoável e equilibram a carteira."
+    },
+    {
+      "symbol": "XEON.DE",
+      "action": "MANTER",
+      "reason": "A esperada subida do BCE para 2,75% aumenta o rendimento; ideal para a reserva de emergência."
+    },
+    {
+      "symbol": "VUAA.L",
+      "action": "MANTER",
+      "reason": "ETF do S&P 500; já tens estas empresas dentro do VWCE, por isso não é preciso comprar os dois."
+    },
+    {
+      "symbol": "IWDA.AS",
+      "action": "MANTER",
+      "reason": "ETF de países desenvolvidos, muito parecido com o VWCE; quem já tem VWCE não precisa de o somar."
+    },
+    {
+      "symbol": "SXR8.DE",
+      "action": "MANTER",
+      "reason": "Outro ETF do S&P 500; duplicaria a exposição aos EUA que já existe no VWCE."
+    },
+    {
+      "symbol": "CSPX.L",
+      "action": "MANTER",
+      "reason": "Mesmo índice que o SXR8 e o VUAA; escolher apenas um, se algum, para não complicar a carteira."
+    },
+    {
+      "symbol": "AAPL",
+      "action": "MANTER",
+      "reason": "Sem notícias relevantes hoje; ações individuais não fazem parte do plano de principiante."
+    },
+    {
+      "symbol": "MSFT",
+      "action": "MANTER",
+      "reason": "Sem notícias relevantes hoje; já está presente no VWCE com peso significativo."
+    },
+    {
+      "symbol": "NVDA",
+      "action": "REVER",
+      "reason": "Está cerca de 37% abaixo do pico de outubro e sob escrutínio no Congresso pelas vendas de chips para a China; se tiveres ações diretas, confirma que o peso é pequeno."
+    }
+  ],
+  "disclaimer": "Informação e análise educativa, não aconselhamento financeiro personalizado.",
+  "lessonTitle": "O que é a yield de uma obrigação",
+  "lessonBody": "Quando um Estado pede dinheiro emprestado, emite obrigações, e a yield é o juro anual que quem compra essa obrigação recebe. Hoje a obrigação dos EUA a 10 anos rende cerca de 5,07% e a alemã cerca de 3,30%, porque os bancos centrais estão a subir os juros para travar a inflação. Há uma regra simples: quando as yields sobem, o preço das obrigações que já existem desce (ficam menos atrativas do que as novas), e vice-versa. Para quem começa, a boa notícia é que comprar obrigações (VAGF) ou monetário (XEON) agora garante juros mais altos do que há poucos anos.",
+  "beginnerNote": "Hoje não há nada a fazer: mantém o investimento mensal automático como está. O relatório de emprego dos EUA e as decisões da Fed e do BCE vão provocar oscilações, mas tentar acertar no momento certo costuma correr pior do que investir com regularidade."
+}

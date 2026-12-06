@@ -1,0 +1,185 @@
+{
+  "date": "2026-12-06",
+  "generatedBy": "Claude · análise diária",
+  "marketSummary": "É domingo, por isso os números são os do fecho de sexta-feira: a tecnologia americana caiu com força (S&P 500 -1,47%, Nasdaq -2,37%), puxada pela Nvidia, que adiou a entrega das contas trimestrais ao regulador por ter encontrado falhas nos controlos internos. A Europa aguentou-se (Stoxx 600 praticamente igual, PSI -0,23%) e, apesar do dia mau, o S&P 500 acabou a semana quase exatamente onde começou. Os juros das obrigações recuaram depois de os EUA terem perdido 6 mil empregos em novembro, mas a Fed (o banco central americano) deve mesmo subir as taxas na quarta-feira, 9 de dezembro, e na quinta sai a inflação de novembro, prevista à volta de 3,7%. Durante o fim de semana a Bitcoin continuou fraca, perto dos 44 mil dólares.",
+  "mood": "risk-off",
+  "indices": [
+    {
+      "name": "S&P 500",
+      "change": "-1,47%"
+    },
+    {
+      "name": "Nasdaq",
+      "change": "-2,37%"
+    },
+    {
+      "name": "Stoxx 600",
+      "change": "+0,03%"
+    },
+    {
+      "name": "PSI",
+      "change": "-0,23%"
+    },
+    {
+      "name": "Treasury 10 anos (yield)",
+      "change": "-5 p.b. (5,02%)"
+    },
+    {
+      "name": "Bund 10 anos (yield)",
+      "change": "-6 p.b. (3,22%)"
+    },
+    {
+      "name": "Petróleo Brent",
+      "change": "-1,6%"
+    },
+    {
+      "name": "Bitcoin",
+      "change": "-13% na sexta; ~43,9 mil $ no domingo"
+    }
+  ],
+  "tips": [
+    {
+      "title": "Semana de bancos centrais: o VWCE não precisa que adivinhes",
+      "instrument": "VWCE · Vanguard FTSE All-World UCITS ETF (Acc)",
+      "body": "Esta semana decidem juros a Fed e mais quatro bancos centrais, e sai a inflação americana. Ninguém sabe ao certo como os mercados vão reagir, e é precisamente por isso que um ETF com milhares de empresas de todo o mundo, comprado todos os meses, é a base do plano. Se a semana for agitada, a tua compra mensal sai mais barata.",
+      "horizon": "longo",
+      "risk": "médio",
+      "suggestedAmount": "a parte de ações definida no teu plano (sem alterações)",
+      "potential": "6-8%/ano em média histórica de longo prazo, com anos negativos pelo meio"
+    },
+    {
+      "title": "Obrigações: juros altos são uma oportunidade para quem compra aos poucos",
+      "instrument": "VAGF · Vanguard Global Aggregate Bond UCITS ETF EUR Hedged (Acc)",
+      "body": "Quando os juros sobem, o preço das obrigações já existentes desce; quando descem, sobe. Com a Fed a subir taxas, as obrigações compradas agora já pagam juros mais altos. A cobertura em EUR (hedged) protege-te das variações do dólar.",
+      "horizon": "médio",
+      "risk": "baixo",
+      "suggestedAmount": "a parte de obrigações do teu plano",
+      "potential": "3-5%/ano cenário base"
+    },
+    {
+      "title": "Monetário: o lugar para o dinheiro que não pode oscilar",
+      "instrument": "XEON · Xtrackers II EUR Overnight Rate Swap UCITS ETF (Acc)",
+      "body": "O XEON acompanha a taxa de juro de um dia na zona euro, por isso quase não oscila. Serve para o fundo de emergência ou para dinheiro que vais precisar em breve. Com o BCE também a ponderar subir juros, este rendimento tende a acompanhar.",
+      "horizon": "curto",
+      "risk": "baixo",
+      "suggestedAmount": "o dinheiro de que podes precisar nos próximos 1-2 anos",
+      "potential": "próximo da taxa do BCE, antes de custos"
+    },
+    {
+      "title": "Ideia complementar: um pouco mais de Europa",
+      "instrument": "MEUD · Amundi Core Stoxx Europe 600 UCITS ETF (Acc)",
+      "body": "Na sexta-feira, a Europa segurou-se enquanto a tecnologia americana caía, porque tem menos peso em tecnologia. O VWCE já tem empresas europeias, mas a maior fatia está nos EUA; uma pequena parte num ETF europeu reduz um pouco essa concentração. Atenção: não é obrigatório, sobrepõe-se em parte ao VWCE e a Europa também pode cair.",
+      "horizon": "longo",
+      "risk": "médio",
+      "suggestedAmount": "no máximo 5-10% do investimento mensal",
+      "potential": "5-8%/ano cenário base, sem garantias"
+    }
+  ],
+  "news": [
+    {
+      "title": "Nvidia delays SEC quarterly report as it investigates \"material weaknesses\" in its internal controls",
+      "source": "CBS News",
+      "url": "https://www.cbsnews.com/news/nvidia-delays-sec-quarterly-report-material-weaknesses-internal-controls-jensen-huang/",
+      "summary": "A Nvidia adiou a entrega das contas trimestrais ao regulador americano por estar a investigar falhas graves nos controlos internos, depois da saída do antigo CEO Jensen Huang em novembro.",
+      "relevance": "A Nvidia é uma das maiores empresas do mundo e pesa bastante no VWCE e no S&P 500. Uma má notícia numa só empresa mexe com o ETF, mas o efeito fica diluído por milhares de outras."
+    },
+    {
+      "title": "Nvidia Delays SEC Report, Adding New Dimension to Huang Scandal",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-to-delay-sec-report-in-wake-of-jensen-huang-scandal",
+      "summary": "O atraso acrescenta incerteza a uma empresa que já atravessa uma crise de liderança.",
+      "relevance": "Mostra o risco de concentrar dinheiro numa só ação; num ETF global este risco está espalhado."
+    },
+    {
+      "title": "Stock Market Week Ahead (Dec 7-11): Fed Decision Wednesday, November CPI Thursday, Broadcom, Adobe and Costco Report",
+      "source": "Regards of Wall Street",
+      "url": "https://www.regardsofwallstreet.com/news/stock-market-week-ahead-december-7-2026",
+      "summary": "A Fed deve subir as taxas para 4,00%-4,25% na quarta-feira e a inflação de novembro sai na quinta; o S&P 500 acabou a semana praticamente inalterado.",
+      "relevance": "Semana com muitos eventos pode trazer oscilações; para quem compra todos os meses, isto não muda o plano."
+    },
+    {
+      "title": "Week ahead: Five central banks decide but US CPI might steal the show",
+      "source": "FXStreet",
+      "url": "https://www.fxstreet.com/analysis/week-ahead-five-central-banks-decide-but-us-cpi-might-steal-the-show-202612041203",
+      "summary": "Fed, Banco do Canadá, Nova Zelândia, Suíça e Austrália decidem juros esta semana; a maioria deve subir ou manter taxas para combater a inflação.",
+      "relevance": "Juros mais altos tornam as obrigações e o monetário mais atrativos e podem pesar nas ações; é por isso que o plano mistura as três coisas."
+    },
+    {
+      "title": "Europa fecha mista com PSI em queda. Dados fracos de emprego nos EUA aliviam receios de inflação",
+      "source": "Jornal Económico",
+      "url": "https://jornaleconomico.sapo.pt/noticias/europa-fecha-mista-com-psi-em-queda-dados-fracos-de-emprego-nos-eua-aliviam-receios-de-inflacao/",
+      "summary": "As bolsas europeias terminaram sexta-feira sem direção clara e Lisboa recuou ligeiramente.",
+      "relevance": "A Europa reagiu muito menos do que Wall Street: diversificar por regiões suaviza os dias maus."
+    },
+    {
+      "title": "Europe’s STOXX 600 ends slightly higher",
+      "source": "Business Recorder / Reuters",
+      "url": "https://www.brecorder.com/news/40452043/europes-stoxx-600-ends-slightly-higher",
+      "summary": "O índice europeu fechou ligeiramente positivo, apesar da fraqueza da tecnologia.",
+      "relevance": "Bom exemplo de que nem todas as regiões caem ao mesmo tempo, uma das razões para um ETF global."
+    },
+    {
+      "title": "Bitcoin Closes at $45,316, First Breach of Realized Price Since 2023",
+      "source": "Bitcoin World",
+      "url": "https://bitcoinworld.co.in/bitcoin-realized-price-breach-2026/",
+      "summary": "A Bitcoin fechou abaixo do preço médio a que os detentores a compraram pela primeira vez desde 2023, o que significa que muitos estão agora a perder dinheiro.",
+      "relevance": "Não tem impacto direto nos ETF do plano; serve de lembrete de quão voláteis são os ativos especulativos."
+    }
+  ],
+  "signals": [
+    {
+      "symbol": "VWCE.DE",
+      "action": "MANTER",
+      "reason": "Núcleo do plano. Uma semana com Fed e inflação não é razão para mudar; a compra mensal continua."
+    },
+    {
+      "symbol": "VAGF.DE",
+      "action": "MANTER",
+      "reason": "Juros mais altos tornam as novas compras de obrigações mais rentáveis; mantém o peso do plano."
+    },
+    {
+      "symbol": "XEON.DE",
+      "action": "MANTER",
+      "reason": "Quase não oscila e rende perto da taxa do BCE; continua a ser a almofada da carteira."
+    },
+    {
+      "symbol": "VUAA.L",
+      "action": "MANTER",
+      "reason": "S&P 500 terminou a semana praticamente igual; se já tens VWCE, evita duplicar exposição aos EUA."
+    },
+    {
+      "symbol": "IWDA.AS",
+      "action": "MANTER",
+      "reason": "Alternativa ao VWCE (só países desenvolvidos); escolhe um dos dois e mantém."
+    },
+    {
+      "symbol": "SXR8.DE",
+      "action": "MANTER",
+      "reason": "ETF do S&P 500; nada de novo para o longo prazo. Evita sobrepor ao VWCE."
+    },
+    {
+      "symbol": "CSPX.L",
+      "action": "MANTER",
+      "reason": "Mesmo índice que o SXR8, noutra bolsa; mantém se já tens, sem reforços por impulso."
+    },
+    {
+      "symbol": "AAPL",
+      "action": "MANTER",
+      "reason": "Sem notícias específicas; acompanhou a queda geral da tecnologia na sexta."
+    },
+    {
+      "symbol": "MSFT",
+      "action": "MANTER",
+      "reason": "Caiu com o setor por dúvidas sobre os gastos em inteligência artificial; ação individual tem mais risco do que um ETF."
+    },
+    {
+      "symbol": "NVDA",
+      "action": "REVER",
+      "reason": "Adiou as contas trimestrais por falhas nos controlos internos, depois da saída do CEO; quem tem a ação deve confirmar se o peso na carteira é aceitável."
+    }
+  ],
+  "disclaimer": "Informação e análise educativa, não aconselhamento financeiro personalizado.",
+  "lessonTitle": "O que é a inflação (CPI) e porque mexe com tudo",
+  "lessonBody": "O CPI é o índice de preços no consumidor: mede quanto ficou mais caro um cabaz de bens e serviços em relação ao ano anterior. Nos EUA anda perto de 3,7%, acima do objetivo de 2% da Fed. Quando a inflação está alta, os bancos centrais sobem os juros para travar a economia e os preços, e isso torna as obrigações e o monetário mais atrativos e pode pesar nas ações. É por isso que um número de inflação na quinta-feira pode fazer mexer os mercados de todo o mundo. A longo prazo, as ações têm historicamente crescido acima da inflação, o que é uma das melhores razões para investir em vez de deixar tudo parado.",
+  "beginnerNote": "Mantém o plano mensal tal como está: esta semana vai haver muito ruído com a Fed e a inflação, mas ninguém consegue prever a reação dos mercados e investir todos os meses resolve isso por ti, comprando mais barato quando cai."
+}

@@ -1,24 +1,24 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "generatedBy": "Claude · análise diária",
-  "marketSummary": "É domingo, por isso os números são os do fecho de sexta-feira: a tecnologia americana caiu com força (S&P 500 -1,47%, Nasdaq -2,37%), puxada pela Nvidia, que adiou a entrega das contas trimestrais ao regulador por ter encontrado falhas nos controlos internos. A Europa aguentou-se (Stoxx 600 praticamente igual, PSI -0,23%) e, apesar do dia mau, o S&P 500 acabou a semana quase exatamente onde começou. Os juros das obrigações recuaram depois de os EUA terem perdido 6 mil empregos em novembro, mas a Fed (o banco central americano) deve mesmo subir as taxas na quarta-feira, 9 de dezembro, e na quinta sai a inflação de novembro, prevista à volta de 3,7%. Durante o fim de semana a Bitcoin continuou fraca, perto dos 44 mil dólares.",
+  "marketSummary": "É segunda-feira de manhã e as bolsas ainda não abriram, por isso os números são os do fecho de sexta: tecnologia americana em forte queda (S&P 500 -1,47%, Nasdaq -2,37%), puxada pela Nvidia, que caiu 7,8% depois de adiar as contas trimestrais por falhas nos controlos internos. Durante a noite, os futuros (apostas sobre onde as bolsas vão abrir) apontam para nova descida em Wall Street, a Ásia negoceia em baixa e a Europa deve abrir ligeiramente negativa. O petróleo Brent sobe para perto de 93 dólares por receios com o abastecimento, o ouro recua e a Bitcoin recuperou parte da queda, para perto de 46 mil dólares. A semana é cheia: a Fed (banco central americano) deve subir juros na quarta-feira e na quinta sai a inflação de novembro nos EUA.",
   "mood": "risk-off",
   "indices": [
     {
       "name": "S&P 500",
-      "change": "-1,47%"
+      "change": "-1,47% (7.297 pontos, fecho de sexta)"
     },
     {
       "name": "Nasdaq",
-      "change": "-2,37%"
+      "change": "-2,37% (fecho de sexta)"
     },
     {
       "name": "Stoxx 600",
-      "change": "+0,03%"
+      "change": "praticamente inalterado (fecho de sexta)"
     },
     {
       "name": "PSI",
-      "change": "-0,23%"
+      "change": "-0,23% (fecho de sexta)"
     },
     {
       "name": "Treasury 10 anos (yield)",
@@ -30,112 +30,116 @@
     },
     {
       "name": "Petróleo Brent",
-      "change": "-1,6%"
+      "change": "+1,6% (~93 $ na manhã de segunda)"
+    },
+    {
+      "name": "Ouro",
+      "change": "-0,7% (~3.767 $/onça na manhã de segunda)"
     },
     {
       "name": "Bitcoin",
-      "change": "-13% na sexta; ~43,9 mil $ no domingo"
+      "change": "a recuperar, ~46 mil $ na manhã de segunda"
     }
   ],
   "tips": [
     {
-      "title": "Semana de bancos centrais: o VWCE não precisa que adivinhes",
+      "title": "O plano mensal é feito exatamente para semanas como esta",
       "instrument": "VWCE · Vanguard FTSE All-World UCITS ETF (Acc)",
-      "body": "Esta semana decidem juros a Fed e mais quatro bancos centrais, e sai a inflação americana. Ninguém sabe ao certo como os mercados vão reagir, e é precisamente por isso que um ETF com milhares de empresas de todo o mundo, comprado todos os meses, é a base do plano. Se a semana for agitada, a tua compra mensal sai mais barata.",
+      "body": "A Nvidia está em apuros e os futuros apontam para mais quedas, mas o VWCE tem milhares de empresas de dezenas de países: o problema de uma só empresa fica diluído. Se as ações caírem esta semana, a tua compra mensal compra mais unidades pelo mesmo dinheiro. Não é preciso adiantar nem adiar a compra.",
       "horizon": "longo",
       "risk": "médio",
       "suggestedAmount": "a parte de ações definida no teu plano (sem alterações)",
       "potential": "6-8%/ano em média histórica de longo prazo, com anos negativos pelo meio"
     },
     {
-      "title": "Obrigações: juros altos são uma oportunidade para quem compra aos poucos",
+      "title": "Obrigações: o amortecedor quando as ações tremem",
       "instrument": "VAGF · Vanguard Global Aggregate Bond UCITS ETF EUR Hedged (Acc)",
-      "body": "Quando os juros sobem, o preço das obrigações já existentes desce; quando descem, sobe. Com a Fed a subir taxas, as obrigações compradas agora já pagam juros mais altos. A cobertura em EUR (hedged) protege-te das variações do dólar.",
+      "body": "Na sexta, enquanto as ações caíam, os juros das obrigações desceram, o que faz subir o preço das obrigações que já tens. É este efeito de compensação que torna a carteira menos agitada. A cobertura em EUR (hedged) evita que as subidas e descidas do dólar mexam no teu resultado.",
       "horizon": "médio",
       "risk": "baixo",
       "suggestedAmount": "a parte de obrigações do teu plano",
       "potential": "3-5%/ano cenário base"
     },
     {
-      "title": "Monetário: o lugar para o dinheiro que não pode oscilar",
+      "title": "Monetário: a almofada para não teres de vender em baixa",
       "instrument": "XEON · Xtrackers II EUR Overnight Rate Swap UCITS ETF (Acc)",
-      "body": "O XEON acompanha a taxa de juro de um dia na zona euro, por isso quase não oscila. Serve para o fundo de emergência ou para dinheiro que vais precisar em breve. Com o BCE também a ponderar subir juros, este rendimento tende a acompanhar.",
+      "body": "O XEON acompanha a taxa de juro de um dia na zona euro e quase não oscila. Ter aqui o fundo de emergência significa que, se precisares de dinheiro numa semana má, não tens de vender ações a perder. É o que te deixa dormir descansado em dias como hoje.",
       "horizon": "curto",
       "risk": "baixo",
       "suggestedAmount": "o dinheiro de que podes precisar nos próximos 1-2 anos",
       "potential": "próximo da taxa do BCE, antes de custos"
     },
     {
-      "title": "Ideia complementar: um pouco mais de Europa",
-      "instrument": "MEUD · Amundi Core Stoxx Europe 600 UCITS ETF (Acc)",
-      "body": "Na sexta-feira, a Europa segurou-se enquanto a tecnologia americana caía, porque tem menos peso em tecnologia. O VWCE já tem empresas europeias, mas a maior fatia está nos EUA; uma pequena parte num ETF europeu reduz um pouco essa concentração. Atenção: não é obrigatório, sobrepõe-se em parte ao VWCE e a Europa também pode cair.",
+      "title": "Ideia complementar: menos dependência das grandes tecnológicas",
+      "instrument": "XDEW · Xtrackers S&P 500 Equal Weight UCITS ETF (Acc)",
+      "body": "No S&P 500 normal, as maiores empresas (como a Nvidia ou a Microsoft) pesam muito; neste ETF as 500 empresas pesam todas o mesmo. Na sexta, a queda da tecnologia mostrou como essa concentração pode pesar. Atenção: sobrepõe-se ao VWCE (que já tem estas empresas), é só para diversificar e pode ficar atrás quando a tecnologia sobe.",
       "horizon": "longo",
       "risk": "médio",
-      "suggestedAmount": "no máximo 5-10% do investimento mensal",
-      "potential": "5-8%/ano cenário base, sem garantias"
+      "suggestedAmount": "no máximo 5% do investimento mensal, e só se quiseres complicar um pouco",
+      "potential": "6-9%/ano cenário base, sem garantias"
     }
   ],
   "news": [
     {
-      "title": "Nvidia delays SEC quarterly report as it investigates \"material weaknesses\" in its internal controls",
-      "source": "CBS News",
-      "url": "https://www.cbsnews.com/news/nvidia-delays-sec-quarterly-report-material-weaknesses-internal-controls-jensen-huang/",
-      "summary": "A Nvidia adiou a entrega das contas trimestrais ao regulador americano por estar a investigar falhas graves nos controlos internos, depois da saída do antigo CEO Jensen Huang em novembro.",
-      "relevance": "A Nvidia é uma das maiores empresas do mundo e pesa bastante no VWCE e no S&P 500. Uma má notícia numa só empresa mexe com o ETF, mas o efeito fica diluído por milhares de outras."
+      "title": "Global Market Outlook: Fed Rate Decision Set for Dec. 10 KST; U.S. Stock Futures Fall Across the Board",
+      "source": "SBS",
+      "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008880280",
+      "summary": "Os futuros das bolsas americanas abriram a semana em queda, com receios sobre os lucros e o endividamento das empresas de inteligência artificial e um relatório de emprego fraco (-6 mil empregos em novembro).",
+      "relevance": "Pode significar uma segunda-feira vermelha, mas uma queda de dias não altera um plano pensado para 10, 20 ou 30 anos."
+    },
+    {
+      "title": "European Shares Seen Lower At Open As AI Worries Deepen",
+      "source": "RTTNews / finanzen.at",
+      "url": "https://www.finanzen.at/nachrichten/aktien/european-shares-seen-lower-at-open-as-ai-worries-deepen-1036827511",
+      "summary": "A Europa deve abrir em ligeira baixa; políticos americanos querem investigar os negócios da Nvidia na China e o dólar está perto do valor mais alto do ano.",
+      "relevance": "Um dólar forte faz os ativos americanos valerem mais em euros, o que suaviza um pouco as quedas no VWCE para quem investe em euros."
+    },
+    {
+      "title": "Stock Market Close December 4, 2026: S&P 500 7,297.07 (−1.47%)",
+      "source": "Portfolio Terminal",
+      "url": "https://portfolio-terminal.com/markets/stock-market-close/december-4-2026",
+      "summary": "Resumo do fecho de sexta: Nvidia -7,8%, Broadcom -7,8%, Microsoft -3,7%; mesmo assim o S&P 500 terminou a semana praticamente igual.",
+      "relevance": "Mostra que um dia muito mau pode caber numa semana neutra: olhar para o curto prazo engana."
     },
     {
       "title": "Nvidia Delays SEC Report, Adding New Dimension to Huang Scandal",
       "source": "Bloomberg",
       "url": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-to-delay-sec-report-in-wake-of-jensen-huang-scandal",
-      "summary": "O atraso acrescenta incerteza a uma empresa que já atravessa uma crise de liderança.",
-      "relevance": "Mostra o risco de concentrar dinheiro numa só ação; num ETF global este risco está espalhado."
+      "summary": "A Nvidia adiou a entrega das contas ao regulador americano enquanto investiga falhas nos controlos internos, numa altura de crise de liderança.",
+      "relevance": "Lembra porque é que um principiante deve preferir um ETF global a apostar numa só ação, por mais famosa que seja."
     },
     {
       "title": "Stock Market Week Ahead (Dec 7-11): Fed Decision Wednesday, November CPI Thursday, Broadcom, Adobe and Costco Report",
       "source": "Regards of Wall Street",
       "url": "https://www.regardsofwallstreet.com/news/stock-market-week-ahead-december-7-2026",
-      "summary": "A Fed deve subir as taxas para 4,00%-4,25% na quarta-feira e a inflação de novembro sai na quinta; o S&P 500 acabou a semana praticamente inalterado.",
-      "relevance": "Semana com muitos eventos pode trazer oscilações; para quem compra todos os meses, isto não muda o plano."
+      "summary": "A Fed deve subir as taxas para 4,00%-4,25% na quarta-feira e a inflação de novembro sai na quinta.",
+      "relevance": "Semana com muitos eventos tende a trazer oscilações; para quem compra todos os meses, isto não muda nada no plano."
     },
     {
-      "title": "Week ahead: Five central banks decide but US CPI might steal the show",
-      "source": "FXStreet",
-      "url": "https://www.fxstreet.com/analysis/week-ahead-five-central-banks-decide-but-us-cpi-might-steal-the-show-202612041203",
-      "summary": "Fed, Banco do Canadá, Nova Zelândia, Suíça e Austrália decidem juros esta semana; a maioria deve subir ou manter taxas para combater a inflação.",
-      "relevance": "Juros mais altos tornam as obrigações e o monetário mais atrativos e podem pesar nas ações; é por isso que o plano mistura as três coisas."
-    },
-    {
-      "title": "Europa fecha mista com PSI em queda. Dados fracos de emprego nos EUA aliviam receios de inflação",
-      "source": "Jornal Económico",
-      "url": "https://jornaleconomico.sapo.pt/noticias/europa-fecha-mista-com-psi-em-queda-dados-fracos-de-emprego-nos-eua-aliviam-receios-de-inflacao/",
-      "summary": "As bolsas europeias terminaram sexta-feira sem direção clara e Lisboa recuou ligeiramente.",
-      "relevance": "A Europa reagiu muito menos do que Wall Street: diversificar por regiões suaviza os dias maus."
-    },
-    {
-      "title": "Europe’s STOXX 600 ends slightly higher",
+      "title": "Oil rises over $1 a barrel on supply concerns, tanker attacks",
       "source": "Business Recorder / Reuters",
-      "url": "https://www.brecorder.com/news/40452043/europes-stoxx-600-ends-slightly-higher",
-      "summary": "O índice europeu fechou ligeiramente positivo, apesar da fraqueza da tecnologia.",
-      "relevance": "Bom exemplo de que nem todas as regiões caem ao mesmo tempo, uma das razões para um ETF global."
+      "url": "https://www.brecorder.com/news/40452406/oil-rises-over-1-a-barrel-on-supply-concerns-tanker-attacks",
+      "summary": "O petróleo sobe mais de um dólar por barril devido a receios com o abastecimento e ataques a petroleiros.",
+      "relevance": "Petróleo mais caro pode manter a inflação alta e os juros elevados, o que pesa nas ações mas torna o monetário (XEON) e as obrigações mais rentáveis."
     },
     {
-      "title": "Bitcoin Closes at $45,316, First Breach of Realized Price Since 2023",
-      "source": "Bitcoin World",
-      "url": "https://bitcoinworld.co.in/bitcoin-realized-price-breach-2026/",
-      "summary": "A Bitcoin fechou abaixo do preço médio a que os detentores a compraram pela primeira vez desde 2023, o que significa que muitos estão agora a perder dinheiro.",
-      "relevance": "Não tem impacto direto nos ETF do plano; serve de lembrete de quão voláteis são os ativos especulativos."
+      "title": "Bolsa de Lisboa fecha a cair 0,23% numa Europa sem tendência definida",
+      "source": "Executive Digest",
+      "url": "https://executivedigest.sapo.pt/bolsa-de-lisboa-fecha-a-cair-023-numa-europa-sem-tendencia-definida/",
+      "summary": "Lisboa recuou ligeiramente na sexta-feira, enquanto as bolsas europeias terminaram sem direção clara.",
+      "relevance": "A Europa reagiu muito menos do que Wall Street: ter várias regiões no mesmo ETF suaviza os dias maus."
     }
   ],
   "signals": [
     {
       "symbol": "VWCE.DE",
       "action": "MANTER",
-      "reason": "Núcleo do plano. Uma semana com Fed e inflação não é razão para mudar; a compra mensal continua."
+      "reason": "Núcleo do plano. Possível semana agitada não é razão para mudar; a compra mensal continua."
     },
     {
       "symbol": "VAGF.DE",
       "action": "MANTER",
-      "reason": "Juros mais altos tornam as novas compras de obrigações mais rentáveis; mantém o peso do plano."
+      "reason": "Juros a descer ajudaram as obrigações na sexta; mantém o peso definido no plano."
     },
     {
       "symbol": "XEON.DE",
@@ -145,7 +149,7 @@
     {
       "symbol": "VUAA.L",
       "action": "MANTER",
-      "reason": "S&P 500 terminou a semana praticamente igual; se já tens VWCE, evita duplicar exposição aos EUA."
+      "reason": "Concentrado nos EUA e nas grandes tecnológicas; se já tens VWCE, evita reforçar para não duplicar."
     },
     {
       "symbol": "IWDA.AS",
@@ -155,7 +159,7 @@
     {
       "symbol": "SXR8.DE",
       "action": "MANTER",
-      "reason": "ETF do S&P 500; nada de novo para o longo prazo. Evita sobrepor ao VWCE."
+      "reason": "ETF do S&P 500; nada mudou no longo prazo. Evita sobrepor ao VWCE."
     },
     {
       "symbol": "CSPX.L",
@@ -165,21 +169,21 @@
     {
       "symbol": "AAPL",
       "action": "MANTER",
-      "reason": "Sem notícias específicas; acompanhou a queda geral da tecnologia na sexta."
+      "reason": "Sem notícias específicas; acompanha o humor geral da tecnologia."
     },
     {
       "symbol": "MSFT",
       "action": "MANTER",
-      "reason": "Caiu com o setor por dúvidas sobre os gastos em inteligência artificial; ação individual tem mais risco do que um ETF."
+      "reason": "Teve a pior semana desde 2020 com dúvidas sobre os gastos em inteligência artificial; a empresa continua sólida, mas evita aumentar o peso por impulso."
     },
     {
       "symbol": "NVDA",
       "action": "REVER",
-      "reason": "Adiou as contas trimestrais por falhas nos controlos internos, depois da saída do CEO; quem tem a ação deve confirmar se o peso na carteira é aceitável."
+      "reason": "Caiu 7,8% na sexta, adiou as contas e enfrenta escrutínio do Congresso. Se a tens em ação individual, confirma que não pesa demasiado na tua carteira; dentro do VWCE o peso é pequeno."
     }
   ],
   "disclaimer": "Informação e análise educativa, não aconselhamento financeiro personalizado.",
-  "lessonTitle": "O que é a inflação (CPI) e porque mexe com tudo",
-  "lessonBody": "O CPI é o índice de preços no consumidor: mede quanto ficou mais caro um cabaz de bens e serviços em relação ao ano anterior. Nos EUA anda perto de 3,7%, acima do objetivo de 2% da Fed. Quando a inflação está alta, os bancos centrais sobem os juros para travar a economia e os preços, e isso torna as obrigações e o monetário mais atrativos e pode pesar nas ações. É por isso que um número de inflação na quinta-feira pode fazer mexer os mercados de todo o mundo. A longo prazo, as ações têm historicamente crescido acima da inflação, o que é uma das melhores razões para investir em vez de deixar tudo parado.",
-  "beginnerNote": "Mantém o plano mensal tal como está: esta semana vai haver muito ruído com a Fed e a inflação, mas ninguém consegue prever a reação dos mercados e investir todos os meses resolve isso por ti, comprando mais barato quando cai."
+  "lessonTitle": "O que são os futuros e porque mexem antes da abertura",
+  "lessonBody": "Os futuros são contratos em que se aposta hoje no valor de um índice numa data futura, e negoceiam quase 24 horas por dia, mesmo ao domingo. Por isso, quando os futuros do S&P 500 caem durante a noite, isso dá uma pista de que a bolsa pode abrir em baixa. Mas é só uma pista: muitas vezes a abertura é diferente e o fecho do dia ainda mais. Para quem investe em ETF todos os meses, os futuros são curiosidade, não um sinal para comprar ou vender.",
+  "beginnerNote": "Mantém o plano e não mexas em nada: uma segunda-feira que promete ser vermelha é ruído de curto prazo. Se a tua compra automática calhar numa semana de quedas, simplesmente compras mais barato."
 }

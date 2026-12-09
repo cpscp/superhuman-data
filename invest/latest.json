@@ -1,192 +1,192 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "generatedBy": "Claude · análise diária",
-  "marketSummary": "Segunda-feira foi mais um dia de quedas na tecnologia americana: o S&P 500 caiu 1,0% e o Nasdaq 1,5%, para o fecho mais baixo desde antes do Dia de Ação de Graças. A Nvidia perdeu cerca de 5,7% porque continua por entregar as contas trimestrais (por falhas nos controlos internos) e a Tesla caiu cerca de 10% depois de terminarem as conversas de fusão com a SpaceX. Na Europa a descida foi pequena (Stoxx 600 -0,25%) e Lisboa abriu em ligeira alta. Os juros quase não mexeram e o dólar enfraqueceu um pouco. Toda a gente está à espera da Fed (banco central americano), que deve subir juros na quarta-feira, e da inflação americana de novembro, que sai na quinta.",
-  "mood": "risk-off",
+  "marketSummary": "Terça-feira foi um dia de pausa e pequena recuperação em Wall Street: o S&P 500 subiu 0,5% e o Nasdaq 0,8%, com a Microsoft (+4%) e as empresas de software e cibersegurança a recuperar parte das quedas recentes. Na Europa o dia foi negativo pela terceira sessão seguida (Stoxx 600 -0,3%, PSI -0,4%), com a Thyssenkrupp a cair cerca de 11% e a EDP Renováveis a liderar as perdas em Lisboa. O petróleo desceu pelo quarto dia, porque se espera excesso de oferta, e o ouro e a Bitcoin quase não mexeram. O motivo da cautela é o mesmo: hoje (quarta) a Fed, o banco central dos EUA, deve subir os juros em 0,25 pontos, e amanhã sai a inflação americana de novembro.",
+  "mood": "neutro",
   "indices": [
     {
       "name": "S&P 500",
-      "change": "-1,0% (7.222 pontos, fecho de segunda)"
+      "change": "+0,48% (7.257 pontos)"
     },
     {
       "name": "Nasdaq",
-      "change": "-1,5% (23.826 pontos, fecho de segunda)"
+      "change": "+0,84% (24.026 pontos)"
     },
     {
       "name": "Stoxx 600",
-      "change": "-0,25% (655 pontos, fecho de segunda)"
+      "change": "-0,3% (653 pontos)"
     },
     {
       "name": "PSI",
-      "change": "+0,12% na abertura de segunda (9.636 pontos); fecho ainda sem dados confirmados"
+      "change": "-0,39% (9.650 pontos)"
     },
     {
       "name": "Treasury 10 anos (yield)",
-      "change": "-1 p.b. (5,00%)"
+      "change": "estável (5,01%)"
     },
     {
-      "name": "EUR/USD",
-      "change": "+0,4% (euro ganha ao dólar)"
+      "name": "Petróleo Brent",
+      "change": "-0,5% (cerca de 89,4 $)"
     },
     {
-      "name": "Petróleo WTI",
-      "change": "-2,2% (81,30 $)"
+      "name": "Ouro",
+      "change": "-0,25% (3.779 $/onça)"
     },
     {
       "name": "Bitcoin",
-      "change": "~48.000 $ na segunda de manhã, a recuperar da queda para ~41.000 $ no sábado"
+      "change": "praticamente estável (~47.400 $)"
     }
   ],
   "tips": [
     {
-      "title": "O plano base continua a ser a tua âncora",
+      "title": "Mantém a compra mensal no VWCE, haja Fed ou não",
       "instrument": "VWCE · Vanguard FTSE All-World UCITS ETF (Acc)",
-      "body": "Quando a tecnologia americana cai, o VWCE também desce, porque as grandes tecnológicas pesam bastante no índice mundial. Mas é exatamente por isso que tens um ETF com milhares de empresas de dezenas de países: nenhuma empresa sozinha decide o teu resultado. Com investimento mensal automático, compras mais unidades quando os preços estão mais baixos.",
+      "body": "A decisão da Fed de hoje já é esperada por quase todo o mercado, por isso pode haver alguns dias de sobe-e-desce. Quem compra todos os meses compra mais unidades quando os preços estão baixos e menos quando estão altos (é o chamado 'investimento periódico'). Não precisas de adivinhar o dia certo.",
       "horizon": "longo",
       "risk": "médio",
-      "suggestedAmount": "a maior parte do investimento mensal, como já está no plano",
-      "potential": "5-8%/ano em média num cenário base de longo prazo, com anos negativos pelo meio; sem garantias"
+      "suggestedAmount": "a parte de ações do teu plano (ex.: 70-80% do investimento mensal)",
+      "potential": "historicamente 6-8%/ano em média no longo prazo, com anos negativos pelo meio"
     },
     {
-      "title": "Obrigações a render mais do que há uns anos",
+      "title": "Obrigações voltaram a pagar juros a sério",
       "instrument": "VAGF · Vanguard Global Aggregate Bond UCITS ETF EUR Hedged (Acc)",
-      "body": "Com a yield do Treasury a 10 anos perto de 5%, as obrigações pagam hoje juros bem mais altos do que há poucos anos. O VAGF compra obrigações de todo o mundo e protege-te do câmbio (cobertura em EUR), por isso as oscilações do dólar quase não te afetam. Serve para amortecer as quedas das ações, não para enriquecer depressa.",
+      "body": "Com a Fed e o BCE a subir juros, as obrigações novas rendem mais do que há uns anos. O VAGF tem 'cobertura cambial' (protege-te das variações do dólar face ao euro), por isso o resultado depende sobretudo dos juros. Serve para amortecer as quedas das ações.",
       "horizon": "médio",
       "risk": "baixo",
-      "suggestedAmount": "a parte de obrigações já definida no teu plano (ex.: 20-30% do mensal)",
-      "potential": "3-5%/ano cenário base; pode cair se os juros subirem muito"
+      "suggestedAmount": "a parte de obrigações do plano (ex.: 15-25% do investimento mensal)",
+      "potential": "aprox. 3-4%/ano cenário base, ao ritmo das yields atuais"
     },
     {
-      "title": "Monetário para o dinheiro de curto prazo",
+      "title": "Reserva de emergência a render com o BCE a subir juros",
       "instrument": "XEON · Xtrackers II EUR Overnight Rate Swap UCITS ETF (Acc)",
-      "body": "O XEON acompanha a taxa de juro de curtíssimo prazo do euro, por isso quase não oscila. Se o BCE subir juros este mês, como vários responsáveis sugerem, este ETF passa a render um pouco mais. É o sítio certo para o fundo de emergência ou para dinheiro que vais usar em menos de 2-3 anos, não para crescer a longo prazo.",
+      "body": "O XEON acompanha a taxa de juro diária do euro, que sobe quando o BCE sobe juros (espera-se nova subida para 2,75% na próxima semana). Para dinheiro que podes precisar em breve, é uma alternativa aos depósitos a prazo, que em média pagam 2% em Portugal. Não é para crescer muito, é para não perder valor.",
       "horizon": "curto",
       "risk": "baixo",
-      "suggestedAmount": "o necessário para a tua reserva; não mais de 10% do mensal se a reserva já estiver feita",
-      "potential": "próximo da taxa de depósito do BCE, menos custos"
+      "suggestedAmount": "o dinheiro da reserva de emergência, não o investimento mensal",
+      "potential": "perto da taxa do BCE, cerca de 2,5%/ano antes de custos"
     },
     {
-      "title": "Não tentes 'apanhar a faca' da Nvidia",
+      "title": "Cuidado com a concentração em IA",
       "instrument": "NVDA · Nvidia",
-      "body": "A Nvidia caiu cerca de 13% em duas sessões porque atrasou as contas por problemas nos controlos internos, e ainda não se sabe o tamanho do problema. Comprar uma ação isolada depois de uma queda destas é uma aposta de alto risco. Já tens Nvidia dentro do VWCE, numa dose pequena e diversificada, o que chega para um principiante.",
+      "body": "A Vanguard nota que as empresas ligadas à inteligência artificial geram 62% do crescimento dos lucros nos EUA, e a Nvidia continua pressionada por atrasos nas contas e problemas legais. Já tens Nvidia dentro do VWCE; comprar à parte aumenta muito o risco. Se mesmo assim quiseres, que seja uma fatia mínima.",
       "horizon": "longo",
       "risk": "alto",
-      "suggestedAmount": "0% extra; se mesmo assim quiseres, no máximo 2-5% do mensal",
-      "potential": "incerto até haver contas auditadas; pode subir ou descer muito"
+      "suggestedAmount": "no máximo 2-5% do investimento mensal, só se quiseres mesmo",
+      "potential": "muito incerto: pode subir ou cair 30% ou mais num ano"
     }
   ],
   "news": [
     {
-      "title": "AI Names and Tesla Drag S&P 500 to Its Lowest Close Since Before Thanksgiving",
-      "source": "TheStreet",
-      "url": "https://pro.thestreet.com/market-commentary/ai-names-and-tesla-drag-sp-500-to-its-lowest-close-since-before-thanksgiving",
-      "summary": "O S&P 500 caiu 1,0% e 10 dos 11 setores desceram; a Nvidia fechou a 130,87 $ (-5,7%) e a Tesla caiu 10,4%. A volatilidade (VIX) subiu 7% para 23.",
-      "relevance": "Quedas concentradas em poucas tecnológicas afetam o VWCE, mas menos do que a quem tem só ações americanas ou só tecnologia."
+      "title": "European shares end lower as caution sets in ahead of Fed decision; Thyssenkrupp falls",
+      "source": "Reuters / MarketScreener",
+      "url": "https://www.marketscreener.com/news/european-shares-end-lower-as-caution-sets-in-ahead-of-fed-decision-thyssenkrupp-falls-ce7850dadd8ff120",
+      "summary": "As bolsas europeias caíram pela terceira sessão seguida antes da Fed. A Thyssenkrupp afundou cerca de 11% e a Stellantis caiu 5,6% para mínimos históricos.",
+      "relevance": "Quedas de empresas isoladas pesam pouco num ETF com milhares de empresas como o VWCE; é a vantagem da diversificação."
     },
     {
-      "title": "Week ahead: Fed decision, inflation data and Nvidia drama set up busy week on Wall Street",
-      "source": "Yahoo Finance / Proactive Investors",
-      "url": "https://finance.yahoo.com/economy/policy/articles/week-ahead-fed-decision-inflation-154100255.html",
-      "summary": "Os mercados dão 96% de probabilidade a uma subida de 0,25 pontos nos juros da Fed na quarta-feira. A inflação de novembro sai na quinta, com expectativa de 3,6%.",
-      "relevance": "Decisões já esperadas costumam mexer pouco nos preços; para quem investe todos os meses não muda nada no plano."
+      "title": "Bolsa de Lisboa fecha a descer 0,39% com EDP Renewables a liderar as perdas",
+      "source": "PressNET",
+      "url": "https://pressnet.pt/2026/12/08/bolsa-de-lisboa-fecha-a-descer-039-com-edp-renewables-a-liderar-as-perdas/",
+      "summary": "O PSI fechou nos 9.650 pontos; a EDP Renováveis caiu 2,15% e a Mota-Engil subiu 1,77%.",
+      "relevance": "Portugal pesa muito pouco num ETF global, por isso o dia do PSI quase não afeta a tua carteira."
     },
     {
-      "title": "Bolsas da Europa têm tom misto com possível aperto nos juros pelo BCE",
-      "source": "Money Times / Estadão Conteúdo",
-      "url": "https://www.moneytimes.com.br/europa-7-12-26-lils/",
-      "summary": "O Stoxx 600 caiu 0,25%, com os fabricantes de chips a descer e as petrolíferas a subir. Joachim Nagel, do BCE, disse que uma subida de juros este mês não seria surpresa.",
-      "relevance": "Juros mais altos no euro tornam o monetário (XEON) e as obrigações (VAGF) um pouco mais rentáveis."
+      "title": "S&P 500 climbs 0.48% to 7,257.08 as Nasdaq gains 0.84%, Dow adds 318 points",
+      "source": "CEO Economy",
+      "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-08",
+      "summary": "Wall Street recuperou com a Microsoft a subir quase 4% e a IBM 6,8%. Mesmo assim, o S&P 500 está cerca de 7% abaixo do máximo de outubro.",
+      "relevance": "Os EUA são cerca de 60% do VWCE; um mercado 7% abaixo do máximo é uma descida normal, não uma razão para parar o plano."
     },
     {
-      "title": "Stoxx 600 falls 0.25% as tech and industrial shares drop",
-      "source": "El Fondo",
-      "url": "https://www.el-fondo.com/en/news/stoxx-600-falls-025-as-tech-and-industrial-shares-drop",
-      "summary": "A tecnologia europeia caiu 0,83% e a Vestas afundou 18,5% após um incidente num parque eólico nos Países Baixos. O FTSE 100 fechou em máximo histórico.",
-      "relevance": "Mostra porque não convém apostar numa só empresa: um único acidente pode tirar quase um quinto do valor numa sessão."
+      "title": "Fed set to raise rates December 9, next move unclear",
+      "source": "JournalArta",
+      "url": "https://journalarta.com/en/2026/12/07/fed-set-to-raise-rates-december-9-next-move-unclear/",
+      "summary": "A Fed deve subir os juros 0,25 pontos para 4%-4,25%, porque a inflação subjacente americana subiu para 3,3%. A dúvida é o que vem em 2027.",
+      "relevance": "Juros mais altos tendem a pressionar ações no curto prazo mas aumentam o rendimento futuro das obrigações (VAGF) e do monetário (XEON)."
     },
     {
-      "title": "Asia Market Quick Take – 8 December, 2026",
-      "source": "Saxo",
-      "url": "https://www.home.saxo/en-hk/content/articles/macro/asia-market-quick-take-08-december-2026-08122026",
-      "summary": "Resumo dos fechos de segunda: o euro subiu 0,41% face ao dólar e as yields da zona euro desceram. A bolsa coreana abriu terça a cair 2,1%.",
-      "relevance": "Um euro mais forte reduz ligeiramente o valor em euros dos ativos em dólares dentro do VWCE; é um efeito normal que tende a equilibrar-se com o tempo."
+      "title": "Próximo presidente do BCE “satisfeito e confiante” com subida “ponderada” dos juros",
+      "source": "ECO",
+      "url": "https://eco.sapo.pt/2026/12/07/proximo-presidente-do-bce-satisfeito-e-confiante-com-subida-ponderada-dos-juros/",
+      "summary": "Pablo Hernández de Cos, que sucede a Lagarde em fevereiro, apoia a subida gradual dos juros. O BCE já subiu de 2% para 2,5% e deve ir a 2,75% na próxima semana.",
+      "relevance": "Mais juros no euro significam mais rendimento no XEON e no crédito à habitação mais caro; para o plano de ETF, nada muda."
     },
     {
-      "title": "Bolsa de Lisboa recupera: PSI sobe 0,12% e atinge 9.635,59 pontos",
-      "source": "Notícias ao Minuto / Lusa",
-      "url": "https://www.noticiasaominuto.com/economia/3095513/bolsa-de-lisboa-recupera-psi-sobe-0-12-e-atinge-9635-59-pontos",
-      "summary": "O PSI abriu segunda-feira em alta de 0,12%, depois de ter caído 0,23% na sexta-feira.",
-      "relevance": "Portugal pesa muito pouco num ETF mundial; o que acontece no PSI quase não muda o teu VWCE."
+      "title": "Juros dos depósitos sobem para 2%, o valor mais alto em dois anos",
+      "source": "ECO",
+      "url": "https://eco.sapo.pt/2026/12/02/juros-dos-depositos-sobem-para-2-o-valor-mais-alto-em-dois-anos/",
+      "summary": "A taxa média dos novos depósitos a prazo em Portugal subiu para 2% em outubro, nona subida seguida. Na zona euro a média é 2,53%.",
+      "relevance": "Bom termo de comparação para a reserva de emergência: compara o depósito com o XEON antes de decidir onde guardar o dinheiro de curto prazo."
     },
     {
-      "title": "Gold Slips to $3,760 as Markets Brace for Fed Decision and US CPI Data",
-      "source": "FinScans",
-      "url": "https://finscans.com/news/2026/12/07/gold-slips-to-3760-as-markets-brace-for-fed-decision-and-us",
-      "summary": "O ouro recuou cerca de 0,8% na segunda, interrompendo três dias de subida, à espera da Fed e da inflação.",
-      "relevance": "O ouro não faz parte do plano base; não é preciso reagir aos seus altos e baixos."
+      "title": "Fórum para a Competitividade aponta abrandamento da economia portuguesa e perspetiva PIB abaixo dos 2% em 2027",
+      "source": "Jornal Económico",
+      "url": "https://jornaleconomico.sapo.pt/noticias/forum-para-a-competitividade-aponta-abrandamento-da-economia-portuguesa-e-perspetiva-pib-abaixo-dos-2-em-2027/",
+      "summary": "A economia portuguesa deve crescer 2,3% em 2026 e um pouco menos de 2% em 2027, com o fim do PRR. A inflação desceu para 3,4% em novembro.",
+      "relevance": "Investir num ETF global evita depender só da economia portuguesa: se Portugal abranda, outras regiões compensam."
     },
     {
-      "title": "Crypto market December 7, 2026: Bitcoin at $48,300 after AI all-clear, Fed week ahead",
-      "source": "CryptoTicker",
-      "url": "https://cryptoticker.io/en/crypto-market-december-7-2026/",
-      "summary": "A Bitcoin recuperou cerca de 10% para perto de 48 mil dólares, depois de ter tocado 41 mil no sábado. O índice de 'medo e ganância' estava em 6 (medo extremo).",
-      "relevance": "Oscilações de 10% num dia mostram porque as criptomoedas não pertencem ao núcleo de um plano para principiantes."
+      "title": "Vanguard flags AI earnings concentration as Nvidia’s slide drags on stock portfolios",
+      "source": "JournalArta",
+      "url": "https://journalarta.com/en/2026/12/09/vanguard-flags-ai-earnings-concentration-as-nvidias-slide-drags-on-stock-portfolios/",
+      "summary": "Segundo a Vanguard, as empresas de IA são 39% do índice MSCI USA mas geram 62% do crescimento dos lucros nos EUA.",
+      "relevance": "Mesmo um ETF global depende bastante de poucas tecnológicas americanas; as obrigações do plano ajudam a equilibrar esse risco."
     }
   ],
   "signals": [
     {
       "symbol": "VWCE.DE",
       "action": "MANTER",
-      "reason": "É o núcleo do plano e está diversificado por todo o mundo. Continua com a compra mensal automática."
+      "reason": "Núcleo do plano, diversificado pelo mundo todo. Continua a compra mensal automática, independentemente da Fed."
     },
     {
       "symbol": "VAGF.DE",
       "action": "MANTER",
-      "reason": "As obrigações pagam hoje juros mais altos e ajudam a amortecer quedas das ações. Mantém a percentagem do plano."
+      "reason": "Com juros mais altos, as obrigações rendem mais e amortecem quedas das ações. Mantém a percentagem do plano."
     },
     {
       "symbol": "XEON.DE",
       "action": "MANTER",
-      "reason": "Bom para a reserva de curto prazo; uma subida de juros do BCE melhora ligeiramente o rendimento."
+      "reason": "O rendimento acompanha a taxa do BCE, que deve voltar a subir. Ideal para a reserva de curto prazo."
     },
     {
       "symbol": "VUAA.L",
       "action": "MANTER",
-      "reason": "ETF do S&P 500 sólido, mas repete grande parte do que já tens no VWCE. Se não o tens, não precisas de o comprar."
+      "reason": "ETF do S&P 500 sólido, mas repete a parte americana do VWCE. Se não o tens, não precisas de o comprar."
     },
     {
       "symbol": "IWDA.AS",
       "action": "MANTER",
-      "reason": "Ações de países desenvolvidos, muito parecido com o VWCE. Usar os dois ao mesmo tempo só complica."
+      "reason": "Muito parecido com o VWCE (só países desenvolvidos). Ter os dois ao mesmo tempo só complica."
     },
     {
       "symbol": "SXR8.DE",
       "action": "MANTER",
-      "reason": "Mais um ETF do S&P 500; faz sentido só se quiseres reforçar os EUA de propósito, o que não é necessário."
+      "reason": "Outro ETF do S&P 500; só faz sentido se quiseres reforçar os EUA de propósito, o que não é necessário."
     },
     {
       "symbol": "CSPX.L",
       "action": "MANTER",
-      "reason": "Igual ao SXR8 noutra bolsa. Escolhe um ou nenhum; o VWCE já cobre os EUA."
+      "reason": "Igual ao SXR8 noutra bolsa. Escolhe um ou nenhum: o VWCE já cobre os EUA."
     },
     {
       "symbol": "AAPL",
       "action": "MANTER",
-      "reason": "Subiu cerca de 0,9% num dia mau para a tecnologia. Como ação isolada, deve ser uma parte pequena da carteira."
+      "reason": "Empresa sólida e já incluída no VWCE. Como ação isolada, deve ser só uma parte pequena da carteira."
     },
     {
       "symbol": "MSFT",
       "action": "MANTER",
-      "reason": "Subiu cerca de 1,8% na segunda. Empresa sólida, mas já está dentro do VWCE."
+      "reason": "Subiu quase 4% na terça a liderar a recuperação do software. Boa empresa, mas já está dentro do VWCE."
     },
     {
       "symbol": "NVDA",
       "action": "REVER",
-      "reason": "As contas trimestrais estão atrasadas por falhas nos controlos internos. Até haver números auditados, o risco é maior do que o habitual."
+      "reason": "Continua sob pressão por atrasos nas contas e questões legais ligadas a exportações para a China. Até haver clareza, o risco é maior do que o habitual."
     }
   ],
   "disclaimer": "Informação e análise educativa, não aconselhamento financeiro personalizado.",
-  "lessonTitle": "O que é uma 'yield' de obrigações?",
-  "lessonBody": "Uma obrigação é um empréstimo que fazes a um Estado ou empresa, que te paga juros. A 'yield' é o rendimento anual que recebes se comprares essa obrigação hoje ao preço de mercado. Hoje o Treasury americano a 10 anos rende cerca de 5%, o que é alto face aos últimos anos. Quando as yields sobem, os preços das obrigações antigas descem (porque as novas pagam mais), e o contrário também é verdade. Para ti, yields altas significam que a parte de obrigações do plano (VAGF) tem mais rendimento à frente.",
-  "beginnerNote": "Hoje não há nada a fazer: mantém o investimento mensal automático. As quedas vieram de problemas de duas empresas e da espera pela Fed, não de uma mudança no mundo inteiro, e vender em dias assim costuma fixar perdas que o tempo teria recuperado."
+  "lessonTitle": "Porque é que os juros dos bancos centrais mexem com as bolsas?",
+  "lessonBody": "Os bancos centrais (a Fed nos EUA, o BCE na zona euro) sobem os juros para travar a inflação, ou seja, a subida geral dos preços. Juros mais altos tornam o crédito mais caro para famílias e empresas, o que pode abrandar os lucros e, no curto prazo, fazer descer as ações. Ao mesmo tempo, depósitos, monetário e obrigações novas passam a pagar mais. Como o mercado já espera a subida de hoje, o que costuma mexer mais com as bolsas é o que a Fed diz sobre o futuro. Para quem investe todos os meses durante anos, estes ciclos de juros vão e vêm e o efeito dilui-se.",
+  "beginnerNote": "Hoje não há nada a fazer: mantém a compra mensal automática. A subida de juros da Fed já é esperada e reagir a um dia de notícias costuma sair mais caro do que esperar, porque ninguém sabe prever o movimento seguinte."
 }

@@ -1,185 +1,193 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "generatedBy": "Claude · análise diária",
-  "marketSummary": "Quinta-feira foi um dia de quedas fortes: o S&P 500 caiu 2,91% e o Nasdaq 3,03%, com quase 95% das ações do S&P 500 no vermelho. Dois motivos juntaram-se: a Reserva Federal (Fed, o banco central dos EUA) subiu os juros na quarta-feira e indicou mais subidas em 2027, e voltaram as dúvidas sobre o financiamento da inteligência artificial (a Nvidia caiu cerca de 5,5% e um grande centro de dados nos EUA foi suspenso). A Europa acompanhou (Stoxx 600 -1,25%, PSI -0,68%) e esta sexta-feira as bolsas asiáticas caíram entre 1% e 5%. O dólar subiu com força e o euro caiu para 1,0758 dólares, enquanto o ouro e a Bitcoin também desceram.",
-  "mood": "risk-off",
+  "marketSummary": "Depois da forte queda de quinta-feira, Wall Street estabilizou na sexta: o S&P 500 subiu 0,28% e o Nasdaq 1,09%, puxados pela Broadcom (+8,7%) depois de resultados muito fortes, enquanto o Dow caiu 0,31% por causa das petrolíferas. O petróleo afundou cerca de 6% (mínimo desde agosto) com a descida da tensão em torno do Irão, o que ajudou companhias aéreas mas penalizou empresas de energia como a Galp. Na Europa o dia foi negativo (Stoxx 600 -0,64%, PSI -0,96%), e a semana fechou com perdas: S&P 500 -3,2% e Stoxx 600 -2%. O pano de fundo continua a ser a subida de juros da Reserva Federal (Fed, o banco central dos EUA) e as dúvidas sobre o financiamento da inteligência artificial.",
+  "mood": "neutro",
   "indices": [
     {
       "name": "S&P 500",
-      "change": "-2,91%"
+      "change": "+0,28%"
     },
     {
       "name": "Nasdaq Composite",
-      "change": "-3,03%"
+      "change": "+1,09%"
+    },
+    {
+      "name": "Dow Jones",
+      "change": "-0,31%"
     },
     {
       "name": "Stoxx 600",
-      "change": "-1,25%"
+      "change": "-0,64%"
+    },
+    {
+      "name": "DAX",
+      "change": "-1,13%"
     },
     {
       "name": "PSI",
-      "change": "-0,68%"
+      "change": "-0,96%"
     },
     {
       "name": "Treasury 10 anos (yield)",
-      "change": "4,92% (ligeira descida)"
+      "change": "4,88% (-0,05 p.p.)"
     },
     {
-      "name": "EUR/USD",
-      "change": "-1,25%"
+      "name": "Petróleo WTI",
+      "change": "-5,98%"
     },
     {
       "name": "Ouro",
-      "change": "-2,54%"
+      "change": "+0,05%"
     },
     {
       "name": "Bitcoin",
-      "change": "-5,92%"
+      "change": "-1,47%"
     }
   ],
   "tips": [
     {
-      "title": "Manter a compra mensal do VWCE, mesmo (ou sobretudo) em dias assim",
+      "title": "Fazer a compra mensal do VWCE como de costume",
       "instrument": "VWCE · Vanguard FTSE All-World UCITS ETF (Acc)",
-      "body": "Quem investe todos os meses compra mais unidades quando os preços caem, o que baixa o preço médio ao longo dos anos. Uma queda de 3% num dia parece muito, mas faz parte da vida normal das ações. O VWCE tem milhares de empresas de dezenas de países, por isso nenhum problema isolado (como o da Nvidia) decide o resultado.",
+      "body": "Numa semana de queda (S&P 500 -3,2%), a compra mensal automática compra mais unidades pelo mesmo dinheiro. Isto chama-se 'custo médio': ao investir sempre o mesmo valor, compras mais quando está barato e menos quando está caro. Não é preciso adivinhar o fundo do mercado.",
       "horizon": "longo",
       "risk": "médio",
-      "suggestedAmount": "60-80% do investimento mensal (a parte de ações do plano base)",
-      "potential": "5-8%/ano cenário base a longo prazo, com anos negativos pelo meio"
+      "suggestedAmount": "a parte principal do plano (ex.: 60-80% do investimento mensal)",
+      "potential": "historicamente 6-8%/ano em média a longo prazo, com anos negativos pelo meio; sem garantias"
     },
     {
-      "title": "As obrigações servem de amortecedor",
-      "instrument": "VAGF · Vanguard Global Aggregate Bond UCITS ETF (EUR Hedged, Acc)",
-      "body": "Ontem, enquanto as ações caíam, as yields (o juro que as obrigações pagam) desceram um pouco nos EUA e na Alemanha, o que faz subir o preço das obrigações. É para isto que existem no plano: suavizam a carteira nos dias maus. A cobertura em EUR (hedged) evita que a subida ou descida do dólar mexa neste bloco.",
+      "title": "Manter a almofada de obrigações com VAGF",
+      "instrument": "VAGF · Vanguard Global Aggregate Bond UCITS ETF EUR Hedged (Acc)",
+      "body": "As obrigações servem para amortecer as quedas das ações. Com juros mais altos (yield do Treasury perto de 4,9%), as obrigações novas pagam mais, o que melhora o rendimento futuro deste ETF. A cobertura em EUR ('hedged') protege-te das oscilações do dólar.",
       "horizon": "médio",
       "risk": "baixo",
-      "suggestedAmount": "15-30% do investimento mensal",
+      "suggestedAmount": "10-30% do investimento mensal, consoante o teu conforto com o risco",
       "potential": "3-4%/ano cenário base"
     },
     {
-      "title": "Ter o fundo de emergência no monetário",
+      "title": "XEON para o dinheiro que vais precisar em breve",
       "instrument": "XEON · Xtrackers II EUR Overnight Rate Swap UCITS ETF (Acc)",
-      "body": "O XEON acompanha a taxa de juro diária do euro e quase não oscila. É um bom sítio para o dinheiro de que podes precisar a curto prazo, para nunca teres de vender ações num dia de queda como ontem. Não é para crescer muito, é para dar tranquilidade.",
+      "body": "O XEON acompanha a taxa de juro de curtíssimo prazo do euro, por isso oscila muito pouco. Se o Banco Central Europeu subir juros, como o mercado espera, o rendimento do XEON sobe também. É bom para o fundo de emergência ou objetivos a menos de 2 anos, não para substituir ações a longo prazo.",
       "horizon": "curto",
       "risk": "baixo",
-      "suggestedAmount": "5-10% do investimento mensal até ter 3-6 meses de despesas guardados",
-      "potential": "próximo da taxa de juro do BCE, sem garantias"
+      "suggestedAmount": "o que precisares para o fundo de emergência; 0-10% do investimento mensal",
+      "potential": "acompanha a taxa do BCE, cerca de 2-3%/ano"
     },
     {
-      "title": "Ideia complementar: Europa para equilibrar a tecnologia americana",
-      "instrument": "MEUD · Amundi Stoxx Europe 600 UCITS ETF (Acc)",
-      "body": "O VWCE tem cerca de dois terços em ações dos EUA, muito concentradas em tecnologia, que foi o setor mais castigado ontem. Uma pequena fatia num ETF europeu reduz essa dependência, embora a Europa também caia quando Wall Street cai (ontem caiu menos). É opcional: o VWCE sozinho já é uma carteira completa.",
+      "title": "Ideia complementar: um pouco de tecnologia/semicondutores, só se aceitares sustos",
+      "instrument": "SXR8 · iShares Core S&P 500 UCITS ETF (Acc)",
+      "body": "A recuperação da Broadcom mostra que a inteligência artificial continua a gerar lucros, mas a Nvidia caiu mais de 5% na quinta por dúvidas no financiamento de centros de dados. Em vez de apostar numa ação, um ETF do S&P 500 dá exposição às grandes tecnológicas de forma diversificada. Atenção: o VWCE já tem cerca de 60% em ações dos EUA, por isso isto aumenta a concentração.",
       "horizon": "longo",
-      "risk": "médio",
-      "suggestedAmount": "até 5-10% do investimento mensal",
-      "potential": "5-7%/ano cenário base, sem garantias"
+      "risk": "alto",
+      "suggestedAmount": "no máximo 5-10% do investimento mensal",
+      "potential": "7-10%/ano cenário base a longo prazo, com quedas de 20-30% possíveis"
     }
   ],
   "news": [
     {
-      "title": "Wall Street encerra sessão com Dow Jones e Nasdaq a ceder mais de 3%",
-      "source": "Jornal Económico",
-      "url": "https://jornaleconomico.sapo.pt/noticias/wall-street-encerra-sessao-com-dow-jones-e-nasdaq-a-ceder-mais-de-3/",
-      "summary": "As bolsas americanas caíram cerca de 3% depois de a Fed subir os juros e apontar para mais subidas em 2027; a inflação anual nos EUA está em 3,7% e o mercado vê cerca de 80% de probabilidade de nova subida em janeiro.",
-      "relevance": "Juros mais altos pesam nas ações a curto prazo. Para quem compra todos os meses, quedas destas significam comprar mais barato; não alteram o plano de longo prazo."
+      "title": "How major US stock indexes fared Friday 12/11/2026",
+      "source": "AP / Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212529439.html",
+      "summary": "O S&P 500 subiu 0,28% e o Nasdaq 1,09% na sexta, mas a semana fechou com perdas de 3,2% e 2,5%. A descida do petróleo e a estabilização das ações ligadas aos centros de dados ajudaram.",
+      "relevance": "Mostra que um dia muito mau (quinta) pode ser seguido de alívio; quem vende em pânico arrisca-se a falhar a recuperação."
     },
     {
-      "title": "PSI cai pressionado pelo BCP e acompanha perdas das bolsas europeias",
-      "source": "Jornal Económico",
-      "url": "https://jornaleconomico.sapo.pt/noticias/psi-cai-pressionado-pelo-bcp-e-acompanha-perdas-das-bolsas-europeias/",
-      "summary": "O PSI fechou nos 9.594,55 pontos (-0,68%), com o BCP a cair 1,82%; o Stoxx 600 recuou 1,25% e a yield da dívida alemã a 10 anos desceu para 3,14%.",
-      "relevance": "Mostra que a Europa foi menos atingida do que os EUA. A diversificação geográfica do VWCE ajuda a amortecer quedas concentradas num só mercado."
+      "title": "Stock Market Today, Dec. 11: Broadcom Jumps Nearly 9% as Nasdaq Bounces, but Dow Slips",
+      "source": "The Motley Fool",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-broadcom-jumps-nearly-9-as-nasdaq-bounces-but-dow-slips/",
+      "summary": "A Broadcom subiu 8,72% após resultados fortes e a United Airlines 10,81% com o petróleo mais barato; a Chevron caiu 5,53%.",
+      "relevance": "Num ETF global, ganhos de uns setores compensam perdas de outros, por isso não precisas de escolher vencedores."
     },
     {
-      "title": "Nvidia stock sinks 5% as chips, neoclouds take a hit over hawkish Fed, financing worries",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-as-market-digests-ai-financing-concerns-hawkish-fed-signals-211135027.html",
-      "summary": "As ações de chips e de empresas de nuvem para IA caíram: Nvidia mais de 5%, CoreWeave cerca de 6% e Nebius cerca de 9%; o índice de medo VIX subiu quase 26%.",
-      "relevance": "As grandes tecnológicas pesam muito nos ETF globais e do S&P 500. É um lembrete de que concentração num tema (IA) aumenta as oscilações."
+      "title": "Stocks Hit by AI Funding Fears on Fed-Hike Wagers: Markets Wrap",
+      "source": "Bloomberg / swissinfo",
+      "url": "https://www.swissinfo.ch/eng/stocks-fall-as-cpi-fuels-bets-on-january-fed-hike%3A-markets-wrap/92516573",
+      "summary": "Na quinta, o S&P 500 caiu 2,9% porque a inflação nos EUA não aliviou os receios de mais subidas de juros e as tecnológicas venderam-se por dúvidas no financiamento da IA.",
+      "relevance": "Juros mais altos tornam as ações menos atrativas a curto prazo; para quem investe todos os meses, significa comprar a preços mais baixos."
     },
     {
-      "title": "Nscale's Anthropic data center on hold as Nvidia's austerity bites",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
-      "summary": "A Nscale suspendeu temporariamente o seu campus de centros de dados de 8 gigawatts na Virgínia Ocidental enquanto procura financiamento, uma pausa que deverá entrar em 2027.",
-      "relevance": "Levanta dúvidas sobre quanto dinheiro vai continuar a entrar na IA. Para o investidor em ETF globais, é ruído setorial: o ETF tem milhares de empresas fora deste tema."
+      "title": "Europe's STOXX 600 ends at two-week low as energy and banks weigh; rate outlook in focus",
+      "source": "Reuters / AOL",
+      "url": "https://www.aol.com/articles/european-shares-head-weekly-loss-083043000.html",
+      "summary": "O Stoxx 600 caiu 0,64% para 643,67 pontos e perdeu 2% na semana, com energia (-4,3%) e bancos a pesar. Espera-se que o BCE suba juros na próxima semana.",
+      "relevance": "Uma subida de juros do BCE pode pressionar ações a curto prazo, mas melhora o rendimento do XEON e das obrigações novas."
     },
     {
-      "title": "Nvidia filing calms investor fears over restatement, but worries linger",
-      "source": "Reuters (via 93.3 The Drive)",
-      "url": "https://www.933thedrive.com/2026/12/10/nvidia-filing-calms-investor-fears-over-restatement-but-worries-linger/",
-      "summary": "O relatório trimestral atrasado da Nvidia não trouxe correções às contas, mas revelou fragilidades nos controlos internos e uma intimação judicial ligada a investigações federais.",
-      "relevance": "Mostra o risco de apostar numa única empresa: más notícias podem fazer cair uma ação 5% num dia. Num ETF esse impacto dilui-se."
+      "title": "Bolsa de Lisboa fecha em baixa com Galp a cair mais de 4%",
+      "source": "Executive Digest / Lusa",
+      "url": "https://executivedigest.sapo.pt/bolsa-de-lisboa-fecha-em-baixa-com-galp-a-cair-mais-de-4/",
+      "summary": "O PSI caiu 0,96% para 9.502,13 pontos, com a Galp a recuar 4,67% para 17,97 euros.",
+      "relevance": "O PSI tem um peso mínimo num ETF global como o VWCE; é um bom exemplo de porque diversificar para lá de Portugal."
     },
     {
-      "title": "Asian chip stocks tumble as fresh AI fears deepen technology selloff",
-      "source": "Investing.com (dados Reuters)",
-      "url": "https://www.investing.com/news/stock-market-news/asian-chip-stocks-tumble-as-fresh-ai-fears-deepen-technology-selloff-5081052",
-      "summary": "Esta sexta-feira, Taiwan caiu 4,7%, a Coreia do Sul 4,8%, o Nikkei 3,3% e Hong Kong 1,2%, com fortes quedas em fabricantes de chips como SK Hynix e TSMC.",
-      "relevance": "A queda alastrou à Ásia, que também faz parte do VWCE. Dias assim são normais em ações e é por isso que o horizonte deve ser longo."
+      "title": "PSI cai 1,5% com Galp a recuar mais de 4% após aprovação de contribuição sobre petrolíferas",
+      "source": "PressNET",
+      "url": "https://pressnet.pt/2026/12/11/psi-cai-15-com-galp-a-recuar-mais-de-4-apos-aprovacao-de-contribuicao-sobre-petroliferas/",
+      "summary": "A Assembleia da República aprovou uma contribuição de 33% sobre lucros extraordinários das petrolíferas em 2026, o que penalizou a Galp.",
+      "relevance": "Decisões políticas podem afetar muito uma ação isolada; num ETF global, o impacto dilui-se."
     },
     {
-      "title": "European shares slip as Fed signals more hikes; tech weighs",
-      "source": "Reuters (via Business Recorder)",
-      "url": "https://www.brecorder.com/news/40452981/european-shares-slip-as-fed-signals-more-hikes-tech-weighs",
-      "summary": "As bolsas europeias abriram em queda depois de a Fed subir os juros por unanimidade para 4,00%-4,25%; a ASML caiu após alertar para uma proposta de lei americana sobre vendas de equipamento de chips à China.",
-      "relevance": "Decisões do banco central americano mexem com bolsas do mundo inteiro. Não dá para as prever, por isso o investimento automático mensal é a melhor defesa."
+      "title": "Weekly Market Summary: Wall Street Ends a Turbulent Week as the Fed's Rate Hike, AI Funding Worries and an Oil Plunge Dominate",
+      "source": "Vista Partners",
+      "url": "https://vistapglobal.com/weekly-market-summary-wall-street-ends-a-turbulent-week-as-the-feds-rate-hike-ai-funding-worries-and-an-oil-plunge-dominate-friday-december-11-2026-aglt-amzn-ant-eprx-gme-googl-meta/",
+      "summary": "A Fed subiu os juros 0,25 p.p. na quarta e projeta mais duas subidas em 2027; o petróleo caiu com menos tensão em torno do Irão e mais tráfego no Estreito de Ormuz.",
+      "relevance": "O cenário de juros altos pode durar; um plano com ações, obrigações e monetário está preparado para isso."
     }
   ],
   "signals": [
     {
       "symbol": "VWCE.DE",
       "action": "MANTER",
-      "reason": "Núcleo do plano. A queda de ontem não muda nada no longo prazo e a compra mensal aproveita preços mais baixos."
+      "reason": "Núcleo do plano; a queda semanal não muda a tese de longo prazo. Continuar a compra mensal."
     },
     {
       "symbol": "VAGF.DE",
       "action": "MANTER",
-      "reason": "As yields desceram ligeiramente num dia de medo, o que ajuda as obrigações; cumpre o papel de amortecedor."
+      "reason": "Amortecedor da carteira; yields mais altos melhoram o rendimento futuro das obrigações."
     },
     {
       "symbol": "XEON.DE",
       "action": "MANTER",
-      "reason": "Liquidez estável e a render a taxa do euro; serve de reserva para não ter de vender ações em quedas."
+      "reason": "Ideal para o fundo de emergência; beneficia se o BCE subir juros."
     },
     {
       "symbol": "VUAA.L",
       "action": "MANTER",
-      "reason": "Só S&P 500, já incluído em grande parte no VWCE. Quem já o tem pode manter; não é preciso para um principiante."
+      "reason": "S&P 500 em dólares; sobrepõe-se ao VWCE, por isso só faz sentido como complemento pequeno."
     },
     {
       "symbol": "IWDA.AS",
       "action": "MANTER",
-      "reason": "Alternativa ao VWCE (sem mercados emergentes). Não faz sentido ter os dois; manter quem já tem."
+      "reason": "Alternativa ao VWCE (sem emergentes); não é preciso ter os dois."
     },
     {
       "symbol": "SXR8.DE",
       "action": "MANTER",
-      "reason": "Equivalente ao VUAA/CSPX em S&P 500; sobrepõe-se ao VWCE, não reforçar se já tens o plano base."
+      "reason": "S&P 500 cotado em euros na Xetra; complemento opcional e pequeno, dada a concentração nos EUA."
     },
     {
       "symbol": "CSPX.L",
       "action": "MANTER",
-      "reason": "Mesmo índice que VUAA e SXR8; escolher só um, se algum. Nada na queda de ontem justifica vender."
+      "reason": "Equivalente ao SXR8 cotado em Londres em dólares; para quem já o tem, nada mudou."
     },
     {
       "symbol": "AAPL",
       "action": "MANTER",
-      "reason": "Caiu cerca de 3% com o mercado, sem notícia própria. Já está dentro do VWCE; ações individuais não são necessárias para começar."
+      "reason": "Sem notícias específicas; ações individuais devem ser uma fatia pequena para um principiante."
     },
     {
       "symbol": "MSFT",
       "action": "MANTER",
-      "reason": "Recuou com o resto da tecnologia. Exposição já garantida via VWCE; não aumentar peso individual."
+      "reason": "Exposta às dúvidas sobre investimento em IA, mas sem alteração de fundamentos reportada; manter só como peça pequena."
     },
     {
       "symbol": "NVDA",
       "action": "REVER",
-      "reason": "Caiu cerca de 5,5% com fragilidades nos controlos internos, investigações federais e dúvidas sobre o financiamento dos clientes. Quem tem a ação isolada deve confirmar que o peso na carteira é pequeno."
+      "reason": "Caiu mais de 5% na quinta e alertou que limites de financiamento dos clientes podem abrandar a infraestrutura de IA; confirmar que o peso na carteira é pequeno."
     }
   ],
   "disclaimer": "Informação e análise educativa, não aconselhamento financeiro personalizado.",
-  "lessonTitle": "Porque é que um euro mais fraco amortece as quedas",
-  "lessonBody": "O VWCE está cotado em euros, mas cerca de dois terços das empresas lá dentro são americanas e valem em dólares. Ontem o euro caiu 1,25% face ao dólar, o que significa que cada dólar dessas ações passou a valer mais euros. Por isso, para um investidor em Portugal, a queda das ações americanas sentiu-se um pouco menos do que os 2,9% do S&P 500. O contrário também acontece: quando o euro sobe, os ganhos em dólares encolhem. É por isso que as obrigações do plano (VAGF) têm cobertura cambial (hedged), para essa parte calma da carteira não andar ao sabor do dólar.",
-  "beginnerNote": "Hoje não fazer nada é a decisão certa: manter o investimento mensal automático. Quedas de 3% acontecem algumas vezes por ano e quem vende nesses dias costuma perder a recuperação; quem continua a comprar fica com mais unidades a preço mais baixo."
+  "lessonTitle": "Porque o petróleo mexe com as bolsas",
+  "lessonBody": "Ontem o petróleo caiu cerca de 6% e isso teve efeitos opostos: as companhias aéreas subiram (gastam menos em combustível) e as petrolíferas como a Galp e a Chevron caíram (vendem mais barato). Petróleo mais barato também tende a baixar a inflação, o que pode reduzir a pressão para os bancos centrais subirem juros. É por isso que um mesmo acontecimento faz uns setores ganhar e outros perder. Um ETF global como o VWCE tem todos estes setores ao mesmo tempo, por isso os efeitos tendem a equilibrar-se.",
+  "beginnerNote": "Mantém o plano mensal e não reajas: a semana foi negativa, mas sexta já trouxe alívio, e tentar acertar nos dias certos costuma sair pior do que investir com regularidade."
 }

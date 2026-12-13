@@ -1,0 +1,192 @@
+{
+  "date": "2026-12-13",
+  "generatedBy": "Claude · análise diária",
+  "marketSummary": "É domingo e as bolsas estão fechadas, por isso os números são os do fecho de sexta-feira, 11 de dezembro. Nos EUA, o S&P 500 subiu 0,28% e o Nasdaq 1,09%, ajudados pela Broadcom, mas a semana acabou com perdas de mais de 3% depois de a Reserva Federal (Fed, o banco central dos EUA) ter subido os juros para 4,00%-4,25% e sinalizado mais subidas em 2027. Na Europa o dia foi negativo (Stoxx 600 -0,64%, PSI -0,96%), com a Galp a cair 4,7% após a aprovação da contribuição extraordinária sobre petrolíferas e o Brent a afundar 5,6% com a esperança de menos tensão no Médio Oriente. A semana que começa amanhã é decisiva: o BCE, o Banco de Inglaterra e o Banco do Japão deverão todos subir juros entre 17 e 18 de dezembro.",
+  "mood": "neutro",
+  "indices": [
+    {
+      "name": "S&P 500",
+      "change": "+0,28%"
+    },
+    {
+      "name": "Nasdaq Composite",
+      "change": "+1,09%"
+    },
+    {
+      "name": "Stoxx 600",
+      "change": "-0,64%"
+    },
+    {
+      "name": "PSI",
+      "change": "-0,96%"
+    },
+    {
+      "name": "Treasury 10 anos (yield)",
+      "change": "≈4,9% (a descer)"
+    },
+    {
+      "name": "Petróleo Brent",
+      "change": "-5,56%"
+    },
+    {
+      "name": "Ouro",
+      "change": "-0,01%"
+    },
+    {
+      "name": "Bitcoin",
+      "change": "-1,5%"
+    }
+  ],
+  "tips": [
+    {
+      "title": "Deixar a compra mensal do VWCE correr sem mexer",
+      "instrument": "VWCE · Vanguard FTSE All-World UCITS ETF (Acc)",
+      "body": "A semana passada foi má para as ações (S&P 500 com perdas de mais de 3%), mas para quem compra todos os meses isso significa comprar mais barato. O VWCE tem milhares de empresas de todo o mundo, por isso nenhuma notícia isolada (Galp, Broadcom, Fed) decide o teu resultado. O importante é o tempo que ficas investido, não o dia em que compras.",
+      "horizon": "longo",
+      "risk": "médio",
+      "suggestedAmount": "a parte principal do plano (ex.: 60-80% do investimento mensal)",
+      "potential": "historicamente cerca de 6-8%/ano em média no longo prazo, com anos negativos pelo meio; sem garantias"
+    },
+    {
+      "title": "VAGF: obrigações a render mais com juros mais altos",
+      "instrument": "VAGF · Vanguard Global Aggregate Bond UCITS ETF EUR Hedged (Acc)",
+      "body": "Obrigações são empréstimos a governos e empresas que pagam juros. Quando os bancos centrais sobem as taxas, o preço das obrigações antigas pode descer um pouco no curto prazo, mas as novas passam a pagar mais, o que melhora o rendimento futuro. A versão 'EUR Hedged' protege-te das oscilações do dólar, que esta semana andou a subir face ao euro.",
+      "horizon": "médio",
+      "risk": "baixo",
+      "suggestedAmount": "ex.: 20-30% do investimento mensal",
+      "potential": "cenário base de cerca de 3-4%/ano, em linha com os juros atuais; pode ter anos ligeiramente negativos"
+    },
+    {
+      "title": "XEON para o fundo de emergência, antes de tudo",
+      "instrument": "XEON · Xtrackers II EUR Overnight Rate Swap UCITS ETF (Acc)",
+      "body": "O XEON acompanha a taxa de juro diária do euro, por isso quase não oscila. Se o BCE subir juros na quinta-feira, como o mercado espera, o rendimento do XEON sobe automaticamente. É o sítio certo para o dinheiro de que podes precisar nos próximos 1-2 anos, para nunca teres de vender ações numa altura má.",
+      "horizon": "curto",
+      "risk": "baixo",
+      "suggestedAmount": "o necessário para 3-6 meses de despesas; depois, 0-10% do investimento mensal",
+      "potential": "perto da taxa do BCE (cerca de 2,5-3%/ano), que pode subir esta semana"
+    },
+    {
+      "title": "Bitcoin 'em saldo'? Cuidado com a tentação",
+      "instrument": "BTC · Bitcoin",
+      "body": "O Bitcoin caiu para cerca de 45.600 dólares e está perto de 10 semanas seguidas de quedas, o que pode parecer uma oportunidade. Mas é um ativo muito volátil (pode cair 5% numa hora, como aconteceu depois da decisão da Fed) e não gera lucros nem juros. Se mesmo assim quiseres exposição, que seja uma fatia mínima que aceites perder.",
+      "horizon": "longo",
+      "risk": "alto",
+      "suggestedAmount": "0%, ou no máximo 1-2% do investimento mensal",
+      "potential": "muito incerto: pode subir ou descer mais de 50% num ano"
+    }
+  ],
+  "news": [
+    {
+      "title": "What's on tap next week? US retail sales and three big central bank decisions",
+      "source": "investingLive",
+      "url": "https://investinglive.com/news/what-s-on-tap-next-week-us-retail-sales-and-three-big-central-bank-decisions/",
+      "summary": "Banco de Inglaterra e BCE decidem a 17 de dezembro e o Banco do Japão a 18; os três deverão subir os juros em 0,25 pontos. Nos EUA saem as vendas a retalho de novembro.",
+      "relevance": "Juros mais altos podem trazer alguns dias agitados nas bolsas, mas também aumentam o rendimento do XEON e das obrigações novas do VAGF."
+    },
+    {
+      "title": "Week ahead: Oracle, Micron, US retail sales and three rate decisions",
+      "source": "MLQ.ai",
+      "url": "https://mlq.ai/news/week-ahead-oracle-micron-us-retail-sales-and-three-rate-decisions/",
+      "summary": "A Oracle apresenta resultados na segunda (14) e a Micron na quinta (17), dois testes ao investimento em inteligência artificial depois de uma semana em que o S&P 500 e o Dow caíram mais de 3%.",
+      "relevance": "As grandes tecnológicas pesam bastante no VWCE; resultados fortes ou fracos podem mexer com o valor do teu ETF, mas não mudam o plano de longo prazo."
+    },
+    {
+      "title": "Take Five: 2026's last act",
+      "source": "Global Banking & Finance Review (Reuters)",
+      "url": "https://www.globalbankingandfinance.com/take-five-2026s-last-act/",
+      "summary": "Antevisão dos cinco temas da semana: decisões dos bancos centrais, resultados ligados à IA, controlo das exportações de chips da Nvidia e o iene perto de 161 por dólar.",
+      "relevance": "Mostra que a última semana 'útil' de 2026 tem muitos eventos ao mesmo tempo; é normal haver volatilidade, e o investimento automático evita decisões a quente."
+    },
+    {
+      "title": "PSI cai 0,96% em linha com Europa com Galp e banca a penalizar",
+      "source": "Jornal Económico",
+      "url": "https://jornaleconomico.sapo.pt/noticias/psi-cai-096-em-linha-com-europa-com-galp-e-banca-a-penalizar/",
+      "summary": "A bolsa de Lisboa fechou sexta em 9.502 pontos, com a Galp a cair 4,67% e o BCP 2,46%. O Brent afundou 5,56% e a yield das obrigações portuguesas a 10 anos ficou em 3,54%.",
+      "relevance": "Portugal é uma fatia muito pequena do VWCE; uma queda da Galp quase não se nota num ETF global, e é por isso que a diversificação protege."
+    },
+    {
+      "title": "Europe's STOXX 600 ends at two-week low as energy and banks weigh; rate outlook in focus",
+      "source": "MarketScreener (Reuters)",
+      "url": "https://ae.marketscreener.com/news/europe-s-stoxx-600-ends-at-two-week-low-as-energy-and-banks-weigh-rate-outlook-in-focus-ce7850d9d98dff24",
+      "summary": "As ações europeias caíram para mínimos de duas semanas, com energia e bancos a pesar, enquanto as companhias aéreas como a Ryanair subiram com o petróleo mais barato.",
+      "relevance": "O petróleo a descer prejudica petrolíferas mas ajuda outros setores; num ETF global estes efeitos tendem a compensar-se."
+    },
+    {
+      "title": "EUR/USD Forecast: ECB expected hike unlikely to save the Euro",
+      "source": "FXStreet",
+      "url": "https://www.fxstreet.com/analysis/eur-usd-weekly-forecast-bears-seized-control-as-us-fed-hinted-at-more-hikes-202612111501",
+      "summary": "O euro tocou num novo mínimo do ano (1,0754 dólares) e acabou a semana perto de 1,08, porque a Fed sinalizou mais subidas de juros.",
+      "relevance": "Um dólar mais forte faz subir em euros o valor das ações americanas dentro do VWCE; o VAGF tem cobertura cambial e não é afetado."
+    },
+    {
+      "title": "Will Bitcoin Recover? Fed Dot Plot and Quantum Fears Weigh on Price",
+      "source": "CoinMarketCap",
+      "url": "https://coinmarketcap.com/academy/article/bitcoin-drops-fed-dot-plot-quantum-fears",
+      "summary": "O Bitcoin caiu para 45.600 dólares a 11 de dezembro, depois de recuar 4,2% numa hora após a subida de juros da Fed.",
+      "relevance": "Mostra como ativos especulativos reagem com força a juros mais altos; não faz parte do plano base e não deve ser o centro da carteira."
+    },
+    {
+      "title": "Economia portuguesa cresce 2,4% no 3º trimestre de 2026",
+      "source": "idealista/news",
+      "url": "https://www.idealista.pt/news/financas/economia/2026/11/30/79281-economia-portuguesa-cresce-2-4-no-3o-trimestre-de-2026",
+      "summary": "Segundo o INE, o PIB português cresceu 2,4% em termos homólogos no 3.º trimestre, abrandando face aos 2,6% do trimestre anterior, com o consumo e o investimento a perder força.",
+      "relevance": "Útil para perceber a economia onde vives, mas o teu plano investe no mundo inteiro, por isso não depende só de Portugal."
+    }
+  ],
+  "signals": [
+    {
+      "symbol": "VWCE.DE",
+      "action": "MANTER",
+      "reason": "Núcleo do plano; a semana negativa e as decisões dos bancos centrais não mudam a tese de longo prazo. Continuar a compra mensal."
+    },
+    {
+      "symbol": "VAGF.DE",
+      "action": "MANTER",
+      "reason": "Amortecedor da carteira; juros mais altos melhoram o rendimento futuro e a cobertura em euros protege da subida do dólar."
+    },
+    {
+      "symbol": "XEON.DE",
+      "action": "MANTER",
+      "reason": "Ideal para o fundo de emergência; o rendimento deverá subir se o BCE aumentar os juros a 17 de dezembro."
+    },
+    {
+      "symbol": "VUAA.L",
+      "action": "MANTER",
+      "reason": "S&P 500 em dólares; sobrepõe-se ao VWCE, por isso só faz sentido como complemento pequeno."
+    },
+    {
+      "symbol": "IWDA.AS",
+      "action": "MANTER",
+      "reason": "Alternativa ao VWCE (sem mercados emergentes); não é preciso ter os dois."
+    },
+    {
+      "symbol": "SXR8.DE",
+      "action": "MANTER",
+      "reason": "S&P 500 cotado em euros; complemento opcional e pequeno, dada a forte concentração nos EUA."
+    },
+    {
+      "symbol": "CSPX.L",
+      "action": "MANTER",
+      "reason": "Equivalente ao SXR8 cotado em Londres em dólares; para quem já o tem, nada mudou."
+    },
+    {
+      "symbol": "AAPL",
+      "action": "MANTER",
+      "reason": "Sem notícias específicas este fim de semana; ações individuais devem ser uma fatia pequena para um principiante."
+    },
+    {
+      "symbol": "MSFT",
+      "action": "MANTER",
+      "reason": "Exposta às dúvidas sobre o investimento em IA, que os resultados da Oracle e da Micron esta semana vão testar; manter só como peça pequena."
+    },
+    {
+      "symbol": "NVDA",
+      "action": "REVER",
+      "reason": "Está no centro das dúvidas sobre o financiamento da IA e do controlo de exportações de chips nos EUA; confirmar que o peso na carteira é pequeno."
+    }
+  ],
+  "disclaimer": "Informação e análise educativa, não aconselhamento financeiro personalizado.",
+  "lessonTitle": "O que acontece quando os bancos centrais sobem juros",
+  "lessonBody": "Os bancos centrais (como a Fed nos EUA e o BCE na zona euro) definem a taxa de juro de referência, que serve de base para depósitos, empréstimos e obrigações. Quando a sobem, normalmente é para travar a inflação (a subida generalizada dos preços). Para as ações, juros mais altos costumam trazer quedas no curto prazo, porque pedir dinheiro emprestado fica mais caro e as aplicações sem risco ficam mais atrativas. Para quem poupa, há um lado bom: o XEON e as obrigações novas passam a render mais. É por isso que uma carteira com ações, obrigações e monetário aguenta melhor estas semanas do que uma só com ações.",
+  "beginnerNote": "Hoje não há nada a fazer: mantém o plano mensal tal como está. A semana que vem traz três decisões de juros que já são esperadas pelo mercado, e reagir a cada notícia costuma sair pior do que investir sempre com a mesma regularidade."
+}

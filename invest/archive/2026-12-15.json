@@ -1,0 +1,192 @@
+{
+  "date": "2026-12-15",
+  "generatedBy": "Claude · análise diária",
+  "marketSummary": "Segunda-feira foi um dia de vendas em Wall Street: o S&P 500 caiu 1,15% e fechou abaixo dos 7.000 pontos pela primeira vez em cerca de dois meses, e o Nasdaq perdeu 1,18%. As razões foram três: dúvidas sobre como serão pagos os enormes investimentos em centros de dados de inteligência artificial (a Nvidia caiu cerca de 3%), receio de que a Reserva Federal (o banco central dos EUA) suba ainda mais os juros, e quedas fortes na banca e na Boeing. Na Europa o dia foi mais calmo: o Stoxx 600 recuou 0,23% e o PSI 0,18%, com as ações do grupo EDP a liderar as perdas em Lisboa. O dólar continua forte (o euro desceu para cerca de 1,0745 dólares, mínimo do ano), o que pesou no ouro e na Bitcoin. Esta semana o foco está nos bancos centrais: espera-se que o BCE suba a taxa de juro na quinta-feira, 17 de dezembro.",
+  "mood": "risk-off",
+  "indices": [
+    {
+      "name": "S&P 500",
+      "change": "-1,15%"
+    },
+    {
+      "name": "Nasdaq Composite",
+      "change": "-1,18%"
+    },
+    {
+      "name": "Stoxx 600",
+      "change": "-0,23%"
+    },
+    {
+      "name": "PSI",
+      "change": "-0,18%"
+    },
+    {
+      "name": "Treasury 10 anos (yield)",
+      "change": "4,86% (-0,02 p.p.)"
+    },
+    {
+      "name": "EUR/USD",
+      "change": "1,0745 (-0,42%)"
+    },
+    {
+      "name": "Ouro",
+      "change": "-1,8% (≈3.660 $/onça)"
+    },
+    {
+      "name": "Bitcoin",
+      "change": "-3,4% (≈46.260 $)"
+    }
+  ],
+  "tips": [
+    {
+      "title": "Manter o investimento mensal no VWCE, mesmo em dias vermelhos",
+      "instrument": "VWCE · Vanguard FTSE All-World UCITS ETF (Acc)",
+      "body": "O VWCE junta milhares de empresas de todo o mundo num só produto, por isso uma queda da Nvidia ou dos bancos americanos pesa pouco no total. Quando as bolsas descem, o mesmo dinheiro mensal compra mais unidades do ETF — é a vantagem do investimento automático. Com o S&P 500 mais de 10% abaixo do recorde de outubro, continuar a comprar é exatamente o que o plano foi feito para fazer.",
+      "horizon": "longo",
+      "risk": "médio",
+      "suggestedAmount": "a maior parte do investimento mensal, conforme o plano base (ex.: 70-80%)",
+      "potential": "historicamente 6-8%/ano em média a longo prazo, com anos negativos pelo meio; sem garantias"
+    },
+    {
+      "title": "Obrigações globais: o amortecedor da carteira",
+      "instrument": "VAGF · Vanguard Global Aggregate Bond UCITS ETF EUR Hedged (Acc)",
+      "body": "Ontem, enquanto as ações caíam, os investidores compraram obrigações e as yields (juro que as obrigações pagam) desceram ligeiramente nos EUA e na Alemanha. É este o papel do VAGF: oscila muito menos do que as ações e ajuda a dormir descansado. A cobertura em euros (EUR hedged) significa que a força do dólar não mexe no seu valor.",
+      "horizon": "médio",
+      "risk": "baixo",
+      "suggestedAmount": "a parte de obrigações do plano base (ex.: 15-25% do investimento mensal)",
+      "potential": "cenário base 3-4%/ano, próximo das yields atuais; pode descer se os juros subirem muito"
+    },
+    {
+      "title": "Monetário para a reserva: o BCE deve subir juros",
+      "instrument": "XEON · Xtrackers II EUR Overnight Rate Swap UCITS ETF (Acc)",
+      "body": "O XEON acompanha a taxa de juro diária do euro, que segue de perto a taxa do BCE. Se o BCE subir a taxa na quinta-feira, como o mercado espera, o rendimento do XEON sobe também. É um bom sítio para o dinheiro de curto prazo ou para a reserva de emergência, não para crescer a longo prazo.",
+      "horizon": "curto",
+      "risk": "baixo",
+      "suggestedAmount": "o dinheiro de curto prazo e a reserva; 0-10% do investimento mensal",
+      "potential": "perto da taxa do BCE (cerca de 2,5-2,75%/ano), antes de custos"
+    },
+    {
+      "title": "Ideia complementar: um pouco mais de Europa",
+      "instrument": "MEUD · Amundi Core Stoxx Europe 600 UCITS ETF (Acc)",
+      "body": "A queda de ontem veio sobretudo das tecnológicas americanas, e a Europa aguentou melhor (Stoxx 600 -0,23% contra -1,15% do S&P 500). O VWCE tem cerca de 60% em empresas dos EUA; uma pequena fatia de um ETF europeu reduz essa dependência. Risco: a Europa também pode cair, e sobrepõe-se em parte ao que já tem no VWCE.",
+      "horizon": "longo",
+      "risk": "médio",
+      "suggestedAmount": "no máximo 5-10% do investimento mensal, só depois do plano base estar em dia",
+      "potential": "cenário base 5-8%/ano a longo prazo, com variações fortes de ano para ano; sem garantias"
+    }
+  ],
+  "news": [
+    {
+      "title": "Wall Street fecha em queda: Dow perde 494 pontos e Nasdaq 1,18%",
+      "source": "HDFC Sky",
+      "url": "https://hdfcsky.com/news/us-markets-close-lower-as-dow-drops-494-points-and-nasdaq-falls-1-18percent-dec-15-2026",
+      "summary": "O S&P 500 caiu 1,15% e o Nasdaq 1,18%, com receios sobre o financiamento dos centros de dados de IA, a inflação persistente e quedas na banca. O VIX (o 'índice do medo') subiu para 24,6.",
+      "relevance": "As grandes tecnológicas americanas pesam muito no VWCE, por isso o seu valor desceu; para quem compra todos os meses, preços mais baixos significam mais unidades pelo mesmo dinheiro."
+    },
+    {
+      "title": "S&P 500 cai abaixo dos 7.000 pontos com a Nvidia a deslizar",
+      "source": "Pomegra",
+      "url": "https://pomegra.io/news/stock-market-today-sp-500-falls-below-7000-as-nvidia-slides",
+      "summary": "O índice fechou abaixo dos 7.000 pontos pela primeira vez em cerca de dois meses e está mais de 10% abaixo do recorde de outubro. A Nvidia caiu para mínimos de 19 meses.",
+      "relevance": "Uma descida de mais de 10% chama-se correção e acontece com frequência; quem investe a longo prazo com um plano mensal não precisa de fazer nada diferente."
+    },
+    {
+      "title": "Ações americanas: banca e Boeing pressionam",
+      "source": "Rates.my",
+      "url": "https://rates.my/insights/us-stocks-today-15-december-2026",
+      "summary": "A Boeing caiu 5,4% depois de um relatório sobre problemas num motor do 777X e os bancos recuaram com receio de juros altos. Esta semana saem os preços no produtor (PPI) e as vendas a retalho nos EUA.",
+      "relevance": "Notícias de empresas individuais mexem muito com uma ação, mas pouco com um ETF global com milhares de empresas — é a vantagem da diversificação."
+    },
+    {
+      "title": "Bolsa de Lisboa fecha no 'vermelho' com grupo EDP a liderar quedas",
+      "source": "Executive Digest / Lusa",
+      "url": "https://executivedigest.sapo.pt/bolsa-de-lisboa-fecha-no-vermelho-com-grupo-edp-a-liderar-quedas/",
+      "summary": "O PSI caiu 0,18% para 9.485,08 pontos, com nove das 16 cotadas em queda. Na Europa, o DAX subiu 0,17% e o CAC 40 desceu 0,17%.",
+      "relevance": "Portugal é uma parte muito pequena de um ETF global; o dia em Lisboa quase não se nota no VWCE."
+    },
+    {
+      "title": "Bolsas europeias fecham fracas após sessão cautelosa; Puma afunda",
+      "source": "Yahoo Finance / DPA",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/european-stocks-close-weak-cautious-183329867.html",
+      "summary": "O Stoxx 600 terminou a cair 0,23%. A Puma afundou mais de 14% depois de cortar as previsões de lucro para 2026.",
+      "relevance": "A Europa resistiu melhor do que os EUA, um lembrete de que diversificar por regiões suaviza as quedas."
+    },
+    {
+      "title": "Euribor sobe a três meses para máximo de dois anos",
+      "source": "ECO",
+      "url": "https://eco.sapo.pt/2026/12/14/euribor-sobe-a-tres-meses-para-maximo-de-dois-anos/",
+      "summary": "A Euribor a 3 meses subiu para 2,903%, máximo desde dezembro de 2024, à espera de uma subida de 0,25 pontos pelo BCE esta semana.",
+      "relevance": "Juros mais altos encarecem o crédito à habitação, mas aumentam o rendimento de produtos monetários como o XEON."
+    },
+    {
+      "title": "Ativo do dia: fosso entre juros de curto e longo prazo dos EUA em mínimos de dois anos",
+      "source": "ECO",
+      "url": "https://eco.sapo.pt/2026/12/14/ativo-do-dia-fosso-dos-juros-dos-eua-de-curto-e-longo-prazo-em-minimos-de-dois-anos/",
+      "summary": "A diferença entre as yields a 2 e a 10 anos dos EUA caiu para cerca de 11 pontos base, o mínimo em dois anos, depois de a Fed subir juros para 4%-4,25%.",
+      "relevance": "Os mercados de obrigações estão a refletir receios sobre o crescimento; ter uma parte em obrigações (VAGF) ajuda a equilibrar a carteira nestes momentos."
+    },
+    {
+      "title": "Preço da Bitcoin a 14 de dezembro de 2026",
+      "source": "Fortune",
+      "url": "https://fortune.com/article/price-of-bitcoin-12-14-2026/",
+      "summary": "A Bitcoin estava perto de 46.900 dólares na manhã de segunda-feira, a cair cerca de 1,6% em 24 horas, e continuou a descer durante o dia.",
+      "relevance": "As criptomoedas oscilam muito mais do que os ETF globais; não fazem parte do plano base e não são necessárias para investir bem."
+    }
+  ],
+  "signals": [
+    {
+      "symbol": "VWCE.DE",
+      "action": "MANTER",
+      "reason": "É o núcleo do plano; a queda de ontem é ruído normal e as compras mensais aproveitam preços mais baixos."
+    },
+    {
+      "symbol": "VAGF.DE",
+      "action": "MANTER",
+      "reason": "As obrigações fizeram o seu papel de amortecedor; manter a percentagem definida no plano."
+    },
+    {
+      "symbol": "XEON.DE",
+      "action": "MANTER",
+      "reason": "Com o BCE a caminho de subir juros, o rendimento tende a aumentar; ideal para a reserva e dinheiro de curto prazo."
+    },
+    {
+      "symbol": "VUAA.L",
+      "action": "MANTER",
+      "reason": "S&P 500 em correção (>10% abaixo do recorde); quem já tem pode manter, mas sobrepõe-se ao VWCE e não é necessário."
+    },
+    {
+      "symbol": "IWDA.AS",
+      "action": "MANTER",
+      "reason": "Alternativa ao VWCE só para países desenvolvidos; não faz sentido ter os dois."
+    },
+    {
+      "symbol": "SXR8.DE",
+      "action": "MANTER",
+      "reason": "Mesmo índice que o VUAA/CSPX; quem já tem mantém, sem pressa de reforçar numa só região."
+    },
+    {
+      "symbol": "CSPX.L",
+      "action": "MANTER",
+      "reason": "ETF do S&P 500 de acumulação; mantém-se, mas a exposição aos EUA já está incluída no VWCE."
+    },
+    {
+      "symbol": "AAPL",
+      "action": "MANTER",
+      "reason": "Caiu 1,7% com o setor tecnológico, sem notícia específica; ação individual, já incluída nos ETF globais."
+    },
+    {
+      "symbol": "MSFT",
+      "action": "MANTER",
+      "reason": "Recuou cerca de 2,5% com as dúvidas sobre o investimento em IA; empresa sólida, mas uma ação só concentra risco."
+    },
+    {
+      "symbol": "NVDA",
+      "action": "REVER",
+      "reason": "Caiu cerca de 3% para mínimos de 19 meses, cerca de 45% abaixo do recorde; muito volátil, não indicada para principiantes fora de um ETF."
+    }
+  ],
+  "disclaimer": "Informação e análise educativa, não aconselhamento financeiro personalizado.",
+  "lessonTitle": "O que é uma correção?",
+  "lessonBody": "Chama-se correção quando um índice cai mais de 10% desde o seu máximo — é o que aconteceu ao S&P 500, que está mais de 10% abaixo do recorde de outubro. As correções são normais: em média acontecem mais ou menos uma vez por ano ou de dois em dois anos, e a maioria recupera em meses, não em décadas. O perigo para um principiante não é a correção em si, é vender com medo e ficar de fora da recuperação. Para quem investe todos os meses, uma correção é como uma época de saldos: o mesmo valor compra mais unidades do ETF.",
+  "beginnerNote": "Hoje não há nada a fazer: mantenha o investimento mensal automático tal como está. Uma queda de 1% num dia, ou mesmo uma correção, faz parte do caminho de quem investe a 10-20 anos, e é precisamente nestes momentos que o plano automático trabalha a seu favor."
+}

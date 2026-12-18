@@ -1,0 +1,178 @@
+{
+  "date": "2026-12-18",
+  "generatedBy": "Claude · análise diária",
+  "marketSummary": "Quinta-feira foi um dia forte de subidas. Em Wall Street o S&P 500 subiu 3,19% e o Nasdaq 4,14%, o segundo melhor dia do ano para o S&P, puxado pelos fabricantes de chips (Nvidia +11,75%, AMD +11,6%) depois de declarações do secretário do Comércio dos EUA no Senado sobre as regras de exportação de chips para a China; mesmo assim, o S&P continua cerca de 8% abaixo do máximo de outubro. Na Europa o Stoxx 600 subiu 1,2% e travou uma série de cinco dias a cair, e o PSI ganhou 0,60%, com a Galp a liderar. O BCE subiu a taxa de depósito em 0,25 pontos, para 2,75% (a terceira subida em seis meses), para travar a inflação alimentada pela energia, e o Banco de Inglaterra manteve os juros. O petróleo voltou a subir com novos ataques a petroleiros no Médio Oriente, o ouro ganhou mais de 2% e a Bitcoin recuperou para perto de 45.600 dólares, enquanto a yield do Treasury a 10 anos subiu para perto de 4,97%.",
+  "mood": "risk-on",
+  "indices": [
+    {
+      "name": "S&P 500",
+      "change": "+3,19% (7.196,60)"
+    },
+    {
+      "name": "Nasdaq Composite",
+      "change": "+4,14% (24.420,18)"
+    },
+    {
+      "name": "Stoxx 600",
+      "change": "+1,2% (636,55)"
+    },
+    {
+      "name": "PSI",
+      "change": "+0,60% (9.396,61)"
+    },
+    {
+      "name": "Treasury 10 anos (yield)",
+      "change": "≈4,97% (+0,08 p.p., valor ainda não final)"
+    },
+    {
+      "name": "Petróleo Brent",
+      "change": "+1,54% (87,51 $/barril)"
+    },
+    {
+      "name": "Ouro",
+      "change": "+2,2% (≈3.720 $/onça)"
+    },
+    {
+      "name": "Bitcoin",
+      "change": "≈+3,6% em 24h (≈45.600 $)"
+    }
+  ],
+  "tips": [
+    {
+      "title": "Um dia de +3% não muda o plano — e um de -3% também não",
+      "instrument": "VWCE · Vanguard FTSE All-World UCITS ETF (Acc)",
+      "body": "Ontem o S&P 500 subiu mais de 3% num só dia, depois de vários dias a cair. Quem tentasse sair na queda e voltar a entrar 'no momento certo' teria provavelmente falhado este salto, que é muitas vezes onde se faz boa parte do retorno de um ano. O investimento mensal automático no VWCE garante que estás sempre lá, nos dias bons e nos maus. Continua a ser o núcleo do plano.",
+      "horizon": "longo",
+      "risk": "médio",
+      "suggestedAmount": "o núcleo do plano: cerca de 70-80% do investimento mensal",
+      "potential": "6-8%/ano cenário base a longo prazo, com anos negativos pelo caminho"
+    },
+    {
+      "title": "Juros do BCE a subir: a parte 'monetária' rende mais",
+      "instrument": "XEON · Xtrackers II EUR Overnight Rate Swap UCITS ETF (Acc)",
+      "body": "O XEON acompanha a taxa de juro de muito curto prazo da zona euro, que está ligada às decisões do BCE. Com a taxa de depósito agora em 2,75%, o XEON passa a render aproximadamente isso por ano, com oscilações mínimas. Serve como 'almofada' para dinheiro que podes precisar nos próximos 1-2 anos ou para reduzir sustos, mas a longo prazo rende menos do que as ações.",
+      "horizon": "curto",
+      "risk": "baixo",
+      "suggestedAmount": "0-10% do investimento mensal (ou o fundo de emergência, à parte)",
+      "potential": "≈2,5-2,75%/ano enquanto as taxas do BCE ficarem neste nível"
+    },
+    {
+      "title": "Obrigações: preços sobem e descem, mas o rendimento futuro melhora",
+      "instrument": "VAGF · Vanguard Global Aggregate Bond UCITS ETF EUR Hedged (Acc)",
+      "body": "Quando os juros sobem, as obrigações já existentes perdem algum valor, porque as novas pagam mais; é por isso que o VAGF pode ter estado mais fraco. A parte boa é que o dinheiro novo que investes todos os meses compra obrigações com juros mais altos. A cobertura em euros ('EUR Hedged') retira quase todo o efeito do dólar, para que este ETF faça o seu papel de amortecedor.",
+      "horizon": "médio",
+      "risk": "baixo",
+      "suggestedAmount": "cerca de 10-20% do investimento mensal",
+      "potential": "3-4%/ano cenário base, com oscilações moderadas"
+    },
+    {
+      "title": "Semicondutores: muito potencial, muita montanha-russa",
+      "instrument": "SMH · VanEck Semiconductor UCITS ETF (Acc)",
+      "body": "Os chips (Nvidia, AMD, Broadcom) estão no centro do investimento em inteligência artificial, e ontem o índice do setor subiu mais de 8% num dia. Mas este mesmo setor pode cair 30-50% em poucos meses, e já está bem representado dentro do VWCE. Se quiseres uma exposição extra, que seja pequena, mensal e com a ideia de ficar muitos anos, nunca 'perseguir' um dia de forte subida.",
+      "horizon": "longo",
+      "risk": "alto",
+      "suggestedAmount": "no máximo 5% do investimento mensal, só depois de o plano base estar montado",
+      "potential": "muito variável: pode bater o mercado ou ficar muito abaixo dele durante anos"
+    }
+  ],
+  "news": [
+    {
+      "title": "BCE aumenta juros pela terceira vez em seis meses. Taxa de depósito sobe para 2,75%",
+      "source": "ECO",
+      "url": "https://eco.sapo.pt/2026/12/17/bce-aumenta-juros-pela-terceira-vez-em-seis-meses-taxa-de-deposito-sobe-para-275/",
+      "summary": "O BCE subiu as três taxas de referência em 0,25 pontos (depósito em 2,75%) para responder à subida dos preços da energia ligada à guerra no Médio Oriente; os analistas não têm certeza de nova subida em março.",
+      "relevance": "Encarece o crédito à habitação, mas torna os depósitos e o XEON mais rentáveis. Para quem investe em ETF globais todos os meses, não muda nada no plano de longo prazo."
+    },
+    {
+      "title": "Stocks close sharply higher: S&P 500 jumps 3.2%, Nasdaq 4.1% as chip stocks surge",
+      "source": "The Company Chronicle",
+      "url": "https://thecompanychronicle.com/story/stocks-close-sp500-up-3-2-percent-nasdaq-4-1-percent-chips-december-17-2026",
+      "summary": "Wall Street teve o segundo melhor dia do ano, com o índice de semicondutores a subir 8,65% e a Nvidia 11,75%, após declarações sobre exportações de chips para a China.",
+      "relevance": "Mostra como os melhores dias aparecem logo a seguir a quedas: quem fica investido apanha-os, quem tenta adivinhar o momento arrisca-se a perdê-los."
+    },
+    {
+      "title": "European shares rally as tech stocks gain and investors digest ECB hike",
+      "source": "The Irish Times (Reuters)",
+      "url": "https://www.irishtimes.com/business/2026/12/17/european-shares-rally-as-tech-stocks-gain-and-investors-digest-ecb-hike/",
+      "summary": "O Stoxx 600 fechou a subir 1,2%, para 636,55 pontos, depois de ter perdido quase 4% em cinco sessões, com a tecnologia europeia (ASML, STMicro) a subir forte.",
+      "relevance": "A Europa é uma parte mais pequena do VWCE, mas a recuperação ajudou o valor da carteira em euros."
+    },
+    {
+      "title": "Bolsa de Lisboa fecha a ganhar 0,60% em linha com restante Europa",
+      "source": "Executive Digest (Lusa)",
+      "url": "https://executivedigest.sapo.pt/bolsa-de-lisboa-fecha-a-ganhar-060-em-linha-com-restante-europa/",
+      "summary": "O PSI subiu 0,60%, para 9.396,61 pontos, com a Galp a ganhar 3,37% à boleia da subida do petróleo.",
+      "relevance": "A bolsa portuguesa pesa muito pouco num ETF global; é bom acompanhá-la, mas não deve guiar decisões de um plano mundial."
+    },
+    {
+      "title": "European shares rise as ECB raises rates and BoE springs hold",
+      "source": "Investing.com",
+      "url": "https://ca.investing.com/news/stock-market-news/european-shares-jump-to-snap-5day-slide-as-countdown-begins-to-ecb-boe-hikes-5018231",
+      "summary": "O Banco de Inglaterra manteve a taxa em 4% numa votação de 5 contra 4, e o BCE prevê inflação de 3,1% em 2026 e 2027, a descer para 2% em 2029.",
+      "relevance": "Os bancos centrais ainda lutam contra a inflação; isso pode trazer mais oscilações nas bolsas e obrigações, que o investimento mensal ajuda a suavizar."
+    },
+    {
+      "title": "Bitcoin rebounds to highest level since Tuesday despite ETF outflows",
+      "source": "Invezz",
+      "url": "https://invezz.com/news/2026/12/17/bitcoin-price-today-rebounds-highest-since-tuesday-despite-etf-outflows/",
+      "summary": "A Bitcoin subiu cerca de 3,6% em 24 horas para perto de 45.600 dólares, apesar de saídas de 281,6 milhões de dólares dos ETF de Bitcoin nos EUA e de um índice de 'medo' extremo.",
+      "relevance": "As criptomoedas são muito mais voláteis do que um ETF global; não fazem parte do plano base e, para um principiante, não são necessárias."
+    }
+  ],
+  "signals": [
+    {
+      "symbol": "VWCE.DE",
+      "action": "MANTER",
+      "reason": "Núcleo do plano. O dia forte de ontem não pede nenhuma mudança: continua com o investimento mensal automático."
+    },
+    {
+      "symbol": "VAGF.DE",
+      "action": "MANTER",
+      "reason": "Com juros mais altos, as obrigações novas pagam mais. Mantém a percentagem definida no plano como amortecedor."
+    },
+    {
+      "symbol": "XEON.DE",
+      "action": "MANTER",
+      "reason": "A subida do BCE para 2,75% aumenta o rendimento deste ETF monetário. Bom para dinheiro de curto prazo, não para substituir as ações."
+    },
+    {
+      "symbol": "VUAA.L",
+      "action": "REVER",
+      "reason": "ETF do S&P 500, que já representa cerca de dois terços do VWCE. Só faz sentido se quiseres reforçar de propósito os EUA; caso contrário, duplica exposição."
+    },
+    {
+      "symbol": "IWDA.AS",
+      "action": "REVER",
+      "reason": "Ações dos países desenvolvidos, muito parecido com o VWCE. Ter os dois complica a carteira sem grande benefício para um principiante."
+    },
+    {
+      "symbol": "SXR8.DE",
+      "action": "REVER",
+      "reason": "Outro ETF do S&P 500 (iShares, cotado em euros). Escolhe no máximo um ETF de S&P 500, se algum, para evitar repetições."
+    },
+    {
+      "symbol": "CSPX.L",
+      "action": "REVER",
+      "reason": "Igual ao SXR8 mas cotado em dólares em Londres. Para quem investe em euros, o SXR8 ou o próprio VWCE são mais simples."
+    },
+    {
+      "symbol": "AAPL",
+      "action": "MANTER",
+      "reason": "Sem notícia de preço relevante ontem. Já está dentro do VWCE; uma ação individual só como parte muito pequena da carteira."
+    },
+    {
+      "symbol": "MSFT",
+      "action": "MANTER",
+      "reason": "Sem movimento destacado nas fontes de ontem. Empresa sólida e já incluída no VWCE; não há motivo para mexer."
+    },
+    {
+      "symbol": "NVDA",
+      "action": "MANTER",
+      "reason": "Subiu 11,75% num dia, o que mostra o seu risco nos dois sentidos. Quem tem não precisa de vender; quem não tem não deve comprar por entusiasmo de um dia."
+    }
+  ],
+  "disclaimer": "Informação e análise educativa, não aconselhamento financeiro personalizado.",
+  "lessonTitle": "Porque é que o BCE sobe os juros",
+  "lessonBody": "O Banco Central Europeu (BCE) controla o preço do dinheiro na zona euro através das taxas de juro. Quando a inflação (a subida generalizada dos preços) está alta, como agora por causa da energia, o BCE sobe os juros para tornar o crédito mais caro e arrefecer o consumo. Isto tem três efeitos para ti: a prestação da casa pode subir (via Euribor), os depósitos e ETF monetários como o XEON passam a render mais, e as obrigações existentes perdem um pouco de valor no curto prazo. Para as ações, juros mais altos costumam ser um travão, mas ontem pesou mais o entusiasmo com os chips — o que mostra como é difícil prever o mercado a partir de uma só notícia.",
+  "beginnerNote": "Hoje não há nada a fazer além de manter o plano mensal: o salto de ontem e a subida de juros do BCE são exatamente o tipo de notícia que, ao fim de 10-20 anos, quase não se vê no resultado. Se tens crédito à habitação com Euribor, aí sim vale a pena rever o orçamento."
+}

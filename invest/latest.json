@@ -1,16 +1,20 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "generatedBy": "Claude · análise diária",
-  "marketSummary": "Sexta-feira foi o terceiro dia seguido de subidas em Wall Street: o S&P 500 ganhou 1,46% e o Nasdaq 1,92%, fechando a semana com +3,3% e +5,5%, a melhor sequência de três dias desde abril de 2025. O dia ficou marcado pela queda de 6,2% da Micron, cujas previsões de vendas ficaram aquém das mais otimistas, e pelo vencimento trimestral de opções e futuros (o chamado 'quadruple witching'), que fez disparar o volume de negociação. Na Europa o Stoxx 600 subiu 1,13% e o PSI 0,43%, com a Mota-Engil a liderar e a Sonae a cair. Os bancos centrais continuam a subir juros contra a inflação: depois do BCE na quinta-feira (taxa de depósito em 2,75%), o Banco do Japão subiu a sua taxa para 1,5%, o nível mais alto desde 1995. O dólar valorizou face ao euro, o ouro caiu cerca de 1,5% e a Bitcoin recuou para perto de 44.500 dólares.",
+  "marketSummary": "Hoje é domingo e as bolsas estão fechadas, por isso os números são do fecho de sexta-feira. A semana acabou bem: o S&P 500 subiu 3,3% e o Nasdaq 5,5%, depois de na segunda-feira o S&P 500 ter chegado a estar numa 'correção' (mais de 10% abaixo do máximo de outubro); mesmo assim ainda está cerca de 6,6% abaixo desse máximo. Ao mesmo tempo os juros continuaram a subir: a yield das obrigações do Tesouro americano a 10 anos fechou a semana em 4,98% (+0,10 p.p.), porque a Fed, o BCE e o Banco do Japão subiram todos as suas taxas este mês. O euro caiu para cerca de 1,067 dólares, o ouro recuou cerca de 2% na semana e a Bitcoin saltou cerca de 7% no sábado, para perto de 47.250 dólares. A semana que vem é curta por causa do Natal: na quarta-feira saem dados importantes da inflação americana (PCE) e na quinta e sexta várias bolsas fecham mais cedo ou não abrem.",
   "mood": "risk-on",
   "indices": [
     {
       "name": "S&P 500",
-      "change": "+1,46% (7.301,33)"
+      "change": "+1,46% (7.301,33) · semana +3,3%"
+    },
+    {
+      "name": "Nasdaq",
+      "change": "+1,92% (24.888,18) · semana +5,5%"
     },
     {
       "name": "Stoxx 600",
-      "change": "+1,13% (643,73)"
+      "change": "+1,13% (643,73) · semana ≈0%"
     },
     {
       "name": "PSI",
@@ -18,168 +22,164 @@
     },
     {
       "name": "Treasury 10 anos (yield)",
-      "change": "4,98% (-0,01 p.p.)"
+      "change": "4,98% (semana +0,10 p.p.)"
     },
     {
       "name": "EUR/USD",
-      "change": "-0,60% (1,0664)"
-    },
-    {
-      "name": "Petróleo Brent",
-      "change": "+0,4% (90,02 $/barril)"
+      "change": "-0,6% (1,0665)"
     },
     {
       "name": "Ouro",
-      "change": "≈-1,6% (≈3.650 $/onça)"
+      "change": "-1,6% (≈3.675 $/onça) · semana ≈-2%"
     },
     {
       "name": "Bitcoin",
-      "change": "-0,7% (≈44.450 $)"
+      "change": "+7% no sábado (≈47.250 $)"
     }
   ],
   "tips": [
     {
-      "title": "Semana boa na bolsa: o plano mensal continua igual",
+      "title": "Semana boa, plano igual",
       "instrument": "VWCE · Vanguard FTSE All-World UCITS ETF (Acc)",
-      "body": "As ações mundiais recuperaram bem esta semana, depois de semanas difíceis. Isso não é motivo para investir mais de uma vez, nem para parar. O VWCE tem cerca de 3.700 empresas de todo o mundo, por isso a queda de uma empresa como a Micron mal se nota. O teu investimento mensal automático compra sempre, em dias bons e maus, e é isso que reduz o risco de 'comprar no pior momento'.",
+      "body": "Numa semana as ações americanas passaram de 'correção' para uma das melhores subidas do ano. Isto mostra porque é difícil acertar no momento certo para comprar: quem esperasse 'pela queda' teria perdido a recuperação. O VWCE compra cerca de 3.700 empresas do mundo inteiro e a compra mensal automática faz o trabalho por ti.",
       "horizon": "longo",
       "risk": "médio",
-      "suggestedAmount": "70-80% do investimento mensal (núcleo do plano)",
-      "potential": "6-8%/ano cenário base a longo prazo, com anos negativos pelo meio; sem garantia"
+      "suggestedAmount": "a maior fatia do plano (ex.: 70% do investimento mensal)",
+      "potential": "6-8%/ano cenário base a longo prazo, com anos negativos pelo meio"
     },
     {
-      "title": "Juros do BCE a 2,75% a partir de 23 de dezembro: o monetário rende mais",
-      "instrument": "XEON · Xtrackers II EUR Overnight Rate Swap UCITS ETF (Acc)",
-      "body": "O XEON acompanha a taxa a que os bancos emprestam dinheiro entre si por um dia na zona euro, que segue de perto a taxa do BCE. Com a subida para 2,75%, a rentabilidade deste ETF sobe também, quase sem oscilações. É o sítio certo para o fundo de emergência ou para dinheiro que vais precisar nos próximos 1-2 anos, não para crescer a longo prazo.",
+      "title": "Monetário: os juros do BCE sobem a 23 de dezembro",
+      "instrument": "XEON · Xtrackers II EUR Overnight Rate Swap UCITS ETF",
+      "body": "A nova taxa de depósito do BCE, 2,75%, entra em vigor na quarta-feira. O XEON acompanha a taxa de juro diária entre bancos na zona euro, por isso o seu rendimento vai acompanhar esta subida quase de imediato. Serve como 'almofada' para dinheiro que possas precisar em breve, não para crescer muito.",
       "horizon": "curto",
       "risk": "baixo",
-      "suggestedAmount": "10% do investimento mensal (ou o dinheiro de curto prazo)",
-      "potential": "≈2,5-2,75%/ano enquanto os juros do BCE se mantiverem neste nível"
+      "suggestedAmount": "10-15% do investimento mensal (ou o fundo de emergência)",
+      "potential": "perto da taxa do BCE (≈2,5-2,75%/ano antes de custos), varia com os juros"
     },
     {
-      "title": "Obrigações: juros mais altos hoje, melhor rendimento amanhã",
+      "title": "Obrigações: juros altos são rendimento futuro",
       "instrument": "VAGF · Vanguard Global Aggregate Bond UCITS ETF EUR Hedged (Acc)",
-      "body": "As yields (o juro que as obrigações pagam) estão altas: perto de 5% nos EUA e 3,17% na Alemanha. Quando os juros sobem, o preço das obrigações cai um pouco, mas as novas obrigações compradas pelo fundo passam a render mais. Como o VAGF tem cobertura cambial para euros, a subida ou descida do dólar quase não o afeta. Serve para amortecer as quedas das ações.",
+      "body": "Quando as yields sobem, o preço das obrigações que já existem desce um pouco, e foi isso que aconteceu esta semana. A parte boa: as obrigações que o fundo compra agora pagam juros mais altos, o que melhora o rendimento dos próximos anos. A 'cobertura em EUR' (hedged) protege-te das variações do dólar nesta parte da carteira.",
       "horizon": "médio",
       "risk": "baixo",
-      "suggestedAmount": "10-20% do investimento mensal",
-      "potential": "3-4%/ano cenário base, com oscilações se os juros continuarem a subir"
+      "suggestedAmount": "15-20% do investimento mensal",
+      "potential": "3-4%/ano cenário base, com oscilações quando os juros mudam"
     },
     {
-      "title": "Ideia complementar: um pouco mais de Europa",
-      "instrument": "MEUD · Amundi Core Stoxx Europe 600 UCITS ETF (Acc)",
-      "body": "O VWCE tem muito peso nos EUA (cerca de 60%) e a Europa pesa pouco. Um ETF do Stoxx 600 dá-te as 600 maiores empresas europeias, em euros, sem risco cambial direto. Mas atenção: já tens estas empresas dentro do VWCE, por isso isto apenas aumenta o peso da Europa, e a Europa também tem anos maus (ex.: tensão social em França, energia cara).",
+      "title": "Não precisas de um ETF do S&P 500 se já tens VWCE",
+      "instrument": "CSPX · iShares Core S&P 500 UCITS ETF (Acc)",
+      "body": "Com o Nasdaq a subir 5,5% numa semana, é tentador juntar um ETF só de ações americanas. Mas o VWCE já tem cerca de 60% em empresas dos EUA, por isso acrescentar o S&P 500 aumenta a concentração num só país e nas grandes tecnológicas. Se mesmo assim quiseres, mantém-no pequeno e consciente desse risco extra.",
       "horizon": "longo",
       "risk": "médio",
-      "suggestedAmount": "no máximo 5-10% do investimento mensal, e só se quiseres mais peso na Europa",
-      "potential": "5-8%/ano cenário base a longo prazo; sem garantia"
+      "suggestedAmount": "0-10% do investimento mensal (opcional)",
+      "potential": "6-9%/ano cenário base histórico, mais dependente da tecnologia americana"
     }
   ],
   "news": [
     {
-      "title": "Stocks close higher a third day: Nasdaq up 1.9%, S&P 500 gains 3.3% on the week",
+      "title": "Weekend brief: stocks gain 3.3% in a week, but the 10-year yield rises to 4.98% and mortgages stay above 7%",
       "source": "The Company Chronicle",
-      "url": "https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026",
-      "summary": "Wall Street fechou a semana com três dias seguidos de ganhos: S&P 500 +1,46% na sexta e +3,3% na semana. A volatilidade (VIX) caiu de 25 para cerca de 17.",
-      "relevance": "Depois de semanas de quedas, as ações recuperaram depressa. Quem continuou a investir todos os meses aproveitou preços mais baixos; quem saiu perdeu a recuperação."
+      "url": "https://thecompanychronicle.com/story/weekend-brief-december-19-2026",
+      "summary": "As ações americanas fecharam a semana a subir 3,3%, mas os juros a 10 anos subiram para 4,98% e os juros do crédito à habitação nos EUA continuam acima de 7%.",
+      "relevance": "Ações a subir e juros altos ao mesmo tempo: o VWCE beneficiou, e o VAGF passa a comprar obrigações com juros melhores. Não é razão para mudar o plano."
     },
     {
-      "title": "S&P 500 Extends Rally to a Third Day With Its Best Three-Day Gain Since April 2025 as Micron Drops 6.2%",
-      "source": "The Private Banker",
-      "url": "https://leprivatebanker.com/2026/12/18/sp-500-extends-rally-to-a-third-day-with-its-best-three-day-gain-since-april-2025-as-micron-drops-6-2/",
-      "summary": "A Micron caiu 6,2% apesar de vendas recorde, porque a previsão para o próximo trimestre desiludiu quem esperava ainda mais. Todos os 11 setores do S&P 500 subiram.",
-      "relevance": "Mostra o risco de apostar numa só empresa: resultados ótimos e mesmo assim -6%. Num ETF global, isto dilui-se entre milhares de empresas."
+      "title": "Weekly Markets Summary: Nasdaq 100 Gains 5.75% and 19 of 33 Indices End the Week Higher",
+      "source": "The Edge",
+      "url": "https://edgeconsultancykw.com/weekly-markets-summary-19-december-2026/",
+      "summary": "Resumo da semana: o Nasdaq 100 subiu 5,75%, os juros subiram em todos os prazos e o Stoxx 600 terminou praticamente igual à semana anterior.",
+      "relevance": "Mostra que mesmo numa semana boa os mercados não sobem todos juntos; é por isso que um ETF global distribui o risco por muitas regiões."
     },
     {
-      "title": "Europa aproveita ímpeto da IA e termina no verde. Novo Nordisk cai mais de 2%",
+      "title": "Week Ahead - Dec 21st",
+      "source": "Trading Economics",
+      "url": "https://tradingeconomics.com/articles/12182026183700.htm",
+      "summary": "Na quarta-feira saem nos EUA a inflação PCE de novembro, a terceira estimativa do PIB do 3.º trimestre e as encomendas de bens duradouros; na quinta e sexta os mercados fecham mais cedo ou não abrem por causa do Natal.",
+      "relevance": "Os dados da inflação podem mexer nos juros e nas bolsas a meio da semana, mas para quem compra todos os meses o impacto a longo prazo é pequeno."
+    },
+    {
+      "title": "Bitcoin's Weekend Price Rally Above $47K Masks Mounting Christmas Selling Pressure",
+      "source": "Bitcoin.com News",
+      "url": "https://news.bitcoin.com/market-updates/bitcoins-weekend-price-rally-above-47k-masks-mounting-christmas-selling-pressure/",
+      "summary": "A Bitcoin subiu cerca de 7% no sábado para mais de 47.000 dólares, mas o índice de 'medo e ganância' continua em medo extremo (12) e analistas desconfiam da força da procura.",
+      "relevance": "Subidas e descidas de 7% num dia são normais nas criptomoedas; não fazem parte do plano base e, se existirem, devem ser uma fatia muito pequena."
+    },
+    {
+      "title": "Bolsas à espera que o Pai Natal deixe um “rally” no sapatinho",
       "source": "Jornal de Negócios",
-      "url": "https://www.jornaldenegocios.pt/mercados/mercados-num-minuto/detalhe/bolsas-do-japao-avancam-com-subida-dos-juros-recuperacao-das-tecnologicas-perde-gas",
-      "summary": "O Stoxx 600 subiu 1,13% para 643,73 pontos, puxado pela tecnologia. A yield da dívida portuguesa a 10 anos desceu para 3,58% e a alemã para 3,174%.",
-      "relevance": "As ações europeias são cerca de 15% do VWCE. Juros da dívida pública ainda altos significam melhor rendimento futuro para ETF de obrigações como o VAGF."
+      "url": "https://www.jornaldenegocios.pt/mercados/investidor-privado/detalhe/bolsas-a-espera-que-o-pai-natal-deixe-um-rally-no-sapatinho",
+      "summary": "Depois de um novembro muito negativo, os investidores esperam a habitual subida de fim de ano: o S&P 500 subiu em 22 dos últimos 30 dezembros, mas os analistas dividem-se.",
+      "relevance": "O 'rali de Natal' é uma tendência histórica, não uma garantia; o teu plano não deve depender dele."
     },
     {
-      "title": "Bolsa de Lisboa encerra em alta com Mota-Engil a liderar ganhos",
-      "source": "Jornal Económico",
-      "url": "https://jornaleconomico.sapo.pt/noticias/bolsa-de-lisboa-encerra-em-alta-com-mota-engil-a-liderar-ganhos/",
-      "summary": "O PSI subiu 0,43% para 9.437,37 pontos, com a Mota-Engil a ganhar 2,68% e a Sonae a cair 2,12%. Lisboa foi das praças europeias que menos subiram.",
-      "relevance": "Portugal pesa muito pouco num ETF global. Não precisas de ações portuguesas para ter um plano diversificado; o dia do PSI quase não afeta o teu VWCE."
+      "title": "Dona da MEO assina acordo para venda da francesa SFR",
+      "source": "ECO",
+      "url": "https://eco.sapo.pt/2026/12/19/dona-da-meo-assina-acordo-para-venda-da-francesa-sfr-por-2035-mil-milhoes/",
+      "summary": "A Altice, dona da MEO, assinou um acordo para vender a operadora francesa SFR.",
+      "relevance": "Grandes negócios de empresas mexem com ações individuais; num ETF global cada empresa pesa muito pouco, por isso estas notícias afetam-te pouco."
     },
     {
-      "title": "BCE sobe juros para 2,75%: o que muda no crédito à habitação e nas poupanças",
-      "source": "Contas Poupança",
-      "url": "https://contaspoupanca.pt/bancos/2026-12-17-bce-sobe-juros-para-275-o-que-muda-no-credito-a-habitacao-e-nas-poupancas-ac170693",
-      "summary": "A subida entra em vigor a 23 de dezembro e a próxima reunião do BCE é a 4 de fevereiro. Prestações da casa com taxa variável vão subir na próxima revisão; os depósitos e o dinheiro parado em corretoras podem passar a render mais.",
-      "relevance": "Se tens crédito à habitação com taxa variável, garante que a prestação maior cabe no orçamento antes de aumentar o investimento mensal. O XEON beneficia diretamente da subida."
-    },
-    {
-      "title": "Euribor sobe a seis meses para novo máximo de mais de dois anos",
-      "source": "Jornal Económico",
-      "url": "https://jornaleconomico.sapo.pt/noticias/euribor-sobe-a-seis-meses-para-novo-maximo-de-mais-de-dois-anos/",
-      "summary": "A Euribor a 6 meses, a mais usada nos créditos à habitação em Portugal, subiu para 3,159%, o valor mais alto desde setembro de 2024.",
-      "relevance": "Ter um fundo de emergência (por exemplo em XEON ou depósito) é a base antes de investir em ações; com juros a subir, esse dinheiro também rende mais."
-    },
-    {
-      "title": "Bitcoin Falls 0.7% to US$44,447 as Stocks Rally",
-      "source": "The Rio Times",
-      "url": "https://www.riotimesonline.com/crypto-markets-bitcoin-majors-friday-december-18-2026/",
-      "summary": "A Bitcoin caiu 0,7% para cerca de 44.450 dólares, mesmo num dia de subidas nas bolsas, e a yield do Treasury a 10 anos fechou em 4,98%.",
-      "relevance": "As criptomoedas não estão a acompanhar as ações e continuam muito voláteis. Não fazem parte de um plano base de ETF; se existirem, devem ser uma parte muito pequena."
+      "title": "Privatização da SATA Handling prorrogada até 29 de janeiro",
+      "source": "ECO",
+      "url": "https://eco.sapo.pt/2026/12/19/privatizacao-da-sata-handling-prorrogada-ate-29-de-janeiro/",
+      "summary": "O prazo da privatização da SATA Handling foi alargado até 29 de janeiro.",
+      "relevance": "Notícia da economia portuguesa sem efeito direto num plano de ETF globais."
     }
   ],
   "signals": [
     {
       "symbol": "VWCE.DE",
       "action": "MANTER",
-      "reason": "Núcleo do plano. A recuperação da semana não muda nada: continua o investimento mensal automático."
+      "reason": "Núcleo do plano; a recuperação desta semana mostra o valor de continuar a comprar todos os meses sem tentar adivinhar o mercado."
     },
     {
       "symbol": "VAGF.DE",
       "action": "MANTER",
-      "reason": "Yields altas (Treasury ≈4,98%, Bund ≈3,17%) dão melhor rendimento futuro; a cobertura em euros protege da subida do dólar."
+      "reason": "Juros a subir pressionam o preço a curto prazo, mas aumentam o rendimento futuro; a cobertura em EUR protege da descida do euro face ao dólar."
     },
     {
       "symbol": "XEON.DE",
       "action": "MANTER",
-      "reason": "Com o BCE a 2,75% a partir de 23 de dezembro, o rendimento do monetário sobe. Ideal para dinheiro de curto prazo."
+      "reason": "A taxa do BCE sobe para 2,75% a 23 de dezembro e o rendimento do XEON acompanha; bom para dinheiro de curto prazo."
     },
     {
       "symbol": "VUAA.L",
-      "action": "MANTER",
-      "reason": "ETF do S&P 500 sólido, mas duplica grande parte do VWCE. Se já tens VWCE, não precisas dele."
+      "action": "REVER",
+      "reason": "ETF do S&P 500 que repete grande parte do VWCE; se o tens, confirma que não estás a concentrar demasiado nos EUA."
     },
     {
       "symbol": "IWDA.AS",
       "action": "MANTER",
-      "reason": "Alternativa válida ao VWCE (só países desenvolvidos). Escolhe um dos dois para não complicar."
+      "reason": "Alternativa ao VWCE (só países desenvolvidos); não há vantagem em ter os dois, escolhe um como núcleo."
     },
     {
       "symbol": "SXR8.DE",
-      "action": "MANTER",
-      "reason": "S&P 500 em euros, bom e barato, mas sobrepõe-se ao VWCE; não acrescentes só porque a semana foi boa."
+      "action": "REVER",
+      "reason": "Mesmo índice que o CSPX e o VUAA; ter vários ETF do S&P 500 não diversifica, só complica a carteira."
     },
     {
       "symbol": "CSPX.L",
       "action": "MANTER",
-      "reason": "Igual ao SXR8 noutra bolsa (cotado em dólares). Mesma lógica: sobreposição com o VWCE."
+      "reason": "Se já o tens como complemento pequeno, mantém; não aumentes só porque o Nasdaq subiu 5,5% numa semana."
     },
     {
       "symbol": "AAPL",
       "action": "MANTER",
-      "reason": "Já está dentro do VWCE. Comprar à parte só aumenta a concentração numa empresa."
+      "reason": "Ação individual já incluída no VWCE; se a tens à parte, mantém um peso pequeno."
     },
     {
       "symbol": "MSFT",
       "action": "MANTER",
-      "reason": "Empresa sólida e já presente no teu ETF global; sem notícia que justifique mexer."
+      "reason": "Já representada nos ETF globais; comprar à parte aumenta a concentração em tecnologia."
     },
     {
       "symbol": "NVDA",
       "action": "REVER",
-      "reason": "Subiu cerca de 11,75% na quinta e 2,5% na sexta, mas os chips oscilam muito (vê a Micron, -6,2%). Se tens à parte, confirma que não pesa mais de 5% da carteira."
+      "reason": "Muito sensível às notícias de IA (a queda de 6,2% da Micron na sexta mostra a volatilidade do setor); confirma que o peso na carteira é pequeno."
     }
   ],
   "disclaimer": "Informação e análise educativa, não aconselhamento financeiro personalizado.",
-  "lessonTitle": "Porque o dólar mexe no valor do teu ETF",
-  "lessonBody": "O VWCE cotado em euros tem cerca de 60% em empresas americanas, que valem em dólares. Quando o dólar sobe face ao euro (como ontem, com o EUR/USD a cair 0,6% para 1,0664), essas ações passam a valer mais euros, e o teu ETF ganha um pouco mesmo sem as ações se mexerem; quando o dólar desce, acontece o contrário. A isto chama-se risco cambial: a variação do câmbio entre duas moedas. A longo prazo este efeito tende a equilibrar-se, por isso nos ETF de ações não é preciso fazer nada. Nas obrigações, que oscilam menos, o câmbio pesaria muito, e é por isso que o VAGF tem cobertura cambial para euros ('EUR Hedged').",
-  "beginnerNote": "Mantém o plano mensal tal como está: uma semana boa (S&P +3,3%) é tão pouco informativa como uma semana má, e tentar adivinhar o próximo movimento costuma correr pior do que investir sempre o mesmo valor. Se tens crédito à habitação com taxa variável, confirma primeiro que a prestação mais alta cabe no orçamento."
+  "lessonTitle": "O que é uma correção?",
+  "lessonBody": "Diz-se que um mercado entra em 'correção' quando cai 10% ou mais desde o último máximo; a partir de 20% chama-se 'mercado em baixa' (bear market). Na segunda-feira passada o S&P 500 chegou a estar perto de 12% abaixo do máximo de outubro, e no fim da semana já tinha recuperado uma boa parte. Historicamente, as correções acontecem em média quase todos os anos e fazem parte normal do investimento em ações. Para quem investe todos os meses, uma correção significa comprar mais unidades do ETF pelo mesmo dinheiro.",
+  "beginnerNote": "Hoje não há nada a fazer: mantém o investimento mensal automático como está. Numa semana o mercado passou de 'correção' para forte subida, e quem tentasse reagir a isso teria muito provavelmente comprado ou vendido no momento errado."
 }

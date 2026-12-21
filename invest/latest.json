@@ -1,185 +1,121 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "generatedBy": "Claude · análise diária",
-  "marketSummary": "Hoje é domingo e as bolsas estão fechadas, por isso os números são do fecho de sexta-feira. A semana acabou bem: o S&P 500 subiu 3,3% e o Nasdaq 5,5%, depois de na segunda-feira o S&P 500 ter chegado a estar numa 'correção' (mais de 10% abaixo do máximo de outubro); mesmo assim ainda está cerca de 6,6% abaixo desse máximo. Ao mesmo tempo os juros continuaram a subir: a yield das obrigações do Tesouro americano a 10 anos fechou a semana em 4,98% (+0,10 p.p.), porque a Fed, o BCE e o Banco do Japão subiram todos as suas taxas este mês. O euro caiu para cerca de 1,067 dólares, o ouro recuou cerca de 2% na semana e a Bitcoin saltou cerca de 7% no sábado, para perto de 47.250 dólares. A semana que vem é curta por causa do Natal: na quarta-feira saem dados importantes da inflação americana (PCE) e na quinta e sexta várias bolsas fecham mais cedo ou não abrem.",
+  "marketSummary": "A semana de Natal começa com bom ambiente: as bolsas asiáticas subiram esta madrugada, à boleia da recuperação americana de sexta-feira, quando o S&P 500 ganhou 1,46% (e 3,3% na semana). As variações abaixo são do fecho de sexta-feira, exceto a da Bitcoin, que é desta manhã. O petróleo Brent está acima de 90 dólares, depois de subir mais de 6% na semana passada por causa de ataques a navios no Médio Oriente; petróleo caro pode fazer subir os preços em geral. Os juros americanos a 10 anos continuam perto de 5% e o euro caiu pela nona semana seguida face ao dólar. O momento mais importante da semana é quarta-feira, com novos dados da inflação nos EUA; na sexta, dia de Natal, as bolsas americanas e a maioria das europeias estão fechadas.",
   "mood": "risk-on",
   "indices": [
-    {
-      "name": "S&P 500",
-      "change": "+1,46% (7.301,33) · semana +3,3%"
-    },
-    {
-      "name": "Nasdaq",
-      "change": "+1,92% (24.888,18) · semana +5,5%"
-    },
-    {
-      "name": "Stoxx 600",
-      "change": "+1,13% (643,73) · semana ≈0%"
-    },
-    {
-      "name": "PSI",
-      "change": "+0,43% (9.437,37)"
-    },
-    {
-      "name": "Treasury 10 anos (yield)",
-      "change": "4,98% (semana +0,10 p.p.)"
-    },
-    {
-      "name": "EUR/USD",
-      "change": "-0,6% (1,0665)"
-    },
-    {
-      "name": "Ouro",
-      "change": "-1,6% (≈3.675 $/onça) · semana ≈-2%"
-    },
-    {
-      "name": "Bitcoin",
-      "change": "+7% no sábado (≈47.250 $)"
-    }
+    {"name": "S&P 500", "change": "+1,46% (7.301,33) · semana +3,3%"},
+    {"name": "Nasdaq", "change": "+1,92% (24.888,18) · semana +5,5%"},
+    {"name": "Stoxx 600", "change": "+1,13% (643,73) · semana ≈0%"},
+    {"name": "Treasury 10 anos (yield)", "change": "≈4,98% (Bund alemão: ≈3,17%)"},
+    {"name": "EUR/USD", "change": "-0,53% (1,0665) · semana -1,1%"},
+    {"name": "Petróleo Brent", "change": "+0,40% (90,02 $) · semana +6,2%"},
+    {"name": "Ouro", "change": "-1,52% (3.677,90 $/onça)"},
+    {"name": "Bitcoin", "change": "-1,8% esta manhã (≈45.500 $)"}
   ],
   "tips": [
     {
-      "title": "Semana boa, plano igual",
+      "title": "Semana de Natal: deixa o plano trabalhar",
       "instrument": "VWCE · Vanguard FTSE All-World UCITS ETF (Acc)",
-      "body": "Numa semana as ações americanas passaram de 'correção' para uma das melhores subidas do ano. Isto mostra porque é difícil acertar no momento certo para comprar: quem esperasse 'pela queda' teria perdido a recuperação. O VWCE compra cerca de 3.700 empresas do mundo inteiro e a compra mensal automática faz o trabalho por ti.",
+      "body": "Com menos gente a negociar nesta época, os preços podem mexer mais do que o habitual sem grande razão. O VWCE junta milhares de empresas do mundo inteiro num só produto, por isso não dependes de acertar no país ou na empresa certa. O risco é real: as ações podem cair 30% ou mais em anos maus, e por isso este dinheiro deve ser para daqui a muitos anos.",
       "horizon": "longo",
       "risk": "médio",
       "suggestedAmount": "a maior fatia do plano (ex.: 70% do investimento mensal)",
-      "potential": "6-8%/ano cenário base a longo prazo, com anos negativos pelo meio"
+      "potential": "6-8%/ano como cenário ilustrativo a longo prazo, sem garantia e com anos negativos pelo meio"
     },
     {
-      "title": "Monetário: os juros do BCE sobem a 23 de dezembro",
+      "title": "Primeiro a almofada: a taxa do BCE sobe na quarta-feira",
       "instrument": "XEON · Xtrackers II EUR Overnight Rate Swap UCITS ETF",
-      "body": "A nova taxa de depósito do BCE, 2,75%, entra em vigor na quarta-feira. O XEON acompanha a taxa de juro diária entre bancos na zona euro, por isso o seu rendimento vai acompanhar esta subida quase de imediato. Serve como 'almofada' para dinheiro que possas precisar em breve, não para crescer muito.",
+      "body": "A taxa que o BCE paga aos bancos passa de 2,5% para 2,75% a 23 de dezembro. O XEON acompanha os juros diários entre bancos da zona euro, por isso o seu rendimento deve subir também. Serve para dinheiro de que podes precisar em breve; o risco é baixo, mas não é um depósito com garantia do Estado e pode render menos do que a inflação.",
       "horizon": "curto",
       "risk": "baixo",
-      "suggestedAmount": "10-15% do investimento mensal (ou o fundo de emergência)",
-      "potential": "perto da taxa do BCE (≈2,5-2,75%/ano antes de custos), varia com os juros"
+      "suggestedAmount": "10-15% do investimento mensal, ou parte do fundo de emergência",
+      "potential": "perto da taxa do BCE (≈2,5-2,75%/ano antes de custos e impostos); varia com os juros"
     },
     {
-      "title": "Obrigações: juros altos são rendimento futuro",
+      "title": "Obrigações: a parte mais calma, mas não parada",
       "instrument": "VAGF · Vanguard Global Aggregate Bond UCITS ETF EUR Hedged (Acc)",
-      "body": "Quando as yields sobem, o preço das obrigações que já existem desce um pouco, e foi isso que aconteceu esta semana. A parte boa: as obrigações que o fundo compra agora pagam juros mais altos, o que melhora o rendimento dos próximos anos. A 'cobertura em EUR' (hedged) protege-te das variações do dólar nesta parte da carteira.",
+      "body": "Uma obrigação é um empréstimo a um Estado ou empresa que paga juros. Se a inflação americana de quarta-feira vier alta, os juros podem subir e o preço deste ETF pode descer um pouco; em troca, as novas obrigações que o fundo compra rendem mais. A cobertura em EUR reduz muito o efeito das moedas, tanto as perdas como os ganhos.",
       "horizon": "médio",
       "risk": "baixo",
       "suggestedAmount": "15-20% do investimento mensal",
-      "potential": "3-4%/ano cenário base, com oscilações quando os juros mudam"
+      "potential": "3-4%/ano como cenário ilustrativo, com oscilações quando os juros mudam"
     },
     {
-      "title": "Não precisas de um ETF do S&P 500 se já tens VWCE",
-      "instrument": "CSPX · iShares Core S&P 500 UCITS ETF (Acc)",
-      "body": "Com o Nasdaq a subir 5,5% numa semana, é tentador juntar um ETF só de ações americanas. Mas o VWCE já tem cerca de 60% em empresas dos EUA, por isso acrescentar o S&P 500 aumenta a concentração num só país e nas grandes tecnológicas. Se mesmo assim quiseres, mantém-no pequeno e consciente desse risco extra.",
+      "title": "Ouro: opcional e pequeno",
+      "instrument": "SGLN · iShares Physical Gold ETC",
+      "body": "O ouro às vezes ajuda quando as ações caem, mas não paga juros nem dividendos. Na semana passada desceu cerca de 2%, apesar das tensões no Médio Oriente, o que mostra que não é um seguro perfeito. É um ETC (produto cotado em bolsa ligado a uma matéria-prima), não um ETF UCITS, e pode ter quedas grandes. Se estás a começar, podes perfeitamente passar sem ele.",
       "horizon": "longo",
       "risk": "médio",
-      "suggestedAmount": "0-10% do investimento mensal (opcional)",
-      "potential": "6-9%/ano cenário base histórico, mais dependente da tecnologia americana"
+      "suggestedAmount": "0-5% do investimento mensal (opcional)",
+      "potential": "sem rendimento próprio; o valor é diversificar, não há retorno esperado fiável"
     }
   ],
   "news": [
     {
-      "title": "Weekend brief: stocks gain 3.3% in a week, but the 10-year yield rises to 4.98% and mortgages stay above 7%",
-      "source": "The Company Chronicle",
-      "url": "https://thecompanychronicle.com/story/weekend-brief-december-19-2026",
-      "summary": "As ações americanas fecharam a semana a subir 3,3%, mas os juros a 10 anos subiram para 4,98% e os juros do crédito à habitação nos EUA continuam acima de 7%.",
-      "relevance": "Ações a subir e juros altos ao mesmo tempo: o VWCE beneficiou, e o VAGF passa a comprar obrigações com juros melhores. Não é razão para mudar o plano."
+      "title": "Asian Stocks Gain After US Rally, Oil Advances: Markets Wrap",
+      "source": "Bloomberg (via Swissinfo)",
+      "url": "https://www.swissinfo.ch/eng/asian-stocks-gain-after-us-rally,-oil-advances:-markets-wrap/92575480",
+      "summary": "O índice de ações da Ásia-Pacífico subiu 1,6% esta madrugada e a fabricante de chips TSMC ganhou 3,5%. O Brent avançou para cerca de 90,5 dólares.",
+      "relevance": "O VWCE também tem empresas asiáticas, por isso beneficia destas subidas. Um dia bom, tal como um dia mau, não muda o plano."
     },
     {
-      "title": "Weekly Markets Summary: Nasdaq 100 Gains 5.75% and 19 of 33 Indices End the Week Higher",
-      "source": "The Edge",
-      "url": "https://edgeconsultancykw.com/weekly-markets-summary-19-december-2026/",
-      "summary": "Resumo da semana: o Nasdaq 100 subiu 5,75%, os juros subiram em todos os prazos e o Stoxx 600 terminou praticamente igual à semana anterior.",
-      "relevance": "Mostra que mesmo numa semana boa os mercados não sobem todos juntos; é por isso que um ETF global distribui o risco por muitas regiões."
-    },
-    {
-      "title": "Week Ahead - Dec 21st",
+      "title": "Brent Extends Rally on Iran Tensions",
       "source": "Trading Economics",
-      "url": "https://tradingeconomics.com/articles/12182026183700.htm",
-      "summary": "Na quarta-feira saem nos EUA a inflação PCE de novembro, a terceira estimativa do PIB do 3.º trimestre e as encomendas de bens duradouros; na quinta e sexta os mercados fecham mais cedo ou não abrem por causa do Natal.",
-      "relevance": "Os dados da inflação podem mexer nos juros e nas bolsas a meio da semana, mas para quem compra todos os meses o impacto a longo prazo é pequeno."
+      "url": "https://tradingeconomics.com/commodity/brent-crude-oil",
+      "summary": "O petróleo passou os 90 dólares por barril depois de novos ataques a navios comerciais no Médio Oriente. Na semana passada subiu mais de 6%.",
+      "relevance": "Petróleo mais caro pode puxar pela inflação e manter os juros altos, o que pesa em ações e obrigações no curto prazo. Num ETF global, as empresas de energia compensam uma parte."
     },
     {
-      "title": "Bitcoin's Weekend Price Rally Above $47K Masks Mounting Christmas Selling Pressure",
-      "source": "Bitcoin.com News",
-      "url": "https://news.bitcoin.com/market-updates/bitcoins-weekend-price-rally-above-47k-masks-mounting-christmas-selling-pressure/",
-      "summary": "A Bitcoin subiu cerca de 7% no sábado para mais de 47.000 dólares, mas o índice de 'medo e ganância' continua em medo extremo (12) e analistas desconfiam da força da procura.",
-      "relevance": "Subidas e descidas de 7% num dia são normais nas criptomoedas; não fazem parte do plano base e, se existirem, devem ser uma fatia muito pequena."
+      "title": "Forecasting the upcoming week: US PCE inflation before the Christmas break",
+      "source": "FXStreet",
+      "url": "https://www.fxstreet.com/analysis/forecasting-the-upcoming-week-us-pce-inflation-before-the-christmas-break-202612181729",
+      "summary": "Na quarta-feira sai nos EUA o PCE, a medida de inflação preferida da Fed (o banco central americano). Espera-se 3,3% num ano, sem contar energia e alimentos, e o mercado dá cerca de 80% de probabilidade a nova subida de juros em janeiro.",
+      "relevance": "É o dado que mais pode mexer com as bolsas esta semana. Para quem compra todos os meses, é só mais um número entre muitos."
     },
     {
-      "title": "Bolsas à espera que o Pai Natal deixe um “rally” no sapatinho",
+      "title": "The Week Ahead: US Inflation, Anthropic's Nasdaq-100 Debut and Santa Claus Rally in Focus",
+      "source": "CoinCentral",
+      "url": "https://coincentral.com/the-week-ahead-us-inflation-anthropics-nasdaq-100-debut-and-santa-claus-rally-in-focus/",
+      "summary": "A Anthropic (a empresa que criou o Claude, o assistente que escreve este resumo) entra hoje no Nasdaq 100. As bolsas americanas fecham mais cedo na quinta-feira e não abrem na sexta.",
+      "relevance": "Os índices trocam empresas regularmente e os ETF que os seguem ajustam-se sozinhos. Não precisas de comprar empresas à parte por causa disso."
+    },
+    {
+      "title": "EUA fazem novo aperto na exportação de chips para a China",
       "source": "Jornal de Negócios",
-      "url": "https://www.jornaldenegocios.pt/mercados/investidor-privado/detalhe/bolsas-a-espera-que-o-pai-natal-deixe-um-rally-no-sapatinho",
-      "summary": "Depois de um novembro muito negativo, os investidores esperam a habitual subida de fim de ano: o S&P 500 subiu em 22 dos últimos 30 dezembros, mas os analistas dividem-se.",
-      "relevance": "O 'rali de Natal' é uma tendência histórica, não uma garantia; o teu plano não deve depender dele."
+      "url": "https://www.jornaldenegocios.pt/empresas/tecnologias/detalhe/eua-fazem-novo-aperto-na-exportacao-de-chips-para-a-china",
+      "summary": "O Senado americano aprovou medidas para apertar o controlo da exportação de chips de inteligência artificial. Falta a votação na Câmara dos Representantes.",
+      "relevance": "Pode afetar empresas como a Nvidia, que pesam nos ETF globais. É um bom exemplo do risco de apostar numa só empresa."
     },
     {
-      "title": "Dona da MEO assina acordo para venda da francesa SFR",
-      "source": "ECO",
-      "url": "https://eco.sapo.pt/2026/12/19/dona-da-meo-assina-acordo-para-venda-da-francesa-sfr-por-2035-mil-milhoes/",
-      "summary": "A Altice, dona da MEO, assinou um acordo para vender a operadora francesa SFR.",
-      "relevance": "Grandes negócios de empresas mexem com ações individuais; num ETF global cada empresa pesa muito pouco, por isso estas notícias afetam-te pouco."
+      "title": "Wall Street sobe 3% e o PPR recupera 4%: Europa passa Lisboa",
+      "source": "Contas Poupança",
+      "url": "https://contaspoupanca.pt/investimentos/2026-12-20-wall-street-sobe-3-e-o-ppr-recupera-4-europa-passa-lisboa-5772ede5",
+      "summary": "O S&P 500 subiu 3,33% na semana, mas ainda está 6,5% abaixo do nível de 9 de outubro. A bolsa de Lisboa (PSI) desceu 0,68% na semana, para 9.437,37 pontos.",
+      "relevance": "Desde outubro, Europa e Lisboa portaram-se melhor do que os EUA. Como ninguém sabe quem lidera a seguir, um ETF global fica com um pouco de tudo."
     },
     {
-      "title": "Privatização da SATA Handling prorrogada até 29 de janeiro",
-      "source": "ECO",
-      "url": "https://eco.sapo.pt/2026/12/19/privatizacao-da-sata-handling-prorrogada-ate-29-de-janeiro/",
-      "summary": "O prazo da privatização da SATA Handling foi alargado até 29 de janeiro.",
-      "relevance": "Notícia da economia portuguesa sem efeito direto num plano de ETF globais."
+      "title": "Bitcoin price falls below $46,000 after a red weekly candle",
+      "source": "CryptoTicker",
+      "url": "https://cryptoticker.io/en/bitcoin-price-below-46000-red-weekly-candle/",
+      "summary": "A Bitcoin perdeu cerca de 2,5% na semana e está hoje abaixo de 46.000 dólares, depois de ter passado os 47.000 no sábado.",
+      "relevance": "A subida de sábado desapareceu em dois dias. As criptomoedas não fazem parte do plano base e ficar de fora não te prejudica."
     }
   ],
   "signals": [
-    {
-      "symbol": "VWCE.DE",
-      "action": "MANTER",
-      "reason": "Núcleo do plano; a recuperação desta semana mostra o valor de continuar a comprar todos os meses sem tentar adivinhar o mercado."
-    },
-    {
-      "symbol": "VAGF.DE",
-      "action": "MANTER",
-      "reason": "Juros a subir pressionam o preço a curto prazo, mas aumentam o rendimento futuro; a cobertura em EUR protege da descida do euro face ao dólar."
-    },
-    {
-      "symbol": "XEON.DE",
-      "action": "MANTER",
-      "reason": "A taxa do BCE sobe para 2,75% a 23 de dezembro e o rendimento do XEON acompanha; bom para dinheiro de curto prazo."
-    },
-    {
-      "symbol": "VUAA.L",
-      "action": "REVER",
-      "reason": "ETF do S&P 500 que repete grande parte do VWCE; se o tens, confirma que não estás a concentrar demasiado nos EUA."
-    },
-    {
-      "symbol": "IWDA.AS",
-      "action": "MANTER",
-      "reason": "Alternativa ao VWCE (só países desenvolvidos); não há vantagem em ter os dois, escolhe um como núcleo."
-    },
-    {
-      "symbol": "SXR8.DE",
-      "action": "REVER",
-      "reason": "Mesmo índice que o CSPX e o VUAA; ter vários ETF do S&P 500 não diversifica, só complica a carteira."
-    },
-    {
-      "symbol": "CSPX.L",
-      "action": "MANTER",
-      "reason": "Se já o tens como complemento pequeno, mantém; não aumentes só porque o Nasdaq subiu 5,5% numa semana."
-    },
-    {
-      "symbol": "AAPL",
-      "action": "MANTER",
-      "reason": "Ação individual já incluída no VWCE; se a tens à parte, mantém um peso pequeno."
-    },
-    {
-      "symbol": "MSFT",
-      "action": "MANTER",
-      "reason": "Já representada nos ETF globais; comprar à parte aumenta a concentração em tecnologia."
-    },
-    {
-      "symbol": "NVDA",
-      "action": "REVER",
-      "reason": "Muito sensível às notícias de IA (a queda de 6,2% da Micron na sexta mostra a volatilidade do setor); confirma que o peso na carteira é pequeno."
-    }
+    {"symbol": "VWCE.DE", "action": "MANTER", "reason": "É o núcleo do plano. Continua com a compra mensal, sem antecipar nem adiar por causa da inflação de quarta-feira."},
+    {"symbol": "VAGF.DE", "action": "MANTER", "reason": "Juros altos podem pressionar o preço agora, mas melhoram o rendimento dos próximos anos."},
+    {"symbol": "XEON.DE", "action": "MANTER", "reason": "A taxa do BCE sobe para 2,75% na quarta-feira e o rendimento deve acompanhar. Útil para dinheiro de curto prazo."},
+    {"symbol": "VUAA.L", "action": "REVER", "reason": "Segue o S&P 500, que já é grande parte do VWCE. Se tens os dois, confirma se queres mesmo tanto peso nos EUA."},
+    {"symbol": "IWDA.AS", "action": "MANTER", "reason": "Alternativa ao VWCE só com países desenvolvidos. Para simplificar, basta um dos dois como núcleo."},
+    {"symbol": "SXR8.DE", "action": "REVER", "reason": "É o mesmo fundo do CSPX, cotado noutra bolsa. Ter os dois não diversifica nada."},
+    {"symbol": "CSPX.L", "action": "MANTER", "reason": "Se já o tens como complemento pequeno, mantém. Não reforces só porque a semana passada foi boa."},
+    {"symbol": "AAPL", "action": "MANTER", "reason": "Já está incluída no VWCE. Se a tens à parte, mantém um peso pequeno."},
+    {"symbol": "MSFT", "action": "MANTER", "reason": "Já está incluída no VWCE. Comprar mais à parte aumenta a dependência da tecnologia."},
+    {"symbol": "NVDA", "action": "REVER", "reason": "As novas restrições à exportação de chips aumentam a incerteza. Se a tens à parte, confirma que o peso é pequeno."}
   ],
   "disclaimer": "Informação e análise educativa, não aconselhamento financeiro personalizado.",
-  "lessonTitle": "O que é uma correção?",
-  "lessonBody": "Diz-se que um mercado entra em 'correção' quando cai 10% ou mais desde o último máximo; a partir de 20% chama-se 'mercado em baixa' (bear market). Na segunda-feira passada o S&P 500 chegou a estar perto de 12% abaixo do máximo de outubro, e no fim da semana já tinha recuperado uma boa parte. Historicamente, as correções acontecem em média quase todos os anos e fazem parte normal do investimento em ações. Para quem investe todos os meses, uma correção significa comprar mais unidades do ETF pelo mesmo dinheiro.",
-  "beginnerNote": "Hoje não há nada a fazer: mantém o investimento mensal automático como está. Numa semana o mercado passou de 'correção' para forte subida, e quem tentasse reagir a isso teria muito provavelmente comprado ou vendido no momento errado."
+  "lessonTitle": "Porque é que o dólar mexe no teu ETF?",
+  "lessonBody": "O VWCE compra-se em euros, mas grande parte das empresas que tem dentro vale em dólares. Quando o dólar sobe face ao euro, essas empresas passam a valer mais em euros, mesmo que o seu preço não mexa. Na semana passada o S&P 500 subiu 3,3% em dólares e o euro caiu cerca de 1,1%, por isso, em euros, a subida foi de cerca de 4,5%. O contrário também acontece: quando o euro recupera, tira uma parte dos ganhos. Ao longo de muitos anos este efeito tende a pesar menos do que o crescimento das empresas, e no VAGF a cobertura em EUR reduz quase todo esse sobe e desce.",
+  "beginnerNote": "Mantém o plano mensal e não faças nada de especial antes dos dados de quarta-feira. Ninguém sabe como o mercado vai reagir, e comprar sempre o mesmo valor todos os meses evita que dependas desse palpite."
 }

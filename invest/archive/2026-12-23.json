@@ -1,0 +1,192 @@
+{
+  "date": "2026-12-23",
+  "generatedBy": "Claude · análise diária",
+  "marketSummary": "Ontem Wall Street travou a subida de quatro dias: o S&P 500 caiu 0,42% e o Nasdaq 1,08%, porque o Congresso americano aprovou uma lei que aperta a venda de chips avançados à China e as empresas de semicondutores (os fabricantes de chips) afundaram 4,6% em conjunto. A Europa fez o contrário e subiu pelo quarto dia seguido (Stoxx 600 +0,53%), com bancos, petrolíferas e automóveis a compensar a queda da ASML; Lisboa também fechou em alta, puxada pela NOS (+3,2%). O petróleo voltou a subir com novos ataques no Golfo Pérsico e os juros da dívida americana a 10 anos ficaram nos 5,02%. Hoje é dia de dados importantes nos EUA, incluindo a inflação PCE, e entra em vigor a subida da taxa do BCE para 2,75%.",
+  "mood": "neutro",
+  "indices": [
+    {
+      "name": "S&P 500",
+      "change": "-0,42% (7.318,07) · Nasdaq -1,08%"
+    },
+    {
+      "name": "Stoxx 600",
+      "change": "+0,53% (650,54) · 4.ª subida seguida"
+    },
+    {
+      "name": "PSI (Lisboa)",
+      "change": "Em alta (fecho exato do índice não confirmado) · NOS +3,21%, Jerónimo Martins +2,81%"
+    },
+    {
+      "name": "Juros a 10 anos",
+      "change": "Treasury 5,02% (inalterado) · Bund ≈3,23% (manhã de 22 dez., +13 p.b. na semana)"
+    },
+    {
+      "name": "EUR/USD",
+      "change": "+0,21% (1,0703)"
+    },
+    {
+      "name": "Petróleo Brent",
+      "change": "+0,92% (91,44 $) · WTI +3,1%"
+    },
+    {
+      "name": "Ouro",
+      "change": "-0,61% (3.613,90 $/onça)"
+    },
+    {
+      "name": "Bitcoin",
+      "change": "≈+3% a +4% conforme a fonte (≈47.000 $)"
+    }
+  ],
+  "tips": [
+    {
+      "title": "Chips em queda? O VWCE já dilui esse risco",
+      "instrument": "VWCE.DE · Vanguard FTSE All-World UCITS ETF (Acc)",
+      "body": "Ontem os fabricantes de chips caíram 4,6%, mas o S&P 500 desceu só 0,42% e a Europa até subiu. É isto que um fundo com milhares de empresas de todo o mundo faz: nenhum setor sozinho decide o teu resultado. Continua a compra mensal na data habitual.",
+      "horizon": "longo",
+      "risk": "médio",
+      "suggestedAmount": "a maior parte do investimento mensal (ex.: 70-80%), como no plano base",
+      "potential": "cenário base historicamente 6-8%/ano a longo prazo, com anos negativos pelo meio; sem garantia"
+    },
+    {
+      "title": "BCE a 2,75% a partir de hoje: a almofada rende um pouco mais",
+      "instrument": "XEON.DE · Xtrackers II EUR Overnight Rate Swap UCITS ETF",
+      "body": "A subida da taxa de depósito do BCE decidida a 17 de dezembro entra hoje em vigor, e o XEON acompanha essa taxa quase dia a dia. Serve para dinheiro que podes precisar em menos de 2-3 anos, porque oscila muito pouco. Não é para crescer a longo prazo: depois de inflação e custos, o ganho real é pequeno.",
+      "horizon": "curto",
+      "risk": "baixo",
+      "suggestedAmount": "o necessário para a tua reserva de curto prazo; no plano mensal, 0-10%",
+      "potential": "perto da taxa do BCE (≈2,75%/ano antes de custos), variável se o BCE mexer"
+    },
+    {
+      "title": "Obrigações: travão nas descidas, com juros mais altos",
+      "instrument": "VAGF.DE · Vanguard Global Aggregate Bond UCITS ETF EUR Hedged (Acc)",
+      "body": "Com os juros a 10 anos perto de 5% nos EUA e de 3,2% na Alemanha, as obrigações novas pagam mais do que há poucos anos. O preço do fundo pode descer quando os juros sobem, mas esse efeito costuma ser menor do que as oscilações das ações. A cobertura em euros evita que o dólar mexa no teu resultado.",
+      "horizon": "médio",
+      "risk": "baixo",
+      "suggestedAmount": "10-20% do investimento mensal, conforme o teu plano base",
+      "potential": "cenário base 3-4%/ano a médio prazo, ligado aos juros atuais; sem garantia"
+    },
+    {
+      "title": "Ideia opcional e arriscada: semicondutores",
+      "instrument": "VVSM.DE · VanEck Semiconductor UCITS ETF",
+      "body": "Os chips são o motor da inteligência artificial e já caíram dois dias seguidos com a nova lei americana sobre exportações para a China. Um ETF só deste setor pode subir muito, mas também cair 40% ou mais num ano mau, e as notícias políticas mexem-lhe com força. Só faz sentido como uma fatia pequena, depois de o plano base estar montado, e nunca para 'apanhar a queda' de um dia.",
+      "horizon": "longo",
+      "risk": "alto",
+      "suggestedAmount": "no máximo 5% do investimento mensal, e só se aceitares quedas fortes",
+      "potential": "muito incerto: pode render bem acima ou bem abaixo do mercado global"
+    }
+  ],
+  "news": [
+    {
+      "title": "Stock Market Today, Dec. 22: Nvidia Slides After Congress Passes Tighter Chip-Export Rules",
+      "source": "The Motley Fool",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-nvidia-slides-after-congress-passes-tighter-chip-export-rules/",
+      "summary": "A Câmara dos Representantes aprovou por 331-0 regras mais apertadas à exportação de chips para a China, e a lei segue para o Presidente. A Nvidia caiu 4,6% e a S&P Global cortou a nota de crédito da empresa de AA para AA-.",
+      "relevance": "A Nvidia é uma das maiores empresas do VWCE, mas pesa só alguns por cento. Uma queda forte num nome grande mexe pouco num fundo global."
+    },
+    {
+      "title": "S&P 500 falls 0.42% to 7,318.07 as semiconductor index drops 4.57%",
+      "source": "CEO Economy",
+      "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-22",
+      "summary": "O S&P 500 interrompeu a série de subidas, o Nasdaq caiu 1,08% e o Dow ficou quase estável (-0,04%). O índice de semicondutores perdeu 4,57%, a segunda sessão seguida em queda.",
+      "relevance": "Mostra a diferença entre um setor (-4,6%) e o mercado todo (-0,4%): diversificar reduz o tamanho dos sustos."
+    },
+    {
+      "title": "Reckitt sinks 7.7% and BKW 11% as European stocks rise for a fourth day",
+      "source": "MLQ.ai",
+      "url": "https://mlq.ai/news/reckitt-sinks-77-and-bkw-11-as-european-stocks-rise-for-a-fourth-day",
+      "summary": "O Stoxx 600 fechou a subir 0,53% para 650,54 pontos, apesar das quedas da ASML e de empresas que cortaram previsões. Petrolíferas e fabricantes de automóveis lideraram os ganhos.",
+      "relevance": "Num dia mau para a tecnologia americana, a Europa subiu: é por isto que um ETF global com várias regiões tende a oscilar menos."
+    },
+    {
+      "title": "Financial & Forex Market Recap: Dec. 22, 2026",
+      "source": "Babypips",
+      "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-22",
+      "summary": "A confiança dos consumidores americanos caiu para 92,2, muito abaixo dos 103,7 esperados. Hoje saem o PIB final do 3.º trimestre e a inflação PCE, com a PCE subjacente prevista em 3,4% ao ano.",
+      "relevance": "Os dados de hoje podem mexer com juros e bolsas durante a tarde, mas para quem compra todos os meses um número isolado não muda o plano."
+    },
+    {
+      "title": "WTI crude jumps 3.14% to $84.51 as Treasury yields hold steady",
+      "source": "CEO Economy",
+      "url": "https://ceoeconomy.com/article/markets-wrap-2026-12-22",
+      "summary": "O petróleo subiu com novos ataques a petroleiros e tensão no Estreito de Ormuz: WTI a 84,51 dólares e Brent a 91,44. O ouro desceu 0,61% e os juros americanos a 10 anos ficaram nos 5,02%.",
+      "relevance": "Petróleo caro alimenta a inflação, o que pode manter os juros altos por mais tempo. Isso pesa nas ações a curto prazo, mas melhora o rendimento futuro das obrigações e do monetário."
+    },
+    {
+      "title": "Banco de Portugal revê em alta crescimento da economia neste e no próximo ano",
+      "source": "ECO",
+      "url": "https://eco.sapo.pt/2026/12/21/banco-de-portugal-reve-em-alta-crescimento-da-economia-neste-e-no-proximo-ano/",
+      "summary": "O Banco de Portugal prevê crescimento de 2,4% em 2026 e 1,9% em 2027, com a inflação a 3,1% este ano e 2,6% no próximo. Aponta como riscos o choque energético, a guerra no Médio Oriente e o crédito mais caro.",
+      "relevance": "A economia portuguesa vai bem, mas a inflação acima de 3% lembra porque o dinheiro parado na conta perde valor e vale a pena investir com regularidade."
+    },
+    {
+      "title": "Euribor sobe a três meses e desce a seis e 12 meses",
+      "source": "Diário Imobiliário (Lusa)",
+      "url": "https://www.diarioimobiliario.pt/Euribor-2026-12-22T00-00-00-0000",
+      "summary": "A Euribor a 12 meses desceu para 3,352% e a 6 meses para 3,162%. Os analistas consultados pelo BCE esperam mais uma subida para 3% em março de 2027.",
+      "relevance": "Se tens crédito à habitação, a prestação pode subir. Antes de aumentar o investimento mensal, confirma que a tua reserva de emergência aguenta esse aumento."
+    },
+    {
+      "title": "PSI termina sessão em alta com a NOS a subir acima de 3%",
+      "source": "Jornal Económico",
+      "url": "https://jornaleconomico.sapo.pt/noticias/psi-termina-sessao-em-alta-com-a-nos-a-subir-acima-de-3/",
+      "summary": "A bolsa de Lisboa fechou em alta, com a NOS (+3,21%), a Corticeira Amorim (+2,90%) e a Jerónimo Martins (+2,81%) à frente. A Galp subiu 1,96% com a subida do petróleo.",
+      "relevance": "Portugal pesa muito pouco num ETF global. Não precisas de ações portuguesas à parte para o teu plano funcionar."
+    }
+  ],
+  "signals": [
+    {
+      "symbol": "VWCE.DE",
+      "action": "MANTER",
+      "reason": "Núcleo do plano. A queda dos chips mexeu pouco no conjunto do mundo; continua a compra mensal na data habitual."
+    },
+    {
+      "symbol": "VAGF.DE",
+      "action": "MANTER",
+      "reason": "Juros altos nos EUA e na Europa aumentam o rendimento futuro. A cobertura em EUR evita o efeito do dólar."
+    },
+    {
+      "symbol": "XEON.DE",
+      "action": "MANTER",
+      "reason": "A taxa do BCE de 2,75% entra hoje em vigor e o XEON acompanha-a. Ideal para a almofada de curto prazo."
+    },
+    {
+      "symbol": "VUAA.L",
+      "action": "REVER",
+      "reason": "Segue o S&P 500, que já é uma grande parte do VWCE. Se tens os dois, confirma se queres tanto peso nos EUA e na tecnologia."
+    },
+    {
+      "symbol": "IWDA.AS",
+      "action": "MANTER",
+      "reason": "Alternativa ao VWCE só com países desenvolvidos. Para simplificar, basta um dos dois como núcleo."
+    },
+    {
+      "symbol": "SXR8.DE",
+      "action": "REVER",
+      "reason": "É o mesmo índice que o CSPX, noutra bolsa. Ter os dois não acrescenta diversificação."
+    },
+    {
+      "symbol": "CSPX.L",
+      "action": "MANTER",
+      "reason": "Se já o tens como complemento pequeno, mantém. A descida de ontem (-0,42%) é ruído normal."
+    },
+    {
+      "symbol": "AAPL",
+      "action": "MANTER",
+      "reason": "Ficou praticamente igual ontem (-0,1%) e já está dentro do VWCE. Se a tens à parte, mantém um peso pequeno."
+    },
+    {
+      "symbol": "MSFT",
+      "action": "MANTER",
+      "reason": "Ficou estável ontem e já está dentro do VWCE. Comprar mais à parte aumenta a dependência da tecnologia."
+    },
+    {
+      "symbol": "NVDA",
+      "action": "REVER",
+      "reason": "Caiu 4,6% com a nova lei de exportações para a China e teve a nota de crédito cortada para AA-. Se a tens à parte, confirma que o peso é pequeno e que aguentas mais volatilidade."
+    }
+  ],
+  "disclaimer": "Informação e análise educativa, não aconselhamento financeiro personalizado.",
+  "lessonTitle": "Risco de setor: porque um tombo de 4,6% virou só -0,4%",
+  "lessonBody": "Um setor é um grupo de empresas que fazem o mesmo tipo de negócio, como os fabricantes de chips. Quando uma notícia atinge esse grupo (ontem, a lei americana sobre exportações para a China), todas caem ao mesmo tempo: foi o que aconteceu, com uma queda de 4,6%. Mas o S&P 500 tem 500 empresas de vários setores e só caiu 0,42%, e a Europa até subiu. Um ETF global como o VWCE junta milhares de empresas de dezenas de países, por isso o risco de um setor fica diluído. Chama-se diversificação: não elimina as quedas, mas torna-as mais pequenas e mais fáceis de aguentar.",
+  "beginnerNote": "Mantém o plano mensal tal como está: a queda dos chips e os dados de inflação de hoje são ruído de curto prazo, e o teu VWCE já espalha o risco por milhares de empresas. Reagir a notícias de um dia costuma levar a comprar caro e vender barato."
+}

@@ -1,151 +1,158 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "generatedBy": "Claude · análise diária",
-  "marketSummary": "Ontem as bolsas voltaram a subir: o S&P 500 ganhou 0,66% e soma quatro sessões seguidas em alta, a Europa subiu pela terceira sessão e Lisboa fechou a ganhar 0,69%, puxada pela Mota-Engil. Ao mesmo tempo, os juros da dívida americana a 10 anos voltaram a passar os 5%, porque os investidores esperam que a Reserva Federal (o banco central dos EUA) volte a subir a taxa em janeiro. Juros mais altos tiraram brilho ao ouro, que caiu cerca de 1%, e a Bitcoin desceu entre 2,5% e 4%. O petróleo Brent continua acima de 90 dólares por causa de ataques a petroleiros no Médio Oriente. O dia mais importante da semana é amanhã, quarta-feira, com novos dados da inflação nos EUA (o índice PCE).",
+  "marketSummary": "Ontem Wall Street travou a subida de quatro dias: o S&P 500 caiu 0,42% e o Nasdaq 1,08%, porque o Congresso americano aprovou uma lei que aperta a venda de chips avançados à China e as empresas de semicondutores (os fabricantes de chips) afundaram 4,6% em conjunto. A Europa fez o contrário e subiu pelo quarto dia seguido (Stoxx 600 +0,53%), com bancos, petrolíferas e automóveis a compensar a queda da ASML; Lisboa também fechou em alta, puxada pela NOS (+3,2%). O petróleo voltou a subir com novos ataques no Golfo Pérsico e os juros da dívida americana a 10 anos ficaram nos 5,02%. Hoje é dia de dados importantes nos EUA, incluindo a inflação PCE, e entra em vigor a subida da taxa do BCE para 2,75%.",
   "mood": "neutro",
   "indices": [
     {
       "name": "S&P 500",
-      "change": "+0,66% (7.349,16) · Nasdaq +0,52%"
+      "change": "-0,42% (7.318,07) · Nasdaq -1,08%"
     },
     {
       "name": "Stoxx 600",
-      "change": "+0,52% (647,10)"
+      "change": "+0,53% (650,54) · 4.ª subida seguida"
     },
     {
       "name": "PSI (Lisboa)",
-      "change": "+0,69% (9.502,85)"
+      "change": "Em alta (fecho exato do índice não confirmado) · NOS +3,21%, Jerónimo Martins +2,81%"
     },
     {
-      "name": "Treasury 10 anos (yield)",
-      "change": "≈5,02% (+0,04 pontos; acima de 5% pela 1.ª vez desde 8 dez.)"
+      "name": "Juros a 10 anos",
+      "change": "Treasury 5,02% (inalterado) · Bund ≈3,23% (manhã de 22 dez., +13 p.b. na semana)"
     },
     {
       "name": "EUR/USD",
-      "change": "+0,29% (1,0696)"
+      "change": "+0,21% (1,0703)"
     },
     {
       "name": "Petróleo Brent",
-      "change": "+0,66% (90,61 $)"
+      "change": "+0,92% (91,44 $) · WTI +3,1%"
     },
     {
       "name": "Ouro",
-      "change": "-1,08% (≈3.618 $/onça)"
+      "change": "-0,61% (3.613,90 $/onça)"
     },
     {
       "name": "Bitcoin",
-      "change": "≈-2,5% a -4% conforme a fonte (≈44.700 $)"
+      "change": "≈+3% a +4% conforme a fonte (≈47.000 $)"
     }
   ],
   "tips": [
     {
-      "title": "Juros a 5%? O plano mensal continua igual",
-      "instrument": "VWCE · Vanguard FTSE All-World UCITS ETF (Acc)",
-      "body": "Os juros altos nos EUA e a inflação de amanhã podem trazer dias mais agitados, mas quem compra todos os meses compra mais barato quando as bolsas descem e mais caro quando sobem, e isso equilibra-se com o tempo. O VWCE reúne milhares de empresas de todo o mundo, por isso não dependes de acertar no dia certo. O risco é médio: em anos maus pode cair 20% ou mais.",
+      "title": "Chips em queda? O VWCE já dilui esse risco",
+      "instrument": "VWCE.DE · Vanguard FTSE All-World UCITS ETF (Acc)",
+      "body": "Ontem os fabricantes de chips caíram 4,6%, mas o S&P 500 desceu só 0,42% e a Europa até subiu. É isto que um fundo com milhares de empresas de todo o mundo faz: nenhum setor sozinho decide o teu resultado. Continua a compra mensal na data habitual.",
       "horizon": "longo",
       "risk": "médio",
-      "suggestedAmount": "a maior fatia do plano (ex.: 70% do investimento mensal)",
-      "potential": "6-8%/ano como cenário ilustrativo a longo prazo, sem garantia e com anos negativos pelo meio"
+      "suggestedAmount": "a maior parte do investimento mensal (ex.: 70-80%), como no plano base",
+      "potential": "cenário base historicamente 6-8%/ano a longo prazo, com anos negativos pelo meio; sem garantia"
     },
     {
-      "title": "Obrigações: juros altos hoje, mais rendimento amanhã",
-      "instrument": "VAGF · Vanguard Global Aggregate Bond UCITS ETF EUR Hedged (Acc)",
-      "body": "Quando os juros sobem, o preço das obrigações que já existem desce um pouco, por isso o VAGF pode estar fraco nestes dias. Mas as obrigações novas que o fundo vai comprando pagam mais, o que melhora o rendimento futuro. A cobertura em EUR (hedged) protege-te das oscilações do dólar.",
-      "horizon": "médio",
-      "risk": "baixo",
-      "suggestedAmount": "15-20% do investimento mensal",
-      "potential": "3-4%/ano como cenário ilustrativo, com oscilações quando os juros mudam"
-    },
-    {
-      "title": "Almofada de curto prazo com a nova taxa do BCE",
-      "instrument": "XEON · Xtrackers II EUR Overnight Rate Swap UCITS ETF",
-      "body": "O Banco Central Europeu subiu a taxa para 2,75% a 17 de dezembro, e o XEON acompanha a taxa do dia a dia na zona euro. Serve para dinheiro que podes precisar nos próximos meses ou para o fundo de emergência, com oscilações muito pequenas. Não é para crescer a longo prazo: rende pouco acima da inflação, ou até abaixo.",
+      "title": "BCE a 2,75% a partir de hoje: a almofada rende um pouco mais",
+      "instrument": "XEON.DE · Xtrackers II EUR Overnight Rate Swap UCITS ETF",
+      "body": "A subida da taxa de depósito do BCE decidida a 17 de dezembro entra hoje em vigor, e o XEON acompanha essa taxa quase dia a dia. Serve para dinheiro que podes precisar em menos de 2-3 anos, porque oscila muito pouco. Não é para crescer a longo prazo: depois de inflação e custos, o ganho real é pequeno.",
       "horizon": "curto",
       "risk": "baixo",
-      "suggestedAmount": "10-15% do investimento mensal, ou parte do fundo de emergência",
-      "potential": "perto da taxa do BCE (≈2,75%/ano antes de custos e impostos); muda se os juros mudarem"
+      "suggestedAmount": "o necessário para a tua reserva de curto prazo; no plano mensal, 0-10%",
+      "potential": "perto da taxa do BCE (≈2,75%/ano antes de custos), variável se o BCE mexer"
     },
     {
-      "title": "Europa com peso extra: ideia opcional",
-      "instrument": "MEUD · Amundi Core Stoxx Europe 600 UCITS ETF (Acc)",
-      "body": "As ações europeias subiram três sessões seguidas e tendem a valer menos face aos lucros do que as americanas. Um ETF do Stoxx 600 dá-te as 600 maiores empresas europeias, sem risco de câmbio para quem vive em euros. Atenção: o VWCE já tem Europa, por isso isto é só um pequeno reforço e o risco é médio, como em qualquer ETF de ações.",
+      "title": "Obrigações: travão nas descidas, com juros mais altos",
+      "instrument": "VAGF.DE · Vanguard Global Aggregate Bond UCITS ETF EUR Hedged (Acc)",
+      "body": "Com os juros a 10 anos perto de 5% nos EUA e de 3,2% na Alemanha, as obrigações novas pagam mais do que há poucos anos. O preço do fundo pode descer quando os juros sobem, mas esse efeito costuma ser menor do que as oscilações das ações. A cobertura em euros evita que o dólar mexa no teu resultado.",
+      "horizon": "médio",
+      "risk": "baixo",
+      "suggestedAmount": "10-20% do investimento mensal, conforme o teu plano base",
+      "potential": "cenário base 3-4%/ano a médio prazo, ligado aos juros atuais; sem garantia"
+    },
+    {
+      "title": "Ideia opcional e arriscada: semicondutores",
+      "instrument": "VVSM.DE · VanEck Semiconductor UCITS ETF",
+      "body": "Os chips são o motor da inteligência artificial e já caíram dois dias seguidos com a nova lei americana sobre exportações para a China. Um ETF só deste setor pode subir muito, mas também cair 40% ou mais num ano mau, e as notícias políticas mexem-lhe com força. Só faz sentido como uma fatia pequena, depois de o plano base estar montado, e nunca para 'apanhar a queda' de um dia.",
       "horizon": "longo",
-      "risk": "médio",
-      "suggestedAmount": "0-5% do investimento mensal (opcional)",
-      "potential": "5-7%/ano como cenário ilustrativo a longo prazo, sem garantia"
+      "risk": "alto",
+      "suggestedAmount": "no máximo 5% do investimento mensal, e só se aceitares quedas fortes",
+      "potential": "muito incerto: pode render bem acima ou bem abaixo do mercado global"
     }
   ],
   "news": [
     {
-      "title": "Bolsa de Lisboa fecha a subir 0,69% em linha com restante Europa",
-      "source": "RTP / Lusa",
-      "url": "https://www.rtp.pt/noticias/economia/bolsa-de-lisboa-fecha-a-subir-0-69-em-linha-com-restante-europa_n1787134",
-      "summary": "O PSI fechou nos 9.502,85 pontos, com 12 das 16 empresas a subir; a Mota-Engil liderou com +3,49% e o BCP ficou inalterado.",
-      "relevance": "Portugal pesa muito pouco num ETF global como o VWCE; um dia bom em Lisboa quase não mexe no teu investimento."
+      "title": "Stock Market Today, Dec. 22: Nvidia Slides After Congress Passes Tighter Chip-Export Rules",
+      "source": "The Motley Fool",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-nvidia-slides-after-congress-passes-tighter-chip-export-rules/",
+      "summary": "A Câmara dos Representantes aprovou por 331-0 regras mais apertadas à exportação de chips para a China, e a lei segue para o Presidente. A Nvidia caiu 4,6% e a S&P Global cortou a nota de crédito da empresa de AA para AA-.",
+      "relevance": "A Nvidia é uma das maiores empresas do VWCE, mas pesa só alguns por cento. Uma queda forte num nome grande mexe pouco num fundo global."
     },
     {
-      "title": "European shares rise for third straight session as recovery continues",
-      "source": "The Irish Times",
-      "url": "https://www.irishtimes.com/business/2026/12/21/european-shares-rise-for-third-straight-session-as-recovery-continues/",
-      "summary": "O Stoxx 600 subiu cerca de 0,5%, com energia e defesa em alta por causa de ataques a petroleiros e instalações no Médio Oriente; a Novartis caiu após um ensaio clínico falhado.",
-      "relevance": "Mostra que um ETF global equilibra setores: quando a saúde cai, a energia ou a defesa podem compensar."
+      "title": "S&P 500 falls 0.42% to 7,318.07 as semiconductor index drops 4.57%",
+      "source": "CEO Economy",
+      "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-22",
+      "summary": "O S&P 500 interrompeu a série de subidas, o Nasdaq caiu 1,08% e o Dow ficou quase estável (-0,04%). O índice de semicondutores perdeu 4,57%, a segunda sessão seguida em queda.",
+      "relevance": "Mostra a diferença entre um setor (-4,6%) e o mercado todo (-0,4%): diversificar reduz o tamanho dos sustos."
     },
     {
-      "title": "Stock market today: Dow, S&P 500 and Nasdaq extend rally to four straight gains",
-      "source": "Eurasia Business News",
-      "url": "https://eurasiabusinessnews.com/2026/12/22/stock-market-today-december-21-2026-dow-sp-500-and-nasdaq-extend-rally-to-four-straight-gains/",
-      "summary": "O S&P 500 subiu 0,66% para 7.349,16 apesar de receios sobre inteligência artificial; ações de chips caíram, enquanto Alphabet e Meta subiram. A Câmara dos Representantes aprovou por 331-0 uma lei de controlo à exportação de chips de IA.",
-      "relevance": "Os EUA são cerca de 60% do VWCE, por isso o humor de Wall Street sente-se no teu ETF; a diversificação evita dependeres só dos chips."
+      "title": "Reckitt sinks 7.7% and BKW 11% as European stocks rise for a fourth day",
+      "source": "MLQ.ai",
+      "url": "https://mlq.ai/news/reckitt-sinks-77-and-bkw-11-as-european-stocks-rise-for-a-fourth-day",
+      "summary": "O Stoxx 600 fechou a subir 0,53% para 650,54 pontos, apesar das quedas da ASML e de empresas que cortaram previsões. Petrolíferas e fabricantes de automóveis lideraram os ganhos.",
+      "relevance": "Num dia mau para a tecnologia americana, a Europa subiu: é por isto que um ETF global com várias regiões tende a oscilar menos."
     },
     {
-      "title": "US Borrowing Costs Top 5% as Wall Street Rises",
-      "source": "The Rio Times",
-      "url": "https://www.riotimesonline.com/global-economy-briefing-december-22-2026/",
-      "summary": "O juro da dívida americana a 10 anos fechou perto de 5,02%, enquanto as bolsas subiram e o ouro desceu.",
-      "relevance": "Juros altos tornam as obrigações novas mais atrativas (bom para o VAGF a prazo), mas podem travar as ações se continuarem a subir."
-    },
-    {
-      "title": "Financial & Forex Market Recap: Dec. 21, 2026",
+      "title": "Financial & Forex Market Recap: Dec. 22, 2026",
       "source": "Babypips",
-      "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-21",
-      "summary": "O euro recuperou de um mínimo de 21 meses face ao dólar e o mercado aguarda os dados de inflação PCE e do PIB americano de quarta-feira.",
-      "relevance": "Um euro mais forte reduz ligeiramente o valor em euros das ações americanas no teu ETF; a longo prazo estes efeitos tendem a equilibrar-se."
+      "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-22",
+      "summary": "A confiança dos consumidores americanos caiu para 92,2, muito abaixo dos 103,7 esperados. Hoje saem o PIB final do 3.º trimestre e a inflação PCE, com a PCE subjacente prevista em 3,4% ao ano.",
+      "relevance": "Os dados de hoje podem mexer com juros e bolsas durante a tarde, mas para quem compra todos os meses um número isolado não muda o plano."
     },
     {
-      "title": "Asia Market Quick Take – 22 December, 2026",
-      "source": "Saxo",
-      "url": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take--22-december-2026-22122026",
-      "summary": "As bolsas asiáticas subiram na segunda-feira; a Anthropic caiu 4,2% depois de entrar no Nasdaq 100 e dois petroleiros foram atingidos por minas no Estreito de Ormuz, segundo a agência iraniana IRNA.",
-      "relevance": "Ações novas e muito faladas oscilam muito; num ETF global entram com peso pequeno, o que te protege dessas oscilações."
+      "title": "WTI crude jumps 3.14% to $84.51 as Treasury yields hold steady",
+      "source": "CEO Economy",
+      "url": "https://ceoeconomy.com/article/markets-wrap-2026-12-22",
+      "summary": "O petróleo subiu com novos ataques a petroleiros e tensão no Estreito de Ormuz: WTI a 84,51 dólares e Brent a 91,44. O ouro desceu 0,61% e os juros americanos a 10 anos ficaram nos 5,02%.",
+      "relevance": "Petróleo caro alimenta a inflação, o que pode manter os juros altos por mais tempo. Isso pesa nas ações a curto prazo, mas melhora o rendimento futuro das obrigações e do monetário."
     },
     {
-      "title": "European shares edge up on strength in defence and tech",
-      "source": "Business Recorder (Reuters)",
-      "url": "https://www.brecorder.com/news/40454614/european-shares-edge-up-on-strength-in-defence-and-tech",
-      "summary": "Defesa (+1,7%) e tecnologia (+0,9%) lideraram a manhã na Europa; a MTU Aero subiu cerca de 5% por estar a estudar uma oferta pela Melrose.",
-      "relevance": "Notícias de empresas individuais mexem muito numa ação, mas pouco num ETF com milhares delas."
+      "title": "Banco de Portugal revê em alta crescimento da economia neste e no próximo ano",
+      "source": "ECO",
+      "url": "https://eco.sapo.pt/2026/12/21/banco-de-portugal-reve-em-alta-crescimento-da-economia-neste-e-no-proximo-ano/",
+      "summary": "O Banco de Portugal prevê crescimento de 2,4% em 2026 e 1,9% em 2027, com a inflação a 3,1% este ano e 2,6% no próximo. Aponta como riscos o choque energético, a guerra no Médio Oriente e o crédito mais caro.",
+      "relevance": "A economia portuguesa vai bem, mas a inflação acima de 3% lembra porque o dinheiro parado na conta perde valor e vale a pena investir com regularidade."
+    },
+    {
+      "title": "Euribor sobe a três meses e desce a seis e 12 meses",
+      "source": "Diário Imobiliário (Lusa)",
+      "url": "https://www.diarioimobiliario.pt/Euribor-2026-12-22T00-00-00-0000",
+      "summary": "A Euribor a 12 meses desceu para 3,352% e a 6 meses para 3,162%. Os analistas consultados pelo BCE esperam mais uma subida para 3% em março de 2027.",
+      "relevance": "Se tens crédito à habitação, a prestação pode subir. Antes de aumentar o investimento mensal, confirma que a tua reserva de emergência aguenta esse aumento."
+    },
+    {
+      "title": "PSI termina sessão em alta com a NOS a subir acima de 3%",
+      "source": "Jornal Económico",
+      "url": "https://jornaleconomico.sapo.pt/noticias/psi-termina-sessao-em-alta-com-a-nos-a-subir-acima-de-3/",
+      "summary": "A bolsa de Lisboa fechou em alta, com a NOS (+3,21%), a Corticeira Amorim (+2,90%) e a Jerónimo Martins (+2,81%) à frente. A Galp subiu 1,96% com a subida do petróleo.",
+      "relevance": "Portugal pesa muito pouco num ETF global. Não precisas de ações portuguesas à parte para o teu plano funcionar."
     }
   ],
   "signals": [
     {
       "symbol": "VWCE.DE",
       "action": "MANTER",
-      "reason": "É o núcleo do plano. Continua a compra mensal sem antecipar nem adiar por causa da inflação americana de amanhã."
+      "reason": "Núcleo do plano. A queda dos chips mexeu pouco no conjunto do mundo; continua a compra mensal na data habitual."
     },
     {
       "symbol": "VAGF.DE",
       "action": "MANTER",
-      "reason": "Juros acima de 5% nos EUA podem pressionar o preço agora, mas aumentam o rendimento futuro. A cobertura em EUR limita o efeito do dólar."
+      "reason": "Juros altos nos EUA e na Europa aumentam o rendimento futuro. A cobertura em EUR evita o efeito do dólar."
     },
     {
       "symbol": "XEON.DE",
       "action": "MANTER",
-      "reason": "Acompanha a taxa do BCE, agora em 2,75%. Bom para dinheiro de curto prazo, não para crescer a longo prazo."
+      "reason": "A taxa do BCE de 2,75% entra hoje em vigor e o XEON acompanha-a. Ideal para a almofada de curto prazo."
     },
     {
       "symbol": "VUAA.L",
       "action": "REVER",
-      "reason": "Segue o S&P 500, que já é grande parte do VWCE. Se tens os dois, confirma se queres tanto peso nos EUA."
+      "reason": "Segue o S&P 500, que já é uma grande parte do VWCE. Se tens os dois, confirma se queres tanto peso nos EUA e na tecnologia."
     },
     {
       "symbol": "IWDA.AS",
@@ -155,31 +162,31 @@
     {
       "symbol": "SXR8.DE",
       "action": "REVER",
-      "reason": "É o mesmo fundo do CSPX, cotado noutra bolsa. Ter os dois não diversifica nada."
+      "reason": "É o mesmo índice que o CSPX, noutra bolsa. Ter os dois não acrescenta diversificação."
     },
     {
       "symbol": "CSPX.L",
       "action": "MANTER",
-      "reason": "Se já o tens como complemento pequeno, mantém. Não reforces só porque o S&P 500 subiu quatro dias seguidos."
+      "reason": "Se já o tens como complemento pequeno, mantém. A descida de ontem (-0,42%) é ruído normal."
     },
     {
       "symbol": "AAPL",
       "action": "MANTER",
-      "reason": "Já está incluída no VWCE. Se a tens à parte, mantém um peso pequeno."
+      "reason": "Ficou praticamente igual ontem (-0,1%) e já está dentro do VWCE. Se a tens à parte, mantém um peso pequeno."
     },
     {
       "symbol": "MSFT",
       "action": "MANTER",
-      "reason": "Já está incluída no VWCE. Comprar mais à parte aumenta a dependência da tecnologia."
+      "reason": "Ficou estável ontem e já está dentro do VWCE. Comprar mais à parte aumenta a dependência da tecnologia."
     },
     {
       "symbol": "NVDA",
       "action": "REVER",
-      "reason": "As ações de chips caíram com a nova lei americana de controlo à exportação para a China. Se a tens à parte, confirma que o peso é pequeno."
+      "reason": "Caiu 4,6% com a nova lei de exportações para a China e teve a nota de crédito cortada para AA-. Se a tens à parte, confirma que o peso é pequeno e que aguentas mais volatilidade."
     }
   ],
   "disclaimer": "Informação e análise educativa, não aconselhamento financeiro personalizado.",
-  "lessonTitle": "Porque é que juros altos fazem cair o ouro?",
-  "lessonBody": "A 'yield' é o juro anual que recebes por emprestar dinheiro a um Estado ao comprar uma obrigação; ontem a dos EUA a 10 anos passou os 5%. O ouro não paga juros nem dividendos: só ganhas se o preço subir. Quando as obrigações seguras passam a pagar 5% por ano, guardar ouro torna-se menos atraente, e alguns investidores trocam um pelo outro, o que faz descer o preço do ouro. Foi por isso que o ouro caiu cerca de 1% ontem, mesmo com o dólar mais fraco. A lição: cada ativo reage de forma diferente aos juros, e é por isso que misturar ações, obrigações e monetário torna a carteira mais estável.",
-  "beginnerNote": "Mantém o plano mensal e não reajas aos dados da inflação de amanhã: um número acima ou abaixo do esperado pode mexer nas bolsas um dia, mas não muda o que um ETF global vale daqui a 20 anos. Com o Natal na sexta-feira, as bolsas americanas e a maioria das europeias fecham, por isso podem existir menos negócios e movimentos mais bruscos nesses dias."
+  "lessonTitle": "Risco de setor: porque um tombo de 4,6% virou só -0,4%",
+  "lessonBody": "Um setor é um grupo de empresas que fazem o mesmo tipo de negócio, como os fabricantes de chips. Quando uma notícia atinge esse grupo (ontem, a lei americana sobre exportações para a China), todas caem ao mesmo tempo: foi o que aconteceu, com uma queda de 4,6%. Mas o S&P 500 tem 500 empresas de vários setores e só caiu 0,42%, e a Europa até subiu. Um ETF global como o VWCE junta milhares de empresas de dezenas de países, por isso o risco de um setor fica diluído. Chama-se diversificação: não elimina as quedas, mas torna-as mais pequenas e mais fáceis de aguentar.",
+  "beginnerNote": "Mantém o plano mensal tal como está: a queda dos chips e os dados de inflação de hoje são ruído de curto prazo, e o teu VWCE já espalha o risco por milhares de empresas. Reagir a notícias de um dia costuma levar a comprar caro e vender barato."
 }

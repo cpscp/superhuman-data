@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "generatedBy": "Claude · análise diária",
-  "marketSummary": "Na véspera de Natal, numa sessão curta e com pouca gente a negociar, as bolsas voltaram a subir: o S&P 500 ganhou 0,71% e o Nasdaq 0,63%, e na Europa o Stoxx 600 subiu 0,20% e o PSI 0,32%. A principal razão foi a confirmação de que EUA e China prolongam por seis meses (até 10 de julho de 2027) a trégua comercial, ou seja, o acordo que evita novas subidas de tarifas entre os dois países. O petróleo acalmou depois da queda forte de quarta-feira (Brent quase estável, perto de 90,8 $), embora continuem os ataques a petroleiros perto de Omã. O ponto de atenção continua a ser a inflação americana: com os preços a subir 3,8% ao ano, o mercado dá cerca de 85% de probabilidade a uma nova subida de juros da Reserva Federal em janeiro, e o juro da dívida americana a 10 anos mantém-se acima de 5%. Hoje, dia de Natal, os mercados estão fechados; Wall Street reabre na segunda-feira, dia 28.",
+  "marketSummary": "Hoje é sábado e ontem foi Natal, por isso as bolsas não abriram: os números abaixo são do último fecho, na quinta-feira, dia 24. Nessa sessão curta as ações subiram (S&P 500 +0,71%, Stoxx 600 +0,22%, PSI +0,32%) graças ao prolongamento por seis meses da trégua comercial entre EUA e China. Mas há uma nuvem: Trump disse que vai assinar uma lei que proíbe a venda dos chips de inteligência artificial mais potentes a empresas na China, e Pequim promete 'contramedidas firmes'. Os juros continuam altos (Treasury a 10 anos em 5,04%) porque a inflação americana ainda não cedeu; esta semana saem as atas da Reserva Federal, o banco central dos EUA. Wall Street reabre na segunda-feira, dia 28.",
   "mood": "risk-on",
   "indices": [
     {
       "name": "S&P 500",
-      "change": "+0,71% (7.430,92) · +1,78% na semana"
+      "change": "+0,71% (7.430,93) · fecho de 24/12"
     },
     {
       "name": "Nasdaq",
@@ -14,142 +14,149 @@
     },
     {
       "name": "Stoxx 600",
-      "change": "+0,20% (658,38) · máximos de 5 semanas"
+      "change": "+0,22% (658,49) · 6.ª subida seguida"
     },
     {
       "name": "PSI (Lisboa)",
-      "change": "+0,32% (9.787,98) · EDP +1,24%, BCP +0,75%"
+      "change": "+0,32% (9.787,98) · EDP +1,24%"
     },
     {
       "name": "Juros a 10 anos",
-      "change": "Treasury 5,03% · Bund 3,26% (estável)"
+      "change": "Treasury 5,04% (+0,01 p.p.) · Bund 3,26% (estável)"
     },
     {
       "name": "EUR/USD",
-      "change": "+0,31% (≈1,0708, durante a sessão)"
+      "change": "+0,19% (1,0694)"
     },
     {
       "name": "Petróleo Brent",
-      "change": "+0,17% (90,80 $) · WTI -0,44% (80,93 $)"
+      "change": "-0,28% (90,40 $)"
     },
     {
       "name": "Ouro",
-      "change": "+0,78% (3.646,70 $ por onça)"
+      "change": "+0,3% (3.635,80 $ por onça)"
     },
     {
       "name": "Bitcoin",
-      "change": "+3,3% (≈48.471 $)"
+      "change": "+3,2% (≈48.715 $, 24/12; negoceia 24h por dia)"
     }
   ],
   "tips": [
     {
-      "title": "Manter o plano mensal, também em semana de festas",
+      "title": "Fim de ano sem bolsa aberta: aproveita para confirmar o plano, não para mudá-lo",
       "instrument": "VWCE · Vanguard FTSE All-World UCITS ETF (Acc)",
-      "body": "A semana foi boa para as ações (S&P 500 +1,78%), mas o mais importante é que o teu plano não depende de semanas boas ou más. Ao comprar todos os meses a mesma quantia, compras mais unidades quando está barato e menos quando está caro. Isto chama-se investimento periódico e reduz o risco de entrar tudo no pior momento.",
+      "body": "Com os mercados fechados, é uma boa altura para verificar que a compra mensal automática de janeiro está ativa. O VWCE junta milhares de empresas de todo o mundo, por isso uma notícia sobre chips ou tarifas pesa pouco no conjunto. O teu resultado depende sobretudo de continuares a investir durante muitos anos.",
       "horizon": "longo",
       "risk": "médio",
       "suggestedAmount": "a maior parte do plano base (ex.: 70-80% do investimento mensal)",
       "potential": "6-8%/ano em média no longo prazo, cenário base, com anos negativos pelo meio"
     },
     {
-      "title": "Obrigações com juros altos: uma parte estável da carteira",
+      "title": "Obrigações: rendimento mais alto para quem compra agora",
       "instrument": "VAGF · Vanguard Global Aggregate Bond UCITS ETF EUR Hedged (Acc)",
-      "body": "Os juros das obrigações estão altos (Treasury acima de 5%, Bund em 3,26%) porque a inflação ainda não cedeu. Para quem compra agora, isso significa receber mais rendimento ao longo dos anos. A cobertura em EUR (hedged) protege-te das oscilações do dólar, que tem estado forte face ao euro. Se a Fed subir juros em janeiro, o preço pode descer um pouco no curto prazo; é normal.",
+      "body": "Com o Treasury a 10 anos acima de 5% e o Bund em 3,26%, as obrigações pagam hoje mais do que há poucos anos. Este ETF tem cobertura cambial em EUR, ou seja, protege-te das oscilações do dólar. Serve de amortecedor quando as ações caem.",
       "horizon": "médio",
       "risk": "baixo",
       "suggestedAmount": "10-20% do investimento mensal",
-      "potential": "3-4%/ano cenário base, com oscilações pequenas"
+      "potential": "3-4%/ano cenário base, com oscilações se os juros subirem mais"
     },
     {
-      "title": "Fundo de emergência e dinheiro de curto prazo",
+      "title": "BCE subiu os juros: o monetário rende mais",
       "instrument": "XEON · Xtrackers II EUR Overnight Rate Swap UCITS ETF (Acc)",
-      "body": "O XEON acompanha a taxa de juro de um dia para o outro na zona euro, por isso quase não oscila. Serve para guardar dinheiro que podes precisar nos próximos meses (por exemplo, despesas de janeiro depois das festas) sem o deixar parado. Não é para crescer muito, é para estar seguro e disponível.",
+      "body": "O Banco Central Europeu subiu a taxa de depósito para 2,75% (em vigor desde 23 de dezembro). O XEON acompanha essa taxa quase dia a dia, por isso o rendimento sobe com ela. É o sítio certo para o fundo de emergência ou dinheiro que vais precisar em breve.",
       "horizon": "curto",
       "risk": "baixo",
       "suggestedAmount": "o dinheiro que precisas a menos de 1-2 anos, ou 5-10% do investimento mensal",
-      "potential": "perto da taxa do BCE, menos custos; sem potencial de valorização relevante"
+      "potential": "perto da taxa do BCE (≈2,5-2,75%/ano), sem garantia"
     },
     {
-      "title": "Ideia complementar: uma pequena fatia em ouro, só se quiseres diversificar",
-      "instrument": "SGLN · iShares Physical Gold ETC",
-      "body": "O ouro subiu 0,78% ontem e costuma comportar-se de forma diferente das ações em momentos de tensão (como os ataques a petroleiros no Médio Oriente). Mas não paga juros nem dividendos e pode passar anos a descer; este ano tem sofrido com os juros altos. Se quiseres, uma fatia pequena chega; não é necessária num plano simples.",
+      "title": "Ideia complementar: um pouco mais de Europa",
+      "instrument": "MEUD · Amundi Core Stoxx Europe 600 UCITS ETF (Acc)",
+      "body": "O Stoxx 600 subiu seis sessões seguidas e a economia portuguesa deve crescer 2,4% este ano, segundo o Banco de Portugal. A Europa pesa pouco no VWCE (a maior parte são EUA), por isso uma pequena parte extra equilibra a carteira. Risco: concentras mais numa região e o ETF pode cair tanto como o global.",
       "horizon": "longo",
       "risk": "médio",
-      "suggestedAmount": "no máximo 5% do investimento mensal, opcional",
-      "potential": "muito incerto; sem rendimento próprio, depende só do preço"
+      "suggestedAmount": "no máximo 5-10% do investimento mensal, opcional",
+      "potential": "5-8%/ano cenário base, sem garantia"
     }
   ],
   "news": [
     {
-      "title": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains",
-      "source": "Reuters (via The Spokesman-Review)",
-      "url": "https://www.spokesman.com/stories/2026/dec/24/wall-street-ends-higher-on-christmas-eve-on-trade-/",
-      "summary": "O S&P 500 subiu 0,71% e o Dow 0,86% numa sessão curta, com as grandes tecnológicas (Meta, Alphabet) a liderar; o mercado continua a apostar numa subida de juros da Fed em janeiro.",
-      "relevance": "As grandes empresas americanas pesam muito no VWCE, por isso dias como este explicam boa parte das subidas do teu ETF. Não exige qualquer ação."
+      "title": "Wall Street fecha em alta na véspera de Natal",
+      "source": "StockTitan",
+      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026",
+      "summary": "S&P 500 +0,71%, Nasdaq +0,63% e Dow +0,86% numa sessão curta, com a trégua EUA-China a dar ânimo.",
+      "relevance": "Sessões curtas de festas têm pouco volume; não tires conclusões de um dia."
     },
     {
-      "title": "EUA e China prolongam trégua comercial por seis meses, até 10 de julho de 2027",
-      "source": "BNN Bloomberg (Associated Press)",
-      "url": "https://www.bnnbloomberg.ca/business/international/2026/12/23/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months/",
-      "summary": "Washington e Pequim confirmaram a extensão da trégua que evita novas subidas de tarifas; a original terminava a 10 de janeiro.",
-      "relevance": "Menos risco de guerra comercial é bom para empresas do mundo inteiro, que estão todas no teu ETF global. Uma ameaça a menos no curto prazo, mas o plano não muda."
-    },
-    {
-      "title": "Sticky US inflation keeps Fed on track for 2027 rate hikes",
-      "source": "Reuters (via GV Wire)",
-      "url": "https://gvwire.com/2026/12/23/sticky-us-inflation-keeps-fed-on-track-for-2027-rate-hikes/",
-      "summary": "A inflação PCE ficou em 3,8% em novembro e a versão sem energia e alimentação subiu para 3,4%, a mais alta em três anos; os mercados dão cerca de 85% de probabilidade a uma subida de juros em janeiro.",
-      "relevance": "Juros mais altos podem travar as ações no curto prazo, mas tornam as obrigações (VAGF) e o monetário (XEON) mais rentáveis. Uma carteira equilibrada aproveita os dois lados."
+      "title": "Europa soma sexta sessão no verde antes do Natal",
+      "source": "Reuters (via Boursorama)",
+      "url": "https://www.boursorama.com/bourse/actualites/l-europe-enchaine-une-sixieme-seance-dans-le-vert-avant-noel-b856fdaf0fbbdffc87cfccaa5e3d404b",
+      "summary": "Stoxx 600 em máximos de cinco semanas; Bund estável em 3,26% e euro perto de 1,069 dólares.",
+      "relevance": "A parte europeia do teu ETF global teve uma boa semana."
     },
     {
       "title": "Wall Street abre no verde e Europa fecha em alta na véspera de Natal",
       "source": "Jornal Económico",
       "url": "https://jornaleconomico.sapo.pt/noticias/wall-street-abre-no-verde-e-europa-fecha-em-alta-na-vespera-de-natal/",
-      "summary": "O PSI subiu 0,32% para 9.787,98 pontos, com a EDP a liderar (+1,24%); a Europa ganhou com a descida do petróleo, que aliviou receios de inflação.",
-      "relevance": "A bolsa portuguesa é uma parte muito pequena de um ETF global; o que conta para ti é a tendência das empresas de todo o mundo, não de Lisboa."
+      "summary": "PSI sobe 0,32% para 9.787,98 pontos, puxado pela EDP (+1,24%) e pelo BCP (+0,75%).",
+      "relevance": "Portugal pesa muito pouco num ETF global; a diversificação faz com que a bolsa nacional quase não mexa no teu resultado."
     },
     {
-      "title": "Oil barely moves as tankers are hit off Oman",
-      "source": "The Company Chronicle",
-      "url": "https://thecompanychronicle.com/story/oil-brent-wti-christmas-eve-settle-december-24-2026",
-      "summary": "O Brent fechou quase estável em 90,80 $ depois de cair mais de 3% na quarta-feira; dois petroleiros foram atacados perto de Omã, mas Trump afastou um ataque imediato ao Irão.",
-      "relevance": "O petróleo influencia a inflação e, por isso, os juros. Oscila muito com notícias geopolíticas; quem investe todos os meses não precisa de acompanhar cada movimento."
+      "title": "Trump diz que vai assinar leis sobre chips; China promete 'contramedidas firmes'",
+      "source": "South China Morning Post",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3379293/trump-says-hell-sign-sweeping-chip-bills-china-vows-resolute-countermeasures",
+      "summary": "O pacote, aprovado sem votos contra no Congresso, impede a venda dos chips de IA mais avançados a empresas na China, um dia depois de prolongada a trégua comercial.",
+      "relevance": "Pode trazer oscilações às tecnológicas (que pesam muito no VWCE), mas não muda o plano de longo prazo."
     },
     {
-      "title": "Banco de Portugal prevê crescimento de 2,4% em 2026 e 1,9% em 2027",
-      "source": "EFE (via ABC Color)",
-      "url": "https://www.abc.com.py/internacionales/2026/12/21/la-economia-portuguesa-crecera-el-24-en-2026-y-el-19-en-2027-segun-su-banco-central/?outputType=amp",
-      "summary": "O boletim de dezembro do Banco de Portugal projeta crescimento de 2,4% este ano e 1,9% no próximo, com inflação de 3,1% em 2026.",
-      "relevance": "Inflação acima de 3% faz o dinheiro parado perder valor; investir com regularidade é uma forma de o proteger a longo prazo."
+      "title": "Trump will sign AI chip export curbs: the details",
+      "source": "JournalArta",
+      "url": "https://journalarta.com/en/2026/12/25/trump-says-he-will-sign-ai-chip-export-curbs-after-nvidia-scandal/",
+      "summary": "A Câmara aprovou o pacote por 331-0; o prazo para Trump agir é 1 de janeiro e a China pondera restrições às terras raras.",
+      "relevance": "Uma data a acompanhar na primeira semana de janeiro; para quem investe mensalmente, é ruído de curto prazo."
     },
     {
-      "title": "Finanças admitem pequeno excedente em 2026 depois do enorme superávite de 4,9% no 3.º trimestre",
-      "source": "Diário de Notícias",
-      "url": "https://www.dn.pt/economia/finanas-admitem-pequeno-excedente-em-2026-depois-do-enorme-supervit-de-49-no-3-trimestre",
-      "summary": "O Ministério das Finanças espera um ligeiro excedente orçamental em 2026, depois de um saldo positivo de 4.114 milhões de euros no 3.º trimestre.",
-      "relevance": "Contas públicas equilibradas ajudam a manter baixos os juros da dívida portuguesa, mas têm pouco impacto direto num ETF global."
+      "title": "Bitcoin perto dos 50 mil dólares, mas rali de Natal tem riscos",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks",
+      "summary": "O bitcoin subiu quase 6% na quinta-feira, para cerca de 49.756 dólares, antes de um vencimento de opções de ≈9,5 mil milhões no Natal.",
+      "relevance": "Mostra como as criptomoedas oscilam muito mais do que um ETF global; não fazem parte do plano base."
+    },
+    {
+      "title": "BdP revê em alta crescimento para 2,4% este ano e 1,9% em 2027",
+      "source": "Notícias ao Minuto / Lusa",
+      "url": "https://www.noticiasaominuto.com/economia/3103016/bdp-reve-em-alta-crescimento-para-2-4-este-ano-e-1-9-em-2027",
+      "summary": "O Banco de Portugal está mais otimista para a economia, mas prevê abrandamento a partir de 2029 com o fim do PRR.",
+      "relevance": "Boa notícia para quem vive e trabalha cá; a tua carteira depende mais da economia mundial do que da portuguesa."
+    },
+    {
+      "title": "Semana de 28 de dezembro: poucas notícias, atas da Fed na quarta-feira",
+      "source": "Trading Economics",
+      "url": "https://tradingeconomics.com/articles/12242026175241.htm",
+      "summary": "Última semana do ano com poucos dados; destaque para as atas da última reunião da Fed, que subiu juros por unanimidade.",
+      "relevance": "As atas podem mexer nos juros e nas ações por uns dias; o teu plano não precisa de reagir."
     }
   ],
   "signals": [
     {
       "symbol": "VWCE.DE",
       "action": "MANTER",
-      "reason": "Núcleo do plano. A boa semana não muda nada: continua a compra mensal automática."
+      "reason": "Núcleo do plano. Mercados fechados e semana positiva: confirma só que a compra automática de janeiro está ativa."
     },
     {
       "symbol": "VAGF.DE",
       "action": "MANTER",
-      "reason": "Juros altos dão mais rendimento a quem compra agora; uma subida da Fed em janeiro pode trazer oscilações pequenas e temporárias."
+      "reason": "Juros altos dão mais rendimento a quem compra agora; as atas da Fed podem trazer oscilações pequenas e temporárias."
     },
     {
       "symbol": "XEON.DE",
       "action": "MANTER",
-      "reason": "Continua a render perto da taxa do BCE com risco muito baixo; ideal para dinheiro de curto prazo."
+      "reason": "Com a taxa do BCE em 2,75%, rende mais com risco muito baixo; ideal para dinheiro de curto prazo."
     },
     {
       "symbol": "VUAA.L",
       "action": "MANTER",
-      "reason": "S&P 500 em máximos com inflação alta nos EUA; se já tens VWCE, já tens cerca de 60% em ações americanas, não é preciso reforçar."
+      "reason": "S&P 500 perto de máximos e juros americanos acima de 5%; se tens VWCE, já tens cerca de 60% em EUA, não é preciso reforçar."
     },
     {
       "symbol": "IWDA.AS",
@@ -159,12 +166,12 @@
     {
       "symbol": "SXR8.DE",
       "action": "MANTER",
-      "reason": "Igual ao VUAA/CSPX (S&P 500); duplica exposição se já tens VWCE."
+      "reason": "Mesmo índice que VUAA e CSPX (S&P 500); duplica exposição se já tens VWCE."
     },
     {
       "symbol": "CSPX.L",
       "action": "MANTER",
-      "reason": "Mesmo índice que o SXR8 e o VUAA; escolhe só um, se quiseres reforçar os EUA."
+      "reason": "Igual ao SXR8 e ao VUAA; escolhe só um, se quiseres reforçar os EUA."
     },
     {
       "symbol": "AAPL",
@@ -174,16 +181,16 @@
     {
       "symbol": "MSFT",
       "action": "REVER",
-      "reason": "Subiu com as grandes tecnológicas, mas já faz parte do teu ETF global; comprar à parte concentra o risco."
+      "reason": "Já faz parte do teu ETF global; comprar à parte concentra o risco numa só empresa."
     },
     {
       "symbol": "NVDA",
       "action": "REVER",
-      "reason": "Muito volátil: caiu 4,6% e subiu 4,4% em dias seguidos esta semana por causa das regras de exportação de chips para a China. Já está no VWCE."
+      "reason": "A lei sobre chips para a China e a ameaça de retaliação podem trazer fortes oscilações em janeiro. Já está no VWCE."
     }
   ],
   "disclaimer": "Informação e análise educativa, não aconselhamento financeiro personalizado.",
-  "lessonTitle": "O que é uma trégua comercial e porque mexe com o teu ETF",
-  "lessonBody": "Uma tarifa é um imposto que um país cobra sobre produtos importados de outro. Quando EUA e China ameaçam subir tarifas, as empresas temem vender menos e pagar mais pelas peças, e as bolsas costumam cair. Uma trégua comercial é um acordo temporário para não subir essas tarifas, e foi isso que se prolongou esta semana até julho de 2027. Como o VWCE tem milhares de empresas de todo o mundo, muitas delas dependentes do comércio entre EUA e China, estas notícias afetam-no, mas de forma diluída. É por isso que diversificar ajuda: nenhuma decisão política isolada decide o teu futuro financeiro.",
-  "beginnerNote": "Hoje os mercados estão fechados, por isso não há nada a fazer: mantém a compra mensal automática como está. A semana foi positiva, mas reagir a semanas boas ou más é o erro mais comum de quem começa; o que constrói riqueza é a regularidade ao longo de muitos anos."
+  "lessonTitle": "Rebalancear: arrumar a carteira uma vez por ano",
+  "lessonBody": "Rebalancear é voltar a pôr a carteira nas percentagens que escolheste (por exemplo 80% ações e 20% obrigações). Quando as ações sobem muito, como nas últimas semanas, passam a pesar mais do que o planeado e a carteira fica mais arriscada sem dares por isso. Para principiantes, a forma mais simples é não vender nada: basta orientar as próximas compras mensais para a parte que ficou abaixo do objetivo. Fazê-lo uma vez por ano, por exemplo no fim de dezembro, chega e evita decisões por impulso.",
+  "beginnerNote": "Hoje não há nada para fazer: as bolsas estão fechadas até segunda-feira. Mantém o plano mensal e, se quiseres, aproveita o fim de semana para ver se as percentagens da tua carteira ainda batem certo com o objetivo."
 }
